@@ -1,0 +1,298 @@
+{
+  "nodes": [
+    {
+      "slug": "consequences-of-pseudoscience",
+      "title": "Consequences of Pseudoscience",
+      "category": "topics"
+    },
+    {
+      "slug": "identifying-pseudoscience",
+      "title": "Identifying Pseudoscience",
+      "category": "topics"
+    },
+    {
+      "slug": "confirmation-bias",
+      "title": "Confirmation Bias",
+      "category": "concepts"
+    },
+    {
+      "slug": "falsifiability",
+      "title": "Falsifiability",
+      "category": "concepts"
+    },
+    {
+      "slug": "indicators-of-pseudoscience",
+      "title": "Indicators of Pseudoscience",
+      "category": "concepts"
+    },
+    {
+      "slug": "mertonian-norms",
+      "title": "Mertonian Norms",
+      "category": "concepts"
+    },
+    {
+      "slug": "pseudoscience",
+      "title": "Pseudoscience",
+      "category": "concepts"
+    },
+    {
+      "slug": "scientific-method",
+      "title": "Scientific Method",
+      "category": "concepts"
+    },
+    {
+      "slug": "alchemy",
+      "title": "Alchemy",
+      "category": "entities"
+    },
+    {
+      "slug": "karl-popper",
+      "title": "Karl Popper",
+      "category": "entities"
+    },
+    {
+      "slug": "phrenology",
+      "title": "Phrenology",
+      "category": "entities"
+    },
+    {
+      "slug": "robert-k-merton",
+      "title": "Robert K. Merton",
+      "category": "entities"
+    },
+    {
+      "slug": "wiki-pseudoscience",
+      "title": "Pseudoscience",
+      "category": "sources"
+    }
+  ],
+  "edges": [
+    [
+      "wiki-pseudoscience",
+      "consequences-of-pseudoscience"
+    ],
+    [
+      "wiki-pseudoscience",
+      "identifying-pseudoscience"
+    ],
+    [
+      "consequences-of-pseudoscience",
+      "confirmation-bias"
+    ],
+    [
+      "pseudoscience",
+      "confirmation-bias"
+    ],
+    [
+      "wiki-pseudoscience",
+      "confirmation-bias"
+    ],
+    [
+      "alchemy",
+      "falsifiability"
+    ],
+    [
+      "identifying-pseudoscience",
+      "falsifiability"
+    ],
+    [
+      "karl-popper",
+      "falsifiability"
+    ],
+    [
+      "pseudoscience",
+      "falsifiability"
+    ],
+    [
+      "wiki-pseudoscience",
+      "falsifiability"
+    ],
+    [
+      "identifying-pseudoscience",
+      "indicators-of-pseudoscience"
+    ],
+    [
+      "pseudoscience",
+      "indicators-of-pseudoscience"
+    ],
+    [
+      "wiki-pseudoscience",
+      "indicators-of-pseudoscience"
+    ],
+    [
+      "identifying-pseudoscience",
+      "mertonian-norms"
+    ],
+    [
+      "robert-k-merton",
+      "mertonian-norms"
+    ],
+    [
+      "scientific-method",
+      "mertonian-norms"
+    ],
+    [
+      "wiki-pseudoscience",
+      "mertonian-norms"
+    ],
+    [
+      "alchemy",
+      "pseudoscience"
+    ],
+    [
+      "consequences-of-pseudoscience",
+      "pseudoscience"
+    ],
+    [
+      "identifying-pseudoscience",
+      "pseudoscience"
+    ],
+    [
+      "karl-popper",
+      "pseudoscience"
+    ],
+    [
+      "mertonian-norms",
+      "pseudoscience"
+    ],
+    [
+      "phrenology",
+      "pseudoscience"
+    ],
+    [
+      "robert-k-merton",
+      "pseudoscience"
+    ],
+    [
+      "scientific-method",
+      "pseudoscience"
+    ],
+    [
+      "wiki-pseudoscience",
+      "pseudoscience"
+    ],
+    [
+      "alchemy",
+      "scientific-method"
+    ],
+    [
+      "confirmation-bias",
+      "scientific-method"
+    ],
+    [
+      "identifying-pseudoscience",
+      "scientific-method"
+    ],
+    [
+      "indicators-of-pseudoscience",
+      "scientific-method"
+    ],
+    [
+      "karl-popper",
+      "scientific-method"
+    ],
+    [
+      "phrenology",
+      "scientific-method"
+    ],
+    [
+      "robert-k-merton",
+      "scientific-method"
+    ],
+    [
+      "wiki-pseudoscience",
+      "scientific-method"
+    ],
+    [
+      "identifying-pseudoscience",
+      "alchemy"
+    ],
+    [
+      "wiki-pseudoscience",
+      "alchemy"
+    ],
+    [
+      "identifying-pseudoscience",
+      "karl-popper"
+    ],
+    [
+      "wiki-pseudoscience",
+      "karl-popper"
+    ],
+    [
+      "identifying-pseudoscience",
+      "phrenology"
+    ],
+    [
+      "wiki-pseudoscience",
+      "phrenology"
+    ],
+    [
+      "identifying-pseudoscience",
+      "robert-k-merton"
+    ],
+    [
+      "wiki-pseudoscience",
+      "robert-k-merton"
+    ]
+  ],
+  "backlinks": {
+    "alchemy": [
+      "identifying-pseudoscience"
+    ],
+    "confirmation-bias": [
+      "consequences-of-pseudoscience",
+      "pseudoscience"
+    ],
+    "falsifiability": [
+      "alchemy",
+      "identifying-pseudoscience",
+      "karl-popper",
+      "pseudoscience"
+    ],
+    "indicators-of-pseudoscience": [
+      "identifying-pseudoscience",
+      "pseudoscience"
+    ],
+    "karl-popper": [
+      "falsifiability",
+      "identifying-pseudoscience"
+    ],
+    "mertonian-norms": [
+      "identifying-pseudoscience",
+      "robert-k-merton",
+      "scientific-method"
+    ],
+    "phrenology": [
+      "identifying-pseudoscience"
+    ],
+    "pseudoscience": [
+      "alchemy",
+      "confirmation-bias",
+      "consequences-of-pseudoscience",
+      "falsifiability",
+      "identifying-pseudoscience",
+      "indicators-of-pseudoscience",
+      "karl-popper",
+      "mertonian-norms",
+      "phrenology",
+      "robert-k-merton",
+      "scientific-method"
+    ],
+    "robert-k-merton": [
+      "identifying-pseudoscience",
+      "mertonian-norms"
+    ],
+    "scientific-method": [
+      "alchemy",
+      "confirmation-bias",
+      "identifying-pseudoscience",
+      "indicators-of-pseudoscience",
+      "karl-popper",
+      "mertonian-norms",
+      "phrenology",
+      "pseudoscience",
+      "robert-k-merton"
+    ]
+  }
+}

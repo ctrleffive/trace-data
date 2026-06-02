@@ -1,0 +1,112 @@
+{
+  "slug": "pseudoscience",
+  "pages": [
+    {
+      "file": "wiki/topics/consequences-of-pseudoscience.md",
+      "slug": "consequences-of-pseudoscience",
+      "category": "topics",
+      "title": "Consequences of Pseudoscience",
+      "tier": "derived",
+      "summary": "Pseudoscience pose tangible dangers beyond intellectual curiosity, with real-world harms documented across public health and medicine."
+    },
+    {
+      "file": "wiki/topics/identifying-pseudoscience.md",
+      "slug": "identifying-pseudoscience",
+      "category": "topics",
+      "title": "Identifying Pseudoscience",
+      "tier": "derived",
+      "summary": "Distinguishing pseudoscience from legitimate science requires understanding both the standards of the scientific method and the characteristic indicators of pseudoscience that signal unreliable claims."
+    },
+    {
+      "file": "wiki/concepts/confirmation-bias.md",
+      "slug": "confirmation-bias",
+      "category": "concepts",
+      "title": "Confirmation Bias",
+      "tier": "derived",
+      "summary": "Confirmation bias is the cognitive tendency to favor information that confirms pre-existing beliefs while dismissing contradictory evidence. This bias is a core characteristic of pseudoscience."
+    },
+    {
+      "file": "wiki/concepts/falsifiability.md",
+      "slug": "falsifiability",
+      "category": "concepts",
+      "title": "Falsifiability",
+      "tier": "derived",
+      "summary": "Falsifiability is the principle that scientific claims must be capable of being proven false. The philosopher Karl Popper emphasized this standard as a key demarcation between science and pseudoscience."
+    },
+    {
+      "file": "wiki/concepts/indicators-of-pseudoscience.md",
+      "slug": "indicators-of-pseudoscience",
+      "category": "concepts",
+      "title": "Indicators of Pseudoscience",
+      "tier": "derived",
+      "summary": "Several observable indicators commonly appear in pseudoscience and practices:"
+    },
+    {
+      "file": "wiki/concepts/mertonian-norms.md",
+      "slug": "mertonian-norms",
+      "category": "concepts",
+      "title": "Mertonian Norms",
+      "tier": "derived",
+      "summary": "The Mertonian Norms are five foundational standards for scientific inquiry, identified by sociologist Robert K. Merton. These norms form a key framework for distinguishing scientific method from pseudoscience."
+    },
+    {
+      "file": "wiki/concepts/pseudoscience.md",
+      "slug": "pseudoscience",
+      "category": "concepts",
+      "title": "Pseudoscience",
+      "tier": "derived",
+      "summary": "Pseudoscience refers to claims that masquerade as scientific but violate the principles and methods of actual science. The term itself comes from the Greek word for false combined with the Latin word for knowledge."
+    },
+    {
+      "file": "wiki/concepts/scientific-method.md",
+      "slug": "scientific-method",
+      "category": "concepts",
+      "title": "Scientific Method",
+      "tier": "derived",
+      "summary": "The scientific method encompasses the standards and practices that distinguish legitimate science from pseudoscience. To qualify as scientific, research must be replicable by other scientists, subject to critical review by qualified peers,…"
+    },
+    {
+      "file": "wiki/entities/alchemy.md",
+      "slug": "alchemy",
+      "category": "entities",
+      "title": "Alchemy",
+      "tier": "derived",
+      "summary": "Alchemy represents a field that transitioned from pseudoscience to legitimate science, demonstrating that the boundary between the two is not absolute. Chemistry evolved from alchemy, showing that fields initially pursued…"
+    },
+    {
+      "file": "wiki/entities/karl-popper.md",
+      "slug": "karl-popper",
+      "category": "entities",
+      "title": "Karl Popper",
+      "tier": "derived",
+      "summary": "Karl Popper was a philosopher who formulated the principle of falsifiability as a key criterion for distinguishing science from pseudoscience. Popper emphasized that scientific claims must be capable of being proven false."
+    },
+    {
+      "file": "wiki/entities/phrenology.md",
+      "slug": "phrenology",
+      "category": "entities",
+      "title": "Phrenology",
+      "tier": "derived",
+      "summary": "Phrenology is a historical example of pseudoscience that was once given scientific pretension. The field was first formally termed a pseudoscience in 1843."
+    },
+    {
+      "file": "wiki/entities/robert-k-merton.md",
+      "slug": "robert-k-merton",
+      "category": "entities",
+      "title": "Robert K. Merton",
+      "tier": "derived",
+      "summary": "Robert K. Merton was a sociologist who identified five foundational standards for scientific inquiry, known as the Mertonian Norms. These norms provide a framework for distinguishing scientific method from pseudoscience."
+    }
+  ],
+  "sources": [
+    {
+      "file": "sources/wiki-pseudoscience.md",
+      "id": "wiki-pseudoscience",
+      "title": "Pseudoscience",
+      "authors": "[Wikipedia contributors]",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Pseudoscience",
+      "status": "active"
+    }
+  ]
+}

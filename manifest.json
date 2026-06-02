@@ -1,0 +1,16 @@
+{
+  "projects": [
+    {
+      "slug": "demo",
+      "name": "Demo",
+      "pageCount": 5,
+      "sourceCount": 1
+    },
+    {
+      "slug": "pseudoscience",
+      "name": "Pseudoscience",
+      "pageCount": 12,
+      "sourceCount": 1
+    }
+  ]
+}
