@@ -16,8 +16,18 @@
       "category": "concepts"
     },
     {
+      "slug": "experiment",
+      "title": "Experiment",
+      "category": "concepts"
+    },
+    {
       "slug": "falsifiability",
       "title": "Falsifiability",
+      "category": "concepts"
+    },
+    {
+      "slug": "hypothesis",
+      "title": "Hypothesis",
       "category": "concepts"
     },
     {
@@ -36,8 +46,18 @@
       "category": "concepts"
     },
     {
+      "slug": "scientific-data",
+      "title": "Scientific Data",
+      "category": "concepts"
+    },
+    {
       "slug": "scientific-method",
       "title": "Scientific Method",
+      "category": "concepts"
+    },
+    {
+      "slug": "scientific-variables",
+      "title": "Scientific Variables",
       "category": "concepts"
     },
     {
@@ -64,12 +84,25 @@
       "slug": "wiki-pseudoscience",
       "title": "Pseudoscience",
       "category": "sources"
+    },
+    {
+      "slug": "scientific-method-cornell-notes",
+      "title": "Scientific Method",
+      "category": "sources"
     }
   ],
   "edges": [
     [
+      "pseudoscience",
+      "consequences-of-pseudoscience"
+    ],
+    [
       "wiki-pseudoscience",
       "consequences-of-pseudoscience"
+    ],
+    [
+      "pseudoscience",
+      "identifying-pseudoscience"
     ],
     [
       "wiki-pseudoscience",
@@ -88,6 +121,26 @@
       "confirmation-bias"
     ],
     [
+      "hypothesis",
+      "experiment"
+    ],
+    [
+      "scientific-data",
+      "experiment"
+    ],
+    [
+      "scientific-method",
+      "experiment"
+    ],
+    [
+      "scientific-variables",
+      "experiment"
+    ],
+    [
+      "scientific-method-cornell-notes",
+      "experiment"
+    ],
+    [
       "alchemy",
       "falsifiability"
     ],
@@ -104,8 +157,24 @@
       "falsifiability"
     ],
     [
+      "scientific-method",
+      "falsifiability"
+    ],
+    [
       "wiki-pseudoscience",
       "falsifiability"
+    ],
+    [
+      "scientific-data",
+      "hypothesis"
+    ],
+    [
+      "scientific-method",
+      "hypothesis"
+    ],
+    [
+      "scientific-method-cornell-notes",
+      "hypothesis"
     ],
     [
       "identifying-pseudoscience",
@@ -113,6 +182,10 @@
     ],
     [
       "pseudoscience",
+      "indicators-of-pseudoscience"
+    ],
+    [
+      "scientific-method",
       "indicators-of-pseudoscience"
     ],
     [
@@ -137,14 +210,6 @@
     ],
     [
       "alchemy",
-      "pseudoscience"
-    ],
-    [
-      "consequences-of-pseudoscience",
-      "pseudoscience"
-    ],
-    [
-      "identifying-pseudoscience",
       "pseudoscience"
     ],
     [
@@ -172,6 +237,18 @@
       "pseudoscience"
     ],
     [
+      "scientific-method",
+      "scientific-data"
+    ],
+    [
+      "scientific-variables",
+      "scientific-data"
+    ],
+    [
+      "scientific-method-cornell-notes",
+      "scientific-data"
+    ],
+    [
       "alchemy",
       "scientific-method"
     ],
@@ -181,10 +258,6 @@
     ],
     [
       "identifying-pseudoscience",
-      "scientific-method"
-    ],
-    [
-      "indicators-of-pseudoscience",
       "scientific-method"
     ],
     [
@@ -200,8 +273,20 @@
       "scientific-method"
     ],
     [
+      "scientific-method-cornell-notes",
+      "scientific-method"
+    ],
+    [
       "wiki-pseudoscience",
       "scientific-method"
+    ],
+    [
+      "scientific-method",
+      "scientific-variables"
+    ],
+    [
+      "scientific-method-cornell-notes",
+      "scientific-variables"
     ],
     [
       "identifying-pseudoscience",
@@ -244,15 +329,34 @@
       "consequences-of-pseudoscience",
       "pseudoscience"
     ],
+    "consequences-of-pseudoscience": [
+      "pseudoscience"
+    ],
+    "experiment": [
+      "hypothesis",
+      "scientific-data",
+      "scientific-method",
+      "scientific-variables"
+    ],
     "falsifiability": [
       "alchemy",
       "identifying-pseudoscience",
       "karl-popper",
+      "pseudoscience",
+      "scientific-method"
+    ],
+    "hypothesis": [
+      "experiment",
+      "scientific-data",
+      "scientific-method"
+    ],
+    "identifying-pseudoscience": [
       "pseudoscience"
     ],
     "indicators-of-pseudoscience": [
       "identifying-pseudoscience",
-      "pseudoscience"
+      "pseudoscience",
+      "scientific-method"
     ],
     "karl-popper": [
       "falsifiability",
@@ -283,16 +387,30 @@
       "identifying-pseudoscience",
       "mertonian-norms"
     ],
+    "scientific-data": [
+      "experiment",
+      "scientific-method",
+      "scientific-variables"
+    ],
     "scientific-method": [
       "alchemy",
       "confirmation-bias",
+      "experiment",
+      "hypothesis",
       "identifying-pseudoscience",
       "indicators-of-pseudoscience",
       "karl-popper",
       "mertonian-norms",
       "phrenology",
       "pseudoscience",
-      "robert-k-merton"
+      "robert-k-merton",
+      "scientific-data"
+    ],
+    "scientific-variables": [
+      "experiment",
+      "scientific-data",
+      "scientific-method"
     ]
-  }
+  },
+  "disputes": {}
 }

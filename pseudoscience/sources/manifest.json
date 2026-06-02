@@ -1,4 +1,10 @@
 {
+  "scientific-method-cornell-notes": {
+    "captured_on": "2026-06-02",
+    "extracted_sha256": "b118b086cc285a89601380a9205152322f13def3e28dcd92387b1f7db7cf0699",
+    "raw_path": "../../../../../../../Volumes/RAMDisk/scientific_method_cornell_notes_filled.pdf",
+    "sha256": "c8ffa85b902e16fbf6d7df2787c471d5a7471b55e7fba0e55d2e49fe2447efec"
+  },
   "wiki-pseudoscience": {
     "captured_on": "2026-06-01",
     "extracted_sha256": "b373090faa08ca7e294abc1652ac200e94192bd1bcf8ee73463ae6426a7022b0",

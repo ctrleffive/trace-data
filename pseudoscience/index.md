@@ -13,6 +13,10 @@ it first when answering a question.
 - [[pseudoscience]] — definition and core characteristics
 - [[falsifiability]] — Popper's criterion for scientific claims
 - [[scientific-method]] — standards that distinguish science from pseudoscience
+- [[hypothesis]] — testable, logical explanations for phenomena
+- [[experiment]] — detailed procedures designed to test hypotheses
+- [[scientific-variables]] — factors that change or are kept constant in research
+- [[scientific-data]] — measurements and observations collected for analysis
 - [[confirmation-bias]] — cognitive tendency underlying belief in pseudoscience
 - [[indicators-of-pseudoscience]] — red flags that signal unreliable claims
 - [[mertonian-norms]] — five foundational standards for scientific inquiry
@@ -31,3 +35,4 @@ _(none yet)_
 ## Sources
 
 - [[wiki-pseudoscience]] — Wikipedia article on pseudoscience
+- [[scientific-method-cornell-notes]] — Cornell notes on the fundamental principles of the scientific method

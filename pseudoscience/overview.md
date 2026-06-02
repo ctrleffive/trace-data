@@ -4,7 +4,7 @@ This knowledge base catalogs [[pseudoscience]] — false claims masquerading as 
 
 **Core concept:** [[Pseudoscience]] comprises claims presented as scientific that contradict the [[scientific method]]. It's characterized by unfalsifiable assertions, [[confirmation bias]], and resistance to expert evaluation.
 
-**Standards for science:** Legitimate science rests on [[falsifiability]], reproducibility, peer verification, and the [[Mertonian Norms]] — standards that create self-correcting systems absent from pseudoscience.
+**Standards for science:** Legitimate science rests on the [[scientific-method]], which involves formulating testable [[hypothesis|hypotheses]], conducting controlled [[experiment|experiments]], and systematically analyzing [[scientific-data]]. It adheres to [[falsifiability]], reproducibility, peer verification, and the [[Mertonian Norms]] — standards that create self-correcting systems absent from pseudoscience.
 
 **Red flags:** [[Indicators of pseudoscience]] include vague assertions, weak experimental controls, avoidance of peer review, failure to adapt to contradictory evidence, and the use of scientific jargon to mislead.
 

@@ -26,12 +26,28 @@
       "summary": "Confirmation bias is the cognitive tendency to favor information that confirms pre-existing beliefs while dismissing contradictory evidence. This bias is a core characteristic of pseudoscience."
     },
     {
+      "file": "wiki/concepts/experiment.md",
+      "slug": "experiment",
+      "category": "concepts",
+      "title": "Experiment",
+      "tier": "derived",
+      "summary": "An experiment is a detailed procedure designed and carried out to test a specific hypothesis."
+    },
+    {
       "file": "wiki/concepts/falsifiability.md",
       "slug": "falsifiability",
       "category": "concepts",
       "title": "Falsifiability",
       "tier": "derived",
       "summary": "Falsifiability is the principle that scientific claims must be capable of being proven false. The philosopher Karl Popper emphasized this standard as a key demarcation between science and pseudoscience."
+    },
+    {
+      "file": "wiki/concepts/hypothesis.md",
+      "slug": "hypothesis",
+      "category": "concepts",
+      "title": "Hypothesis",
+      "tier": "derived",
+      "summary": "A hypothesis is a testable, logical explanation for a phenomenon based on prior knowledge and observations."
     },
     {
       "file": "wiki/concepts/indicators-of-pseudoscience.md",
@@ -47,7 +63,7 @@
       "category": "concepts",
       "title": "Mertonian Norms",
       "tier": "derived",
-      "summary": "The Mertonian Norms are five foundational standards for scientific inquiry, identified by sociologist Robert K. Merton. These norms form a key framework for distinguishing scientific method from pseudoscience."
+      "summary": "The sociologist Robert K Merton identified five foundational standards for scientific inquiry known as the Mertonian Norms."
     },
     {
       "file": "wiki/concepts/pseudoscience.md",
@@ -58,12 +74,28 @@
       "summary": "Pseudoscience refers to claims that masquerade as scientific but violate the principles and methods of actual science. The term itself comes from the Greek word for false combined with the Latin word for knowledge."
     },
     {
+      "file": "wiki/concepts/scientific-data.md",
+      "slug": "scientific-data",
+      "category": "concepts",
+      "title": "Scientific Data",
+      "tier": "derived",
+      "summary": "Scientific data consists of the measurements and observations collected during an experiment to be analyzed for patterns and conclusions."
+    },
+    {
       "file": "wiki/concepts/scientific-method.md",
       "slug": "scientific-method",
       "category": "concepts",
       "title": "Scientific Method",
       "tier": "derived",
-      "summary": "The scientific method encompasses the standards and practices that distinguish legitimate science from pseudoscience. To qualify as scientific, research must be replicable by other scientists, subject to critical review by qualified peers,…"
+      "summary": "The scientific method is a logical problem-solving approach used by scientists to investigate phenomena and acquire new knowledge."
+    },
+    {
+      "file": "wiki/concepts/scientific-variables.md",
+      "slug": "scientific-variables",
+      "category": "concepts",
+      "title": "Scientific Variables",
+      "tier": "derived",
+      "summary": "Variables are the factors in an experiment that change or are kept constant to determine cause-and-effect relationships."
     },
     {
       "file": "wiki/entities/alchemy.md",
@@ -95,10 +127,18 @@
       "category": "entities",
       "title": "Robert K. Merton",
       "tier": "derived",
-      "summary": "Robert K. Merton was a sociologist who identified five foundational standards for scientific inquiry, known as the Mertonian Norms. These norms provide a framework for distinguishing scientific method from pseudoscience."
+      "summary": "Robert K Merton was a sociologist who identified five foundational standards for scientific inquiry, known as the Mertonian Norms. These norms provide a framework for distinguishing scientific method from pseudoscience."
     }
   ],
   "sources": [
+    {
+      "file": "sources/scientific-method-cornell-notes.md",
+      "id": "scientific-method-cornell-notes",
+      "title": "Scientific Method",
+      "authors": "[Unknown]",
+      "type": "pdf",
+      "status": "active"
+    },
     {
       "file": "sources/wiki-pseudoscience.md",
       "id": "wiki-pseudoscience",
