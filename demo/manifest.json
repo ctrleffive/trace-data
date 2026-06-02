@@ -1,0 +1,56 @@
+{
+  "slug": "demo",
+  "pages": [
+    {
+      "file": "wiki/topics/getting-started-with-trace.md",
+      "slug": "getting-started-with-trace",
+      "category": "topics",
+      "title": "Getting started with Trace",
+      "tier": "derived",
+      "summary": "Welcome. This page is your starting point — and it's also a live example of how Trace works. Notice"
+    },
+    {
+      "file": "wiki/concepts/adding-sources.md",
+      "slug": "adding-sources",
+      "category": "concepts",
+      "title": "Adding sources",
+      "tier": "derived",
+      "summary": "Growth in a Trace library starts from a single, deliberately simple gesture: hand the assistant"
+    },
+    {
+      "file": "wiki/concepts/asking-questions.md",
+      "slug": "asking-questions",
+      "category": "concepts",
+      "title": "Asking questions",
+      "tier": "derived",
+      "summary": "Querying a Trace wiki feels like talking, not searching: you pose the question conversationally rather"
+    },
+    {
+      "file": "wiki/concepts/reading-your-wiki.md",
+      "slug": "reading-your-wiki",
+      "category": "concepts",
+      "title": "Reading your wiki",
+      "tier": "derived",
+      "summary": "The app you are looking at is the whole reading experience; there is nothing else to install or open."
+    },
+    {
+      "file": "wiki/concepts/trust-and-health-checks.md",
+      "slug": "trust-and-health-checks",
+      "category": "concepts",
+      "title": "Trust and health checks",
+      "tier": "derived",
+      "summary": "The safeguard that lets you rely on a Trace wiki is that its rules are enforced by a program, not by"
+    }
+  ],
+  "sources": [
+    {
+      "file": "sources/trace-user-guide.md",
+      "id": "trace-user-guide",
+      "title": "Trace — user guide",
+      "authors": "[Trace]",
+      "type": "note",
+      "url": "note",
+      "status": "active"
+    }
+  ]
+}

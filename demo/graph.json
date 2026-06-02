@@ -1,0 +1,107 @@
+{
+  "nodes": [
+    {
+      "slug": "getting-started-with-trace",
+      "title": "Getting started with Trace",
+      "category": "topics"
+    },
+    {
+      "slug": "adding-sources",
+      "title": "Adding sources",
+      "category": "concepts"
+    },
+    {
+      "slug": "asking-questions",
+      "title": "Asking questions",
+      "category": "concepts"
+    },
+    {
+      "slug": "reading-your-wiki",
+      "title": "Reading your wiki",
+      "category": "concepts"
+    },
+    {
+      "slug": "trust-and-health-checks",
+      "title": "Trust and health checks",
+      "category": "concepts"
+    },
+    {
+      "slug": "trace-user-guide",
+      "title": "Trace — user guide",
+      "category": "sources"
+    }
+  ],
+  "edges": [
+    [
+      "adding-sources",
+      "getting-started-with-trace"
+    ],
+    [
+      "asking-questions",
+      "getting-started-with-trace"
+    ],
+    [
+      "reading-your-wiki",
+      "getting-started-with-trace"
+    ],
+    [
+      "trust-and-health-checks",
+      "getting-started-with-trace"
+    ],
+    [
+      "trace-user-guide",
+      "getting-started-with-trace"
+    ],
+    [
+      "trace-user-guide",
+      "adding-sources"
+    ],
+    [
+      "adding-sources",
+      "asking-questions"
+    ],
+    [
+      "trace-user-guide",
+      "asking-questions"
+    ],
+    [
+      "trust-and-health-checks",
+      "reading-your-wiki"
+    ],
+    [
+      "trace-user-guide",
+      "reading-your-wiki"
+    ],
+    [
+      "asking-questions",
+      "trust-and-health-checks"
+    ],
+    [
+      "trace-user-guide",
+      "trust-and-health-checks"
+    ]
+  ],
+  "backlinks": {
+    "adding-sources": [
+      "getting-started-with-trace"
+    ],
+    "asking-questions": [
+      "adding-sources",
+      "getting-started-with-trace"
+    ],
+    "getting-started-with-trace": [
+      "adding-sources",
+      "asking-questions",
+      "reading-your-wiki",
+      "trust-and-health-checks"
+    ],
+    "reading-your-wiki": [
+      "getting-started-with-trace",
+      "trust-and-health-checks"
+    ],
+    "trust-and-health-checks": [
+      "asking-questions",
+      "getting-started-with-trace"
+    ]
+  }
+}
