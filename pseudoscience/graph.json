@@ -86,8 +86,8 @@
       "category": "sources"
     },
     {
-      "slug": "scientific-method-cornell-notes",
-      "title": "Scientific Method",
+      "slug": "scientific-method-web",
+      "title": "What Are The Steps Of The Scientific Method?",
       "category": "sources"
     }
   ],
@@ -137,7 +137,7 @@
       "experiment"
     ],
     [
-      "scientific-method-cornell-notes",
+      "scientific-method-web",
       "experiment"
     ],
     [
@@ -173,7 +173,7 @@
       "hypothesis"
     ],
     [
-      "scientific-method-cornell-notes",
+      "scientific-method-web",
       "hypothesis"
     ],
     [
@@ -237,15 +237,11 @@
       "pseudoscience"
     ],
     [
-      "scientific-method",
-      "scientific-data"
-    ],
-    [
       "scientific-variables",
       "scientific-data"
     ],
     [
-      "scientific-method-cornell-notes",
+      "scientific-method-web",
       "scientific-data"
     ],
     [
@@ -273,7 +269,7 @@
       "scientific-method"
     ],
     [
-      "scientific-method-cornell-notes",
+      "scientific-method-web",
       "scientific-method"
     ],
     [
@@ -281,11 +277,7 @@
       "scientific-method"
     ],
     [
-      "scientific-method",
-      "scientific-variables"
-    ],
-    [
-      "scientific-method-cornell-notes",
+      "scientific-method-web",
       "scientific-variables"
     ],
     [
@@ -297,7 +289,15 @@
       "alchemy"
     ],
     [
+      "hypothesis",
+      "karl-popper"
+    ],
+    [
       "identifying-pseudoscience",
+      "karl-popper"
+    ],
+    [
+      "scientific-method-web",
       "karl-popper"
     ],
     [
@@ -360,6 +360,7 @@
     ],
     "karl-popper": [
       "falsifiability",
+      "hypothesis",
       "identifying-pseudoscience"
     ],
     "mertonian-norms": [
@@ -389,7 +390,6 @@
     ],
     "scientific-data": [
       "experiment",
-      "scientific-method",
       "scientific-variables"
     ],
     "scientific-method": [
@@ -403,13 +403,11 @@
       "mertonian-norms",
       "phrenology",
       "pseudoscience",
-      "robert-k-merton",
-      "scientific-data"
+      "robert-k-merton"
     ],
     "scientific-variables": [
       "experiment",
-      "scientific-data",
-      "scientific-method"
+      "scientific-data"
     ]
   },
   "disputes": {}

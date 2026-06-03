@@ -17,4 +17,4 @@ The five norms are:
 4. **Skepticism** — maintaining a critical, questioning stance toward claims.[@wiki-pseudoscience ¶8 "skepticism"]
 5. **Public accessibility of findings** — scientific results must be made available to the community for scrutiny.[@wiki-pseudoscience ¶8 "public accessibility of findings"]
 
-These norms ensure that science operates as a self-correcting system resistant to the personal agendas and biases that plague [[pseudoscience]].[@wiki-pseudoscience ¶8]
+These norms ensure that science operates as a self-correcting system resistant to the personal agendas and biases that plague [[pseudoscience]].[@wiki-pseudoscience ¶8 "originality, detachment from personal bias, universality of access, skepticism, and public accessibility of findings"]

@@ -1,14 +1,40 @@
 {
-  "scientific-method-cornell-notes": {
-    "captured_on": "2026-06-02",
-    "extracted_sha256": "b118b086cc285a89601380a9205152322f13def3e28dcd92387b1f7db7cf0699",
-    "raw_path": "../../../../../../../Volumes/RAMDisk/scientific_method_cornell_notes_filled.pdf",
-    "sha256": "c8ffa85b902e16fbf6d7df2787c471d5a7471b55e7fba0e55d2e49fe2447efec"
+  "encyclopedia-pseudoscience-list": {
+    "captured_on": "2026-06-03",
+    "extracted_sha256": "2566a7dbefdde29933b93990831b75760d4a78ced4ac11368fa40e2554648011",
+    "fetched_on": "2026-06-03",
+    "raw_path": "raw/web/encyclopedia-pseudoscience-list.html",
+    "sha256": "d33d8a21c8ffbfa632d026cf84b2cc05699a72fd533059e641796a7215347769",
+    "source_url": "https://encyclopedia.pub/entry/29269"
+  },
+  "scienceinsights-pseudoscience": {
+    "captured_on": "2026-06-03",
+    "extracted_sha256": "e7f754e40ab9eb97999d24430b92405691d34b78b13eefc87ea7f6322c6d44b7",
+    "fetched_on": "2026-06-03",
+    "raw_path": "raw/web/scienceinsights-pseudoscience.html",
+    "sha256": "baa5156f26d68a0d661e6a82953d5fd178eed25e8f807f1072c875271718b9b1",
+    "source_url": "https://scienceinsights.org/what-does-pseudoscience-mean-traits-examples-risks/"
+  },
+  "scientific-method-web": {
+    "captured_on": "2026-06-03",
+    "extracted_sha256": "325b95c9e37e02e7d1a5ec057309d4c64cafedc0b2e6c2235dbec46db0d9a8d2",
+    "fetched_on": "2026-06-03",
+    "raw_path": "raw/web/scientific-method-web.html",
+    "sha256": "79d1c2aac7d443c109ca1bb404a1151b7037f24e8ba20b98f00e7e3546a29258",
+    "source_url": "https://www.simplypsychology.org/steps-of-the-scientific-method.html"
   },
   "wiki-pseudoscience": {
     "captured_on": "2026-06-01",
     "extracted_sha256": "b373090faa08ca7e294abc1652ac200e94192bd1bcf8ee73463ae6426a7022b0",
     "raw_path": "raw/wiki-pseudoscience.md",
     "sha256": "8a26781c195319d16ea86feb591af913ff271241bad2f0f2e980181548d617c7"
+  },
+  "wikipedia-pseudoscience": {
+    "captured_on": "2026-06-03",
+    "extracted_sha256": "9954ed1f5ea4c0d470949fe37bc415c577a25f071179cf581372f27b9d5c5033",
+    "fetched_on": "2026-06-03",
+    "raw_path": "raw/web/wikipedia-pseudoscience.html",
+    "sha256": "81f103a4c029b99d94f0a7c43a2ee700f2d796430b48b68f9fbdaf8ebbf3625b",
+    "source_url": "https://en.wikipedia.org/wiki/Pseudoscience"
   }
 }

@@ -31,7 +31,7 @@
       "category": "concepts",
       "title": "Experiment",
       "tier": "derived",
-      "summary": "An experiment is a detailed procedure designed and carried out to test a specific hypothesis."
+      "summary": "An experiment is a detailed procedure designed to test a specific hypothesis by manipulating an independent variable and measuring its effect on a dependent variable."
     },
     {
       "file": "wiki/concepts/falsifiability.md",
@@ -47,7 +47,7 @@
       "category": "concepts",
       "title": "Hypothesis",
       "tier": "derived",
-      "summary": "A hypothesis is a testable, logical explanation for a phenomenon based on prior knowledge and observations."
+      "summary": "A hypothesis is a testable, falsifiable educated guess about the relationship between variables, formulated from prior observation and background research."
     },
     {
       "file": "wiki/concepts/indicators-of-pseudoscience.md",
@@ -79,7 +79,7 @@
       "category": "concepts",
       "title": "Scientific Data",
       "tier": "derived",
-      "summary": "Scientific data consists of the measurements and observations collected during an experiment to be analyzed for patterns and conclusions."
+      "summary": "Scientific data consists of measurements and observations collected during an experiment, analyzed using statistics to draw conclusions and determine whether results are significant."
     },
     {
       "file": "wiki/concepts/scientific-method.md",
@@ -87,7 +87,7 @@
       "category": "concepts",
       "title": "Scientific Method",
       "tier": "derived",
-      "summary": "The scientific method is a logical problem-solving approach used by scientists to investigate phenomena and acquire new knowledge."
+      "summary": "The scientific method is a step-by-step process used by researchers to determine causal relationships between variables through observation, hypothesis, experiment, and iteration."
     },
     {
       "file": "wiki/concepts/scientific-variables.md",
@@ -132,11 +132,12 @@
   ],
   "sources": [
     {
-      "file": "sources/scientific-method-cornell-notes.md",
-      "id": "scientific-method-cornell-notes",
-      "title": "Scientific Method",
-      "authors": "[Unknown]",
-      "type": "pdf",
+      "file": "sources/scientific-method-web.md",
+      "id": "scientific-method-web",
+      "title": "What Are The Steps Of The Scientific Method?",
+      "authors": "[Julia Simkus, Saul McLeod, Olivia Guy-Evans]",
+      "type": "web",
+      "url": "https://www.simplypsychology.org/steps-of-the-scientific-method.html",
       "status": "active"
     },
     {
