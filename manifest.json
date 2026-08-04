@@ -1,6 +1,12 @@
 {
   "projects": [
     {
+      "slug": "ayurveda",
+      "name": "Ayurveda",
+      "pageCount": 289,
+      "sourceCount": 1
+    },
+    {
       "slug": "demo",
       "name": "Demo",
       "pageCount": 5,
@@ -9,8 +15,8 @@
     {
       "slug": "pseudoscience",
       "name": "Pseudoscience",
-      "pageCount": 16,
-      "sourceCount": 2
+      "pageCount": 38,
+      "sourceCount": 3
     }
   ]
 }

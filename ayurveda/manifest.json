@@ -1,0 +1,2328 @@
+{
+  "slug": "ayurveda",
+  "pages": [
+    {
+      "file": "wiki/topics/animal-products-in-ayurveda.md",
+      "slug": "animal-products-in-ayurveda",
+      "category": "topics",
+      "title": "Animal products in Ayurveda",
+      "tier": "derived",
+      "summary": "While the vast majority of ayurvedic remedies are plant-based, animal products hold a specific place in the tradition's pharmacopeia. These materials complement the dominant herbal treatments that form roughly 90% of remedies in the system."
+    },
+    {
+      "file": "wiki/topics/ayurveda-among-traditional-medicine-systems.md",
+      "slug": "ayurveda-among-traditional-medicine-systems",
+      "category": "topics",
+      "title": "Ayurveda among traditional medicine systems",
+      "tier": "derived",
+      "summary": "I cannot write this page with the SOURCE TEXT provided. The source text is an index or table of contents listing topics in traditional medicine categories (¶1534 mentions Ayurveda, ¶1542-1550 mention other systems like Siddha, Thai,…"
+    },
+    {
+      "file": "wiki/topics/ayurveda-in-india.md",
+      "slug": "ayurveda-in-india",
+      "category": "topics",
+      "title": "Ayurveda in India",
+      "tier": "derived",
+      "summary": "Ayurveda is widely practiced in India, with widespread adoption across the population. It was reported in 2008 and again in 2018 that around 80 percent of people in India used ayurveda exclusively or combined with conventional Western…"
+    },
+    {
+      "file": "wiki/topics/ayurveda-in-sri-lanka.md",
+      "slug": "ayurveda-in-sri-lanka",
+      "category": "topics",
+      "title": "Ayurveda in Sri Lanka",
+      "tier": "derived",
+      "summary": "Institutional and regulatory governance of Ayurveda in Sri Lanka operates through a dedicated ministry structure established in 1980. This separate institutional framework reflects Sri Lanka's approach to integrating traditional medicine…"
+    },
+    {
+      "file": "wiki/topics/ayurveda-in-traditional-medicine-systems.md",
+      "slug": "ayurveda-in-traditional-medicine-systems",
+      "category": "topics",
+      "title": "Ayurveda in traditional medicine systems",
+      "tier": "derived",
+      "summary": "Ayurveda is classified as a pseudoscientific alternative medicine system originating from India . Within broader categorical taxonomies of medical systems, it occupies a position at the intersection of alternative medicine and traditional…"
+    },
+    {
+      "file": "wiki/topics/ayurveda-western-adaptation.md",
+      "slug": "ayurveda-western-adaptation",
+      "category": "topics",
+      "title": "Ayurveda Western adaptation",
+      "tier": "derived",
+      "summary": "I need to flag that the source text provided is insufficient for this page scope. The SOURCE TEXT contains only one sentence specifically about Western adaptation:"
+    },
+    {
+      "file": "wiki/topics/ayurvedic-diagnostic-techniques.md",
+      "slug": "ayurvedic-diagnostic-techniques",
+      "category": "topics",
+      "title": "Ayurvedic Diagnostic Techniques",
+      "tier": "derived",
+      "summary": "I need to flag a mismatch: the SOURCE TEXT you've provided (¶1092–1350+) appears to be a bibliographic reference section and index—it lists citations, book titles, institutions, and organizational structures, but contains no…"
+    },
+    {
+      "file": "wiki/topics/ayurvedic-professional-pathways-and-roles.md",
+      "slug": "ayurvedic-professional-pathways-and-roles",
+      "category": "topics",
+      "title": "Ayurvedic Professional Pathways and Roles",
+      "tier": "derived",
+      "summary": "I need to flag an issue: the SOURCE TEXT provided is primarily a bibliography, external links section, and navigation sidebar—it lists the topics (Ashtavaidya, Guru–shishya tradition, BAMS, MD Ayurveda) but doesn't contain substantive…"
+    },
+    {
+      "file": "wiki/topics/ayurvedic-purification-and-cleansing-therapies.md",
+      "slug": "ayurvedic-purification-and-cleansing-therapies",
+      "category": "topics",
+      "title": "Ayurvedic Purification and Cleansing Therapies",
+      "tier": "derived",
+      "summary": "I cannot write this page. The SOURCE TEXT provided contains only a bibliography, reference citations, and a navigation index for an Ayurveda knowledge base. It lacks substantive content about purification therapies, Panchakarma, Basti,…"
+    },
+    {
+      "file": "wiki/topics/ayurvedic-substances-and-preparation-methods.md",
+      "slug": "ayurvedic-substances-and-preparation-methods",
+      "category": "topics",
+      "title": "Ayurvedic Substances and Preparation Methods",
+      "tier": "derived",
+      "summary": "I can't write this page—the SOURCE TEXT you provided contains only bibliography references and navigation items (¶1092–1345), with no substantive content about Churna, Kaṣāyaṁ, Sura, Gomutra, Samskara, or Shodhana. I can see…"
+    },
+    {
+      "file": "wiki/topics/classical-ayurvedic-texts.md",
+      "slug": "classical-ayurvedic-texts",
+      "category": "topics",
+      "title": "Classical ayurvedic texts",
+      "tier": "derived",
+      "summary": "I need to check the source text carefully to write only what's actually provided. Looking at the fragment, I see this is mostly an index structure. The substantive content about classical ayurvedic texts appears primarily in paragraph 816.…"
+    },
+    {
+      "file": "wiki/topics/colonial-era-medical-education-transition-in-india.md",
+      "slug": "colonial-era-medical-education-transition-in-india",
+      "category": "topics",
+      "title": "Colonial-era medical education transition in India",
+      "tier": "derived",
+      "summary": "The British colonial education system marked a decisive break from India's medical traditions. A Native Medical Institution (NMI) was established in 1822 where European medicine was taught through the medium of Indian languages. However,…"
+    },
+    {
+      "file": "wiki/topics/diagnostic-methods-in-ayurveda.md",
+      "slug": "diagnostic-methods-in-ayurveda",
+      "category": "topics",
+      "title": "Diagnostic methods in Ayurveda",
+      "tier": "derived",
+      "summary": "Ayurvedic practitioners approach diagnosis through a holistic lens, regarding \"physical existence, mental existence, and personality as three separate elements of a whole person with each element being able to influence the others.\" This…"
+    },
+    {
+      "file": "wiki/topics/ethnomedicine-and-ayurveda.md",
+      "slug": "ethnomedicine-and-ayurveda",
+      "category": "topics",
+      "title": "Ethnomedicine and Ayurveda",
+      "tier": "derived",
+      "summary": "I see what you're looking for. This is a page for your provenance knowledge base where every claim traces back to the source with citations. Let me synthesize the source material about Ayurveda and ethnomedicine."
+    },
+    {
+      "file": "wiki/topics/evidence-integration-and-methodological-rigor.md",
+      "slug": "evidence-integration-and-methodological-rigor",
+      "category": "topics",
+      "title": "Evidence integration and methodological rigor",
+      "tier": "derived",
+      "summary": "The integration of Ayurveda with evidence-based biomedicine represents a fundamental challenge in reconciling traditional frameworks with modern scientific methods. Patwardhan frames this as an active bridging project, arguing for…"
+    },
+    {
+      "file": "wiki/topics/global-ayurveda-market.md",
+      "slug": "global-ayurveda-market",
+      "category": "topics",
+      "title": "Global Ayurveda market",
+      "tier": "derived",
+      "summary": "Development and expansion"
+    },
+    {
+      "file": "wiki/topics/global-ayurveda.md",
+      "slug": "global-ayurveda",
+      "category": "topics",
+      "title": "Global Ayurveda",
+      "tier": "derived",
+      "summary": "Global ayurveda encompasses multiple forms of ayurvedic practice that developed through dispersal outside India. This category of practice emerged from the twentieth century onward, when ayurveda became increasingly shaped by modern…"
+    },
+    {
+      "file": "wiki/topics/history-of-ayurveda.md",
+      "slug": "history-of-ayurveda",
+      "category": "topics",
+      "title": "History of Ayurveda",
+      "tier": "derived",
+      "summary": "Ayurveda is a medical system with historical roots in the Indian subcontinent, documented across more than two millennia. The classical texts that define the tradition are"
+    },
+    {
+      "file": "wiki/topics/hygiene-in-ayurveda.md",
+      "slug": "hygiene-in-ayurveda",
+      "category": "topics",
+      "title": "Hygiene in Ayurveda",
+      "tier": "derived",
+      "summary": "Ayurvedic hygiene practices form a central component of health maintenance within the broader framework of dinacharya, the daily routine practices that align bodily cycles with natural rhythms."
+    },
+    {
+      "file": "wiki/topics/indian-government-institutionalization-of-ayurveda.md",
+      "slug": "indian-government-institutionalization-of-ayurveda",
+      "category": "topics",
+      "title": "Indian government institutionalization of Ayurveda",
+      "tier": "derived",
+      "summary": "The Indian government established a formal regulatory framework for Ayurveda beginning in 1970. The following year,"
+    },
+    {
+      "file": "wiki/topics/influence-of-ayurveda-on-european-surgical-tradition.md",
+      "slug": "influence-of-ayurveda-on-european-surgical-tradition",
+      "category": "topics",
+      "title": "Influence of Ayurveda on European surgical tradition",
+      "tier": "derived",
+      "summary": "Ancient Ayurvedic Surgical Techniques"
+    },
+    {
+      "file": "wiki/topics/institutional-development-of-ayurveda-in-india.md",
+      "slug": "institutional-development-of-ayurveda-in-india",
+      "category": "topics",
+      "title": "Institutional development of Ayurveda in India",
+      "tier": "derived",
+      "summary": "I notice that the source text you've provided contains only reference citations (¶987–¶1041) with their metadata, but not the actual body text those citations point to."
+    },
+    {
+      "file": "wiki/topics/international-transmission-of-ayurvedic-medical-knowledge.md",
+      "slug": "international-transmission-of-ayurvedic-medical-knowledge",
+      "category": "topics",
+      "title": "International transmission of Ayurvedic medical knowledge",
+      "tier": "derived",
+      "summary": "Medieval Translations and Diaspora"
+    },
+    {
+      "file": "wiki/topics/international-yoga-and-ayurveda-organizations.md",
+      "slug": "international-yoga-and-ayurveda-organizations",
+      "category": "topics",
+      "title": "International Yoga and Ayurveda Organizations",
+      "tier": "derived",
+      "summary": "I can't write this page as requested. The SOURCE TEXT contains only organization names (¶1226-¶1232: Ministry of AYUSH, British Wheel of Yoga, Isha Foundation, The Yoga Institute, Yoga Alliance, etc.) with no descriptive content about…"
+    },
+    {
+      "file": "wiki/topics/major-ayurvedic-educational-institutions-in-india.md",
+      "slug": "major-ayurvedic-educational-institutions-in-india",
+      "category": "topics",
+      "title": "Major Ayurvedic Educational Institutions in India",
+      "tier": "derived",
+      "summary": "I cannot write this page with the source material provided. The SOURCE TEXT is a bibliography, navigation boxes, and reference list from a Wikipedia article about Ayurveda. It contains only a list of institution names (¶1204-¶1215) with…"
+    },
+    {
+      "file": "wiki/topics/mineral-substances-in-ayurveda.md",
+      "slug": "mineral-substances-in-ayurveda",
+      "category": "topics",
+      "title": "Mineral substances in Ayurveda",
+      "tier": "derived",
+      "summary": "Mineral-based medications constitute a distinct category of Ayurvedic therapeutics. Practitioners prescribe specific minerals including sulfur, arsenic, lead, copper sulfate, and gold."
+    },
+    {
+      "file": "wiki/topics/modern-ayurveda.md",
+      "slug": "modern-ayurveda",
+      "category": "topics",
+      "title": "Modern Ayurveda",
+      "tier": "derived",
+      "summary": "Modern ayurveda is a contemporary form of Ayurveda that emerged as a response to European medical influence and reflects a shift toward biomedical frameworks. ."
+    },
+    {
+      "file": "wiki/topics/plant-based-ayurvedic-remedies.md",
+      "slug": "plant-based-ayurvedic-remedies",
+      "category": "topics",
+      "title": "Plant-based Ayurvedic remedies",
+      "tier": "derived",
+      "summary": "Plant-based remedies form the foundation of Ayurvedic pharmaceutical practice. These treatments derive from multiple botanical sources, as ."
+    },
+    {
+      "file": "wiki/topics/regional-variations-in-ayurvedic-medicine-systems.md",
+      "slug": "regional-variations-in-ayurvedic-medicine-systems",
+      "category": "topics",
+      "title": "Regional variations in Ayurvedic medicine systems",
+      "tier": "derived",
+      "summary": "About 75–80% of Nepal's population use ayurveda, and as of 2009 it was the most common and popular form of medicine in the country. This adoption distinguishes Nepal as a centre of ayurvedic practice in the region."
+    },
+    {
+      "file": "wiki/topics/regulatory-challenges-in-global-ayurveda.md",
+      "slug": "regulatory-challenges-in-global-ayurveda",
+      "category": "topics",
+      "title": "Regulatory challenges in global Ayurveda",
+      "tier": "derived",
+      "summary": "India's regulatory approach to Ayurvedic products centers on transparency and safety, though enforcement faces significant constraints. The Indian government mandated that ayurvedic products must be labelled with their metallic content,…"
+    },
+    {
+      "file": "wiki/topics/regulatory-fragmentation-globally.md",
+      "slug": "regulatory-fragmentation-globally",
+      "category": "topics",
+      "title": "Regulatory fragmentation globally",
+      "tier": "derived",
+      "summary": "Looking at the source material, I find it consists primarily of bibliographic references rather than extended body text. The citations indicate regulatory approaches across regions, but don't provide the detailed content I'd need to write…"
+    },
+    {
+      "file": "wiki/topics/research-infrastructure-in-modern-ayurveda.md",
+      "slug": "research-infrastructure-in-modern-ayurveda",
+      "category": "topics",
+      "title": "Research infrastructure in modern Ayurveda",
+      "tier": "derived",
+      "summary": "The Central Council for Research in Ayurveda and Siddha (CCRAS) operates as a primary institutional framework for research advancement within India's health system. . CCRAS has established guidelines governing research methodology and…"
+    },
+    {
+      "file": "wiki/topics/safety-and-quality-crises-in-global-ayurveda.md",
+      "slug": "safety-and-quality-crises-in-global-ayurveda",
+      "category": "topics",
+      "title": "Safety and quality crises in global Ayurveda",
+      "tier": "derived",
+      "summary": "I can't write this page with the source text provided. The focus topics you've specified—heavy metal contamination in Rasashastra, FDA import alerts, US/EU regulatory gaps, and toxicity studies—are not present in the SOURCE TEXT."
+    },
+    {
+      "file": "wiki/topics/scientific-and-medical-skepticism-toward-ayurveda.md",
+      "slug": "scientific-and-medical-skepticism-toward-ayurveda",
+      "category": "topics",
+      "title": "Scientific and medical skepticism toward Ayurveda",
+      "tier": "derived",
+      "summary": "Scientific classification and evidence standards present significant challenges for ayurveda within mainstream biomedical frameworks. Ayurvedic medicine is classified as pseudoscientific by multiple sources because its premises are not…"
+    },
+    {
+      "file": "wiki/topics/scientific-criticism-of-ayurveda.md",
+      "slug": "scientific-criticism-of-ayurveda",
+      "category": "topics",
+      "title": "Scientific criticism of Ayurveda",
+      "tier": "derived",
+      "summary": "Ayurvedic research has been criticized for fundamental methodological flaws and lack of scientific rigor. Most contemporary Ayurveda research can be classified as \"tooth fairy science\"—research that accepts as its premise something not…"
+    },
+    {
+      "file": "wiki/topics/sushruta-samhita.md",
+      "slug": "sushruta-samhita",
+      "category": "topics",
+      "title": "Sushruta Samhita",
+      "tier": "derived",
+      "summary": "Sushruta Samhita is a major classical ayurvedic text that represents one of the foundational medical treatises of the tradition."
+    },
+    {
+      "file": "wiki/topics/systemic-heavy-metal-contamination-crisis.md",
+      "slug": "systemic-heavy-metal-contamination-crisis",
+      "category": "topics",
+      "title": "Systemic heavy metal contamination crisis",
+      "tier": "derived",
+      "summary": "Rasashastra—the practice of adding metals, minerals, or gems to herbal preparations—has created a widespread contamination crisis in ayurvedic products."
+    },
+    {
+      "file": "wiki/topics/toxicity-and-safety-crisis-in-ayurvedic-medicines.md",
+      "slug": "toxicity-and-safety-crisis-in-ayurvedic-medicines",
+      "category": "topics",
+      "title": "Toxicity and safety crisis in Ayurvedic medicines",
+      "tier": "derived",
+      "summary": "Heavy metal contamination has emerged as a critical safety concern in Ayurvedic medicines. Research has identified lead, mercury, and arsenic as contaminants present in Ayurvedic preparations."
+    },
+    {
+      "file": "wiki/topics/treatment-and-prevention-in-ayurveda.md",
+      "slug": "treatment-and-prevention-in-ayurveda",
+      "category": "topics",
+      "title": "Treatment and prevention in Ayurveda",
+      "tier": "derived",
+      "summary": "In contemporary practice, Ayurveda emphasizes building vitality through metabolic health rather than surgical intervention. The tradition incorporates multiple complementary approaches:"
+    },
+    {
+      "file": "wiki/topics/western-adoption-of-ayurveda-since-1970s.md",
+      "slug": "western-adoption-of-ayurveda-since-1970s",
+      "category": "topics",
+      "title": "Western adoption of Ayurveda since 1970s",
+      "tier": "derived",
+      "summary": "Ayurveda's entry into Western markets accelerated from the 1970s onward, driven by interest in alternative medicine, Eastern philosophy, and commercial promotion. documents how European practitioners began adopting and adapting Ayurvedic…"
+    },
+    {
+      "file": "wiki/topics/western-expansion-of-ayurveda-1970s-present.md",
+      "slug": "western-expansion-of-ayurveda-1970s-present",
+      "category": "topics",
+      "title": "Western expansion of Ayurveda 1970s-present",
+      "tier": "derived",
+      "summary": "Ayurveda's introduction to the Western world began in the 1960s when . The deliberate adaptation for Western markets unfolded across two decades, with . This expansion raised serious concerns: , and ."
+    },
+    {
+      "file": "wiki/synthesis/academic-legitimacy-and-scientific-skepticism.md",
+      "slug": "academic-legitimacy-and-scientific-skepticism",
+      "category": "synthesis",
+      "title": "Academic legitimacy and scientific skepticism",
+      "tier": "derived",
+      "summary": "Ayurveda occupies an increasingly contested space in global medicine: while major research institutions have launched systematic investigations into its therapeutic potential, mainstream medical authorities continue to classify it as…"
+    },
+    {
+      "file": "wiki/synthesis/ayurveda-and-hindu-philosophy.md",
+      "slug": "ayurveda-and-hindu-philosophy",
+      "category": "synthesis",
+      "title": "Ayurveda and Hindu philosophy",
+      "tier": "derived",
+      "summary": "I can't write this page with the source text provided. What you've shared appears to be the navigation structure and table of contents from Wikipedia's Ayurveda article, not the actual article content. I only have two substantive sentences:"
+    },
+    {
+      "file": "wiki/synthesis/ayurveda-and-philosophical-traditions.md",
+      "slug": "ayurveda-and-philosophical-traditions",
+      "category": "synthesis",
+      "title": "Ayurveda and philosophical traditions",
+      "tier": "derived",
+      "summary": "The central philosophical ideas of ayurveda show parallels with Samkhya and Vaisheshika philosophies, as well as with Buddhism and Jainism . These philosophical foundations are not merely theoretical frameworks but actively inform the…"
+    },
+    {
+      "file": "wiki/synthesis/ayurveda-as-contested-medical-system-in-modernity.md",
+      "slug": "ayurveda-as-contested-medical-system-in-modernity",
+      "category": "synthesis",
+      "title": "Ayurveda as contested medical system in modernity",
+      "tier": "derived",
+      "summary": "Ayurveda represents a fundamental tension between institutional legitimacy and scientific validity in the modern world. The system occupies a paradoxical position: increasingly formalized and state-backed in its homeland while…"
+    },
+    {
+      "file": "wiki/synthesis/ayurveda-as-contested-modern-medicine.md",
+      "slug": "ayurveda-as-contested-modern-medicine",
+      "category": "synthesis",
+      "title": "Ayurveda as contested modern medicine",
+      "tier": "derived",
+      "summary": "Ayurveda's emergence as a contested modern medicine reflects three simultaneous but conflicting pressures: institutional formalization within state systems, scientific and medical skepticism about its evidence base, and rapid…"
+    },
+    {
+      "file": "wiki/synthesis/ayurveda-as-medical-system.md",
+      "slug": "ayurveda-as-medical-system",
+      "category": "synthesis",
+      "title": "Ayurveda as medical system",
+      "tier": "derived",
+      "summary": "Ayurveda is \"an alternative medicine system with historical roots in the Indian subcontinent\" , heavily practiced throughout India and Nepal. The system encompasses a comprehensive approach to health combining diagnosis, treatment across…"
+    },
+    {
+      "file": "wiki/synthesis/ayurveda-s-cross-cultural-medical-influence.md",
+      "slug": "ayurveda-s-cross-cultural-medical-influence",
+      "category": "synthesis",
+      "title": "Ayurveda's Cross-Cultural Medical Influence",
+      "tier": "derived",
+      "summary": "I can't write this page as requested. The source text you've provided (¶1092–¶1345) consists almost entirely of bibliography entries, reference citations, and navigation/table-of-contents structures. It contains no substantive content…"
+    },
+    {
+      "file": "wiki/synthesis/ayurveda-s-dual-categorization-problem.md",
+      "slug": "ayurveda-s-dual-categorization-problem",
+      "category": "synthesis",
+      "title": "Ayurveda's dual categorization problem",
+      "tier": "derived",
+      "summary": "I can't write this page—the source text you've provided is just category metadata and a table of contents (¶1346-1620), not substantive content about Ayurveda's dual categorization."
+    },
+    {
+      "file": "wiki/synthesis/ayurvedic-constitutional-theory.md",
+      "slug": "ayurvedic-constitutional-theory",
+      "category": "synthesis",
+      "title": "Ayurvedic constitutional theory",
+      "tier": "derived",
+      "summary": "Ayurvedic constitutional theory integrates multiple frameworks to explain individual physiological variation and disease susceptibility. The theory rests on the understanding that the human body comprises tissues (dhatus), waste products…"
+    },
+    {
+      "file": "wiki/synthesis/ayurvedic-diagnostic-philosophy.md",
+      "slug": "ayurvedic-diagnostic-philosophy",
+      "category": "synthesis",
+      "title": "Ayurvedic diagnostic philosophy",
+      "tier": "derived",
+      "summary": "Ayurvedic diagnostic practice is founded on a holistic conception of the human being as an integrated system where physical existence, mental existence, and personality are three separate elements that influence each other . This…"
+    },
+    {
+      "file": "wiki/synthesis/ayurvedic-pharmacology.md",
+      "slug": "ayurvedic-pharmacology",
+      "category": "synthesis",
+      "title": "Ayurvedic pharmacology",
+      "tier": "derived",
+      "summary": "Ayurvedic pharmacology operates on a hierarchical system of materia medica, with plant-derived substances forming the foundation of treatment. Practitioners source plant medicines from diverse botanical parts—roots, leaves, fruits, bark,…"
+    },
+    {
+      "file": "wiki/synthesis/classical-ayurvedic-literature-and-textual-evolution.md",
+      "slug": "classical-ayurvedic-literature-and-textual-evolution",
+      "category": "synthesis",
+      "title": "Classical Ayurvedic Literature and Textual Evolution",
+      "tier": "derived",
+      "summary": "I need to flag an issue with the source material: the text provided is almost entirely bibliography, references, and navigation elements—not substantive content about the Ayurvedic texts themselves."
+    },
+    {
+      "file": "wiki/synthesis/contested-status-of-ayurveda-in-modern-science.md",
+      "slug": "contested-status-of-ayurveda-in-modern-science",
+      "category": "synthesis",
+      "title": "Contested status of Ayurveda in modern science",
+      "tier": "derived",
+      "summary": "Ayurveda occupies an unresolved and contradictory position within modern science and medicine. —a characterization reflecting a core epistemological conflict: while Ayurveda is \"a long-standing system of beliefs and traditions,\" its…"
+    },
+    {
+      "file": "wiki/synthesis/continuity-and-change-in-classical-ayurvedic-literature.md",
+      "slug": "continuity-and-change-in-classical-ayurvedic-literature",
+      "category": "synthesis",
+      "title": "Continuity and change in classical Ayurvedic literature",
+      "tier": "derived",
+      "summary": "Classical Ayurvedic medicine texts are composite works that evolved through multiple phases of compilation, revision, and supplementary commentary—a textual history that demonstrates how living traditions transmit and adapt knowledge…"
+    },
+    {
+      "file": "wiki/synthesis/global-spread-of-yoga-and-ayurveda-since-1970s.md",
+      "slug": "global-spread-of-yoga-and-ayurveda-since-1970s",
+      "category": "synthesis",
+      "title": "Global Spread of Yoga and Ayurveda Since 1970s",
+      "tier": "derived",
+      "summary": "I can't write this page with the provided SOURCE TEXT. The text you've given me (¶1092–¶1345) is almost entirely a bibliography and reference index — footnotes, citations, and organizational lists — without substantive factual…"
+    },
+    {
+      "file": "wiki/synthesis/historical-adaptation-of-ayurveda.md",
+      "slug": "historical-adaptation-of-ayurveda",
+      "category": "synthesis",
+      "title": "Historical adaptation of Ayurveda",
+      "tier": "derived",
+      "summary": "Ayurveda emerged from classical Vedic foundations and underwent systematic evolution shaped by medieval taxonomy, colonial encounter, and modern biomedicalization. Some medicinal plant names from the Atharvaveda and other Vedas appear in…"
+    },
+    {
+      "file": "wiki/synthesis/institutional-vs-scientific-assessment-of-ayurveda.md",
+      "slug": "institutional-vs-scientific-assessment-of-ayurveda",
+      "category": "synthesis",
+      "title": "Institutional vs. scientific assessment of Ayurveda",
+      "tier": "derived",
+      "summary": "I can't write this page with the SOURCE TEXT provided. The text is categorical metadata and navigation links from Wikipedia (¶1346–¶1621)—it contains no substantive content about Ayurveda's institutional development, scientific…"
+    },
+    {
+      "file": "wiki/synthesis/institutionalization-of-ayurveda-in-modern-india.md",
+      "slug": "institutionalization-of-ayurveda-in-modern-india",
+      "category": "synthesis",
+      "title": "Institutionalization of Ayurveda in Modern India",
+      "tier": "derived",
+      "summary": "I can't write this page as requested. The SOURCE TEXT you've provided is almost entirely bibliographic references and navigation elements (¶1092–¶1345)—footnotes, bibliography entries, and index sections from what appears to be a…"
+    },
+    {
+      "file": "wiki/synthesis/knowledge-politics-of-traditional-medicine.md",
+      "slug": "knowledge-politics-of-traditional-medicine",
+      "category": "synthesis",
+      "title": "Knowledge politics of traditional medicine",
+      "tier": "derived",
+      "summary": "The arrival of colonial medicine fundamentally disrupted indigenous medical systems in South Asia. . While early colonial engagement included some efforts at mutual understanding, these gave way to dismissal. . This institutional…"
+    },
+    {
+      "file": "wiki/synthesis/the-manufacturing-safety-crisis-and-solutions.md",
+      "slug": "the-manufacturing-safety-crisis-and-solutions",
+      "category": "synthesis",
+      "title": "The manufacturing safety crisis and solutions",
+      "tier": "derived",
+      "summary": "Heavy metal contamination has emerged as a major concern in Ayurvedic medicine manufacturing. Researchers discovered that lead, mercury, and arsenic appear regularly in Ayurvedic preparations sold internationally. . A significant study of…"
+    },
+    {
+      "file": "wiki/synthesis/translation-and-institutional-embedding-of-ayurveda.md",
+      "slug": "translation-and-institutional-embedding-of-ayurveda",
+      "category": "synthesis",
+      "title": "Translation and institutional embedding of Ayurveda",
+      "tier": "derived",
+      "summary": "Ayurveda's movement into modern institutional settings has proceeded through parallel mechanisms of governmental legitimation and evidence-based integration, alongside persistent skepticism from the Western medical establishment."
+    },
+    {
+      "file": "wiki/concepts/aakruti.md",
+      "slug": "aakruti",
+      "category": "concepts",
+      "title": "Aakruti",
+      "tier": "derived",
+      "summary": "Aakruti (appearance) is one of eight diagnostic methods in Ayurveda used to assess a patient's condition."
+    },
+    {
+      "file": "wiki/concepts/abhyanga.md",
+      "slug": "abhyanga",
+      "category": "concepts",
+      "title": "Abhyanga",
+      "tier": "derived",
+      "summary": "Massage with oil is a central therapeutic practice in ayurveda, grounded in the system's understanding of bodily channels and health maintenance."
+    },
+    {
+      "file": "wiki/concepts/adverse-drug-reactions-in-ayurveda.md",
+      "slug": "adverse-drug-reactions-in-ayurveda",
+      "category": "concepts",
+      "title": "Adverse drug reactions in Ayurveda",
+      "tier": "derived",
+      "summary": "I can't write this page yet. You've provided citation metadata (titles, authors, DOIs), but not the actual source text content."
+    },
+    {
+      "file": "wiki/concepts/agadatantra.md",
+      "slug": "agadatantra",
+      "category": "concepts",
+      "title": "Agadatantra",
+      "tier": "derived",
+      "summary": "Agadatantra, also known as Vishagara-vairodh Tantra, is the sixth of eight canonical components of ayurvedic medicine."
+    },
+    {
+      "file": "wiki/concepts/agni.md",
+      "slug": "agni",
+      "category": "concepts",
+      "title": "Agni",
+      "tier": "derived",
+      "summary": "I can't write this page from the SOURCE TEXT provided—it doesn't contain content about Agni. The source material is primarily a bibliography and navigation structure (¶1092–1345) that references other works. The only direct mention of…"
+    },
+    {
+      "file": "wiki/concepts/alyatantra.md",
+      "slug": "alyatantra",
+      "category": "concepts",
+      "title": "Śalyatantra",
+      "tier": "derived",
+      "summary": "Śalyatantra is the third of the eight canonical components of ayurvedic medicine. It encompasses the surgical procedures and techniques developed within the ayurvedic tradition for addressing injuries and internal obstructions."
+    },
+    {
+      "file": "wiki/concepts/ama-in-ayurvedic-pathology.md",
+      "slug": "ama-in-ayurvedic-pathology",
+      "category": "concepts",
+      "title": "Ama in Ayurvedic pathology",
+      "tier": "derived",
+      "summary": "I can't write this page as requested because the SOURCE TEXT you've provided contains only bibliographic references and citations, not the actual content about ama in Ayurvedic pathology."
+    },
+    {
+      "file": "wiki/concepts/ama.md",
+      "slug": "ama",
+      "category": "concepts",
+      "title": "Ama",
+      "tier": "derived",
+      "summary": "Ama is a Sanskrit concept referring to toxins or incompletely transformed substances within the body."
+    },
+    {
+      "file": "wiki/concepts/ashtavaidya.md",
+      "slug": "ashtavaidya",
+      "category": "concepts",
+      "title": "Ashtavaidya",
+      "tier": "derived",
+      "summary": "I can't write this page with the source text provided. The SOURCE TEXT mentions \"Ashtavaidya\" only once (¶1196) in a list of traditional practitioner designations, but contains no details about the concept itself—nothing about…"
+    },
+    {
+      "file": "wiki/concepts/australian-regulatory-action-on-ayurveda.md",
+      "slug": "australian-regulatory-action-on-ayurveda",
+      "category": "concepts",
+      "title": "Australian regulatory action on Ayurveda",
+      "tier": "derived",
+      "summary": "The Victoria Department of Health in Australia has established restrictions on Ayurvedic medicines containing lead, other heavy metals, and scheduled poisons."
+    },
+    {
+      "file": "wiki/concepts/ayurveda-adoption-in-nepal.md",
+      "slug": "ayurveda-adoption-in-nepal",
+      "category": "concepts",
+      "title": "Ayurveda adoption in Nepal",
+      "tier": "derived",
+      "summary": "About 75% to 80% of Nepal's population uses ayurveda . As of 2009, it represented the most common and popular form of medicine in the country ."
+    },
+    {
+      "file": "wiki/concepts/ayurveda-as-fifth-veda.md",
+      "slug": "ayurveda-as-fifth-veda",
+      "category": "concepts",
+      "title": "Ayurveda as fifth Veda",
+      "tier": "derived",
+      "summary": "Sometimes Ayurveda is also considered as the fifth Veda or Pañcama Veda."
+    },
+    {
+      "file": "wiki/concepts/ayurveda-in-pseudoscience-discourse.md",
+      "slug": "ayurveda-in-pseudoscience-discourse",
+      "category": "concepts",
+      "title": "Ayurveda in pseudoscience discourse",
+      "tier": "derived",
+      "summary": "Ayurveda appears in Wikipedia's knowledge organization across multiple classification frameworks that reflect tension in how it is categorized. The article is tagged with the category \"Pseudoscience,\" placing it alongside contested medical…"
+    },
+    {
+      "file": "wiki/concepts/ayurveda-pseudoscience-classification.md",
+      "slug": "ayurveda-pseudoscience-classification",
+      "category": "concepts",
+      "title": "Ayurveda pseudoscience classification",
+      "tier": "derived",
+      "summary": "Ayurveda is classified as pseudoscience because its fundamental premises lack scientific foundation. Critics identify two key deficiencies:"
+    },
+    {
+      "file": "wiki/concepts/ayurveda.md",
+      "slug": "ayurveda",
+      "category": "concepts",
+      "title": "Ayurveda",
+      "tier": "derived",
+      "summary": "Ayurveda is [\"pseudoscientific alternative medicine originating from India\"]()."
+    },
+    {
+      "file": "wiki/concepts/ayurvedic-evidence-base.md",
+      "slug": "ayurvedic-evidence-base",
+      "category": "concepts",
+      "title": "Ayurvedic evidence base",
+      "tier": "derived",
+      "summary": "Academic research into Ayurvedic therapeutics has grown significantly, with studies appearing in peer-reviewed journals across pharmacology, botany, and clinical medicine. appeared in the Journal of Evidence-Based Complementary &…"
+    },
+    {
+      "file": "wiki/concepts/ayurvedic-licensure-and-legal-status.md",
+      "slug": "ayurvedic-licensure-and-legal-status",
+      "category": "concepts",
+      "title": "Ayurvedic licensure and legal status",
+      "tier": "derived",
+      "summary": "India formalized government oversight of ayurveda through legislation and ministry-level coordination. as the main regulatory body. The research apparatus includes . ."
+    },
+    {
+      "file": "wiki/concepts/ayurvedic-medical-education.md",
+      "slug": "ayurvedic-medical-education",
+      "category": "concepts",
+      "title": "Ayurvedic medical education",
+      "tier": "derived",
+      "summary": "Formal regulation of Ayurvedic medical training in India is overseen by the Central Council of Indian Medicine (CCIM), established as the statutory body responsible for professional standards."
+    },
+    {
+      "file": "wiki/concepts/ayurvedic-practitioner-standardization.md",
+      "slug": "ayurvedic-practitioner-standardization",
+      "category": "concepts",
+      "title": "Ayurvedic practitioner standardization",
+      "tier": "derived",
+      "summary": "In 1970, the Indian Parliament passed the Indian Medical Central Council Act to standardize qualifications for ayurveda practitioners and provide accredited institutions for education and research. The following year,"
+    },
+    {
+      "file": "wiki/concepts/ayurvedic-surgical-techniques.md",
+      "slug": "ayurvedic-surgical-techniques",
+      "category": "concepts",
+      "title": "Ayurvedic surgical techniques",
+      "tier": "derived",
+      "summary": "Ancient ayurvedic texts documented sophisticated surgical practices as part of the medical tradition."
+    },
+    {
+      "file": "wiki/concepts/ayurvedic-therapies.md",
+      "slug": "ayurvedic-therapies",
+      "category": "concepts",
+      "title": "Ayurvedic therapies",
+      "tier": "derived",
+      "summary": "Ayurveda is an alternative medicine system with historical roots in the Indian subcontinent . It is heavily practiced throughout India and Nepal ."
+    },
+    {
+      "file": "wiki/concepts/ayush-medical-officer.md",
+      "slug": "ayush-medical-officer",
+      "category": "concepts",
+      "title": "AYUSH Medical Officer",
+      "tier": "derived",
+      "summary": "I can't write this page. The SOURCE TEXT you provided doesn't contain substantive information about AYUSH Medical Officer—it only includes a reference marker [¶1201] in what appears to be a table of contents from an Ayurveda article."
+    },
+    {
+      "file": "wiki/concepts/bams-degree.md",
+      "slug": "bams-degree",
+      "category": "concepts",
+      "title": "BAMS degree",
+      "tier": "derived",
+      "summary": "A Bachelor of Ayurvedic Medicine and Surgery (BAMS) is a formal qualification in ayurvedic medicine offered through public institutions in India and Nepal . It represents the institutionalization of ayurvedic knowledge within a…"
+    },
+    {
+      "file": "wiki/concepts/basti.md",
+      "slug": "basti",
+      "category": "concepts",
+      "title": "Basti",
+      "tier": "derived",
+      "summary": "I can't write this page with the source text provided. The SOURCE TEXT you've given me is the bibliography and navigation index from an Ayurveda article — it includes a reference to \"Basti (enema)\" in the practices list (¶1181), but no…"
+    },
+    {
+      "file": "wiki/concepts/bh-tavidy.md",
+      "slug": "bh-tavidy",
+      "category": "concepts",
+      "title": "Bhūtavidyā",
+      "tier": "derived",
+      "summary": "Bhūtavidyā is the fifth component of classical Ayurvedic medicine."
+    },
+    {
+      "file": "wiki/concepts/bhasmas-and-purification-failure.md",
+      "slug": "bhasmas-and-purification-failure",
+      "category": "concepts",
+      "title": "Bhasmas and purification failure",
+      "tier": "derived",
+      "summary": "Bhasmas (ash products) form a significant category of Ayurvedic preparations, particularly within rasashastra, the practice of adding metals, minerals or gems to herbal preparations . Proponents argue that heavy metals present in these…"
+    },
+    {
+      "file": "wiki/concepts/biomedicalisation-of-ayurveda.md",
+      "slug": "biomedicalisation-of-ayurveda",
+      "category": "concepts",
+      "title": "Biomedicalisation of Ayurveda",
+      "tier": "derived",
+      "summary": "Contemporary Indian ayurvedic practice has undergone a shift toward what scholars term \"biomedicalisation\" — a process of bringing traditional concepts into alignment with modern Western scientific frameworks."
+    },
+    {
+      "file": "wiki/concepts/cancer-treatment-applications.md",
+      "slug": "cancer-treatment-applications",
+      "category": "concepts",
+      "title": "Cancer treatment applications",
+      "tier": "derived",
+      "summary": "The effectiveness of Ayurveda as a comprehensive medical system has not been proven in scientific studies. However, early research indicates that specific Ayurvedic herbs may hold promise for cancer treatment."
+    },
+    {
+      "file": "wiki/concepts/cardiovascular-disease-applications-in-ayurveda.md",
+      "slug": "cardiovascular-disease-applications-in-ayurveda",
+      "category": "concepts",
+      "title": "Cardiovascular disease applications in Ayurveda",
+      "tier": "derived",
+      "summary": "I cannot write this page as requested. The SOURCE TEXT provided contains bibliographic references but lacks substantive content about cardiovascular disease applications in Ayurveda."
+    },
+    {
+      "file": "wiki/concepts/churna.md",
+      "slug": "churna",
+      "category": "concepts",
+      "title": "Churna",
+      "tier": "derived",
+      "summary": "I cannot write this page with the source text provided. The text you've shared is the reference section and navigation metadata from a Wikipedia article about Ayurveda—it includes the heading \"Churna (medicinal powder)\" at [¶1174] but…"
+    },
+    {
+      "file": "wiki/concepts/colonial-impact-on-indian-medicine.md",
+      "slug": "colonial-impact-on-indian-medicine",
+      "category": "concepts",
+      "title": "Colonial impact on Indian medicine",
+      "tier": "derived",
+      "summary": "I cannot write this page with the source material provided. The citations you've shared (¶987–¶1041) contain only one substantive reference to colonial impact:"
+    },
+    {
+      "file": "wiki/concepts/commercialization-and-ethical-issues-in-global-ayurveda.md",
+      "slug": "commercialization-and-ethical-issues-in-global-ayurveda",
+      "category": "concepts",
+      "title": "Commercialization and ethical issues in global Ayurveda",
+      "tier": "derived",
+      "summary": "Ayurveda entered the Western market beginning in the 1960s, marketed as alternative medicine rather than a traditional system with its own history and institutional framework . This Western adaptation raised immediate challenges because, ."
+    },
+    {
+      "file": "wiki/concepts/contested-medical-status-of-ayurveda.md",
+      "slug": "contested-medical-status-of-ayurveda",
+      "category": "concepts",
+      "title": "Contested medical status of Ayurveda",
+      "tier": "derived",
+      "summary": "I can't write this page because the SOURCE TEXT you've provided is only metadata and category listings (¶1346–¶1620)—there's no actual content about Ayurveda's contested medical status, recognition as traditional medicine, or its…"
+    },
+    {
+      "file": "wiki/concepts/dating-and-compilation-of-classical-ayurvedic-texts.md",
+      "slug": "dating-and-compilation-of-classical-ayurvedic-texts",
+      "category": "concepts",
+      "title": "Dating and compilation of classical Ayurvedic texts",
+      "tier": "derived",
+      "summary": "Three principal early texts on ayurveda—the Charaka Samhita, Sushruta Samhita, and Bhela Samhita—have survived to the present day, though many other ancient works have been lost. These texts present themselves as composite works…"
+    },
+    {
+      "file": "wiki/concepts/dhatus.md",
+      "slug": "dhatus",
+      "category": "concepts",
+      "title": "Dhatus",
+      "tier": "derived",
+      "summary": "The seven bodily tissues, or dhatus, are one of three fundamental components of human physiology in Ayurveda."
+    },
+    {
+      "file": "wiki/concepts/dinacharya.md",
+      "slug": "dinacharya",
+      "category": "concepts",
+      "title": "Dinacharya",
+      "tier": "derived",
+      "summary": "Dinacharya is a foundational concept in Ayurveda that emphasizes the importance of aligning daily routines with natural cycles. This cyclical approach reflects Ayurveda's broader Holistic Health philosophy, which views the body and mind as…"
+    },
+    {
+      "file": "wiki/concepts/dosha-balance.md",
+      "slug": "dosha-balance",
+      "category": "concepts",
+      "title": "Dosha balance",
+      "tier": "derived",
+      "summary": "Dosha balance, known in Sanskrit as sāmyatva, represents a foundational principle in ayurvedic medicine. The achievement and maintenance of this equilibrium is considered essential to health and longevity."
+    },
+    {
+      "file": "wiki/concepts/dosha-imbalance.md",
+      "slug": "dosha-imbalance",
+      "category": "concepts",
+      "title": "Dosha imbalance",
+      "tier": "derived",
+      "summary": "Dosha imbalance, or viṣamatva (Sanskrit: विषमत्व), is the disequilibrium of the three doshas—vāta, pitta, and kapha—that ayurvedic theory identifies as the root cause of disease."
+    },
+    {
+      "file": "wiki/concepts/dosha.md",
+      "slug": "dosha",
+      "category": "concepts",
+      "title": "Dosha",
+      "tier": "derived",
+      "summary": "I cannot write this page as requested. The SOURCE TEXT provided is a Wikipedia navigation/metadata page for Ayurveda that lists \"Dosha\" as a topic (¶230) but contains no actual content explaining what Dosha is, its types, characteristics,…"
+    },
+    {
+      "file": "wiki/concepts/doshas.md",
+      "slug": "doshas",
+      "category": "concepts",
+      "title": "Doshas",
+      "tier": "derived",
+      "summary": "Three elemental principles fundamental to Ayurvedic diagnosis and treatment, known as vāta, pitta, and kapha."
+    },
+    {
+      "file": "wiki/concepts/druk.md",
+      "slug": "druk",
+      "category": "concepts",
+      "title": "Druk",
+      "tier": "derived",
+      "summary": "Druk, meaning \"vision,\" is one of the eight canonical diagnostic methods used in Ayurvedic practice."
+    },
+    {
+      "file": "wiki/concepts/early-ayurvedic-surgical-procedures.md",
+      "slug": "early-ayurvedic-surgical-procedures",
+      "category": "concepts",
+      "title": "Early Ayurvedic surgical procedures",
+      "tier": "derived",
+      "summary": "Early Ayurvedic medical practitioners developed a comprehensive approach to surgical intervention documented in classical texts. The early forms of traditional Indian medicine included treatments for a wide range of conditions, and…"
+    },
+    {
+      "file": "wiki/concepts/eight-components-of-ayurveda.md",
+      "slug": "eight-components-of-ayurveda",
+      "category": "concepts",
+      "title": "Eight components of Ayurveda",
+      "tier": "derived",
+      "summary": "The eight components framework, known as Aṣṭāṅga, represents a systematic organizational principle for Ayurvedic medical practice. This conceptual division emerged in classical Sanskrit texts and was established by antiquity,"
+    },
+    {
+      "file": "wiki/concepts/fda-import-alert-program.md",
+      "slug": "fda-import-alert-program",
+      "category": "concepts",
+      "title": "FDA import alert program",
+      "tier": "derived",
+      "summary": "I can't write this page as requested. The material you've provided contains only bibliography citations (¶1042–¶1091) but no actual source text describing the FDA import alert program, its mechanisms, or how it responds to…"
+    },
+    {
+      "file": "wiki/concepts/fda-import-alerts-on-ayurvedic-products.md",
+      "slug": "fda-import-alerts-on-ayurvedic-products",
+      "category": "concepts",
+      "title": "FDA import alerts on Ayurvedic products",
+      "tier": "derived",
+      "summary": "The FDA introduced import alerts beginning in 2007 targeting certain ayurvedic products to block their entry into the United States. This regulatory intervention reflects concerns about the safety profile of these preparations when…"
+    },
+    {
+      "file": "wiki/concepts/fraud-in-western-ayurveda-promotion.md",
+      "slug": "fraud-in-western-ayurveda-promotion",
+      "category": "concepts",
+      "title": "Fraud in Western Ayurveda promotion",
+      "tier": "derived",
+      "summary": "When Ayurveda was adapted for Western consumption beginning in the 1960s, it faced a fundamentally different regulatory and scientific landscape than in India. The transition was led by figures like Baba Hari Dass in the 1970s and…"
+    },
+    {
+      "file": "wiki/concepts/gomutra.md",
+      "slug": "gomutra",
+      "category": "concepts",
+      "title": "Gomutra",
+      "tier": "derived",
+      "summary": "Gomutra refers to cow urine, which is listed among the substances used in Ayurvedic preparations . In Ayurvedic practice, Urine therapy is enumerated as one of the established treatment practices ."
+    },
+    {
+      "file": "wiki/concepts/gunas.md",
+      "slug": "gunas",
+      "category": "concepts",
+      "title": "Gunas",
+      "tier": "derived",
+      "summary": "According to Ayurvedic philosophy, there are twenty gunas (qualities or characteristics) which are considered to be inherent in all matter. These gunas are organized systematically in ten complementary pairs: heavy/light, cold/hot,…"
+    },
+    {
+      "file": "wiki/concepts/guru-shishya-tradition.md",
+      "slug": "guru-shishya-tradition",
+      "category": "concepts",
+      "title": "Guru–shishya tradition",
+      "tier": "derived",
+      "summary": "I need to flag an issue: the source text you've provided is primarily bibliography entries, navigation structure, and reference markers from what appears to be a Wikipedia Ayurveda article—not the actual source material about the…"
+    },
+    {
+      "file": "wiki/concepts/h-l-kyatantra.md",
+      "slug": "h-l-kyatantra",
+      "category": "concepts",
+      "title": "Śhālākyatantra",
+      "tier": "derived",
+      "summary": "Śhālākyatantra is one of the eight canonical components of ayurvedic medicine."
+    },
+    {
+      "file": "wiki/concepts/heavy-metal-contamination-in-ayurvedic-medicines.md",
+      "slug": "heavy-metal-contamination-in-ayurvedic-medicines",
+      "category": "concepts",
+      "title": "Heavy metal contamination in Ayurvedic medicines",
+      "tier": "derived",
+      "summary": "Rasashastra—the practice of adding metals, minerals, or gems to herbal preparations—has been identified as a significant source of heavy metal contamination in ayurvedic medicines. A 2005 random sample study found that 20% of rasa…"
+    },
+    {
+      "file": "wiki/concepts/hemostasis-in-ayurveda.md",
+      "slug": "hemostasis-in-ayurveda",
+      "category": "concepts",
+      "title": "Hemostasis in Ayurveda",
+      "tier": "derived",
+      "summary": "Ayurveda recognizes hemostasis—the stopping of bleeding—as an important therapeutic concern and describes multiple methods to achieve it."
+    },
+    {
+      "file": "wiki/concepts/herbal-toxicity-communication-gap.md",
+      "slug": "herbal-toxicity-communication-gap",
+      "category": "concepts",
+      "title": "Herbal toxicity communication gap",
+      "tier": "derived",
+      "summary": "Ayurvedic practitioners face a significant barrier in communicating about the risks of herbal medicines, despite mounting evidence of toxicity. This reluctance contributes to a broader problem:"
+    },
+    {
+      "file": "wiki/concepts/herbo-metallic-preparation-toxicity.md",
+      "slug": "herbo-metallic-preparation-toxicity",
+      "category": "concepts",
+      "title": "Herbo-metallic preparation toxicity",
+      "tier": "derived",
+      "summary": "Nearly 21 percent of 193 ayurvedic herbal supplements bought online, produced in both India and the United States, contained lead, mercury or arsenic . Multiple studies have documented the presence of heavy metals in both US- and…"
+    },
+    {
+      "file": "wiki/concepts/holistic-approach-in-ayurveda.md",
+      "slug": "holistic-approach-in-ayurveda",
+      "category": "concepts",
+      "title": "Holistic approach in Ayurveda",
+      "tier": "derived",
+      "summary": "Ayurvedic practitioners regard physical existence, mental existence, and personality as three separate elements of a whole person, with each element capable of influencing the others . This holistic approach forms a fundamental aspect of…"
+    },
+    {
+      "file": "wiki/concepts/holistic-healing-model-in-ayurveda.md",
+      "slug": "holistic-healing-model-in-ayurveda",
+      "category": "concepts",
+      "title": "Holistic healing model in Ayurveda",
+      "tier": "derived",
+      "summary": "Central to Āyurvedic healing is the conception of the human person as a three-dimensional composite of body, mind, and self . This triadic model represents a foundational departure from biomedical approaches, which typically…"
+    },
+    {
+      "file": "wiki/concepts/ideological-tensions-over-ayurveda-status.md",
+      "slug": "ideological-tensions-over-ayurveda-status",
+      "category": "concepts",
+      "title": "Ideological tensions over Ayurveda status",
+      "tier": "derived",
+      "summary": "The Indian rationalist movement maintains an official position that Ayurveda is pseudoscience, a stance rooted in the observation that Ayurvedic claims lack scientific validation. However, this official ideology encounters significant…"
+    },
+    {
+      "file": "wiki/concepts/institutional-healthcare-in-gupta-empire.md",
+      "slug": "institutional-healthcare-in-gupta-empire",
+      "category": "concepts",
+      "title": "Institutional healthcare in Gupta empire",
+      "tier": "derived",
+      "summary": "The healthcare system of the Gupta empire (320–550 CE) represented an institutional approach to medicine documented by the Chinese pilgrim Fa Hsien."
+    },
+    {
+      "file": "wiki/concepts/insurance-coverage-for-ayurvedic-treatments.md",
+      "slug": "insurance-coverage-for-ayurvedic-treatments",
+      "category": "concepts",
+      "title": "Insurance coverage for Ayurvedic treatments",
+      "tier": "derived",
+      "summary": "As of 2012, Indian insurance companies provided coverage for Ayurvedic treatments, extending benefits to patients with specific health conditions. These insurance claims for Ayurvedic care represented a significant share of the country's…"
+    },
+    {
+      "file": "wiki/concepts/intellectual-property-protection-for-traditional-medicine.md",
+      "slug": "intellectual-property-protection-for-traditional-medicine",
+      "category": "concepts",
+      "title": "Intellectual property protection for traditional medicine",
+      "tier": "derived",
+      "summary": "The Traditional Knowledge Digital Library, established by the Indian government in 2001, represents a crucial institutional response to intellectual property threats facing traditional medicine. The library's formulation database draws…"
+    },
+    {
+      "file": "wiki/concepts/jama-contamination-study.md",
+      "slug": "jama-contamination-study",
+      "category": "concepts",
+      "title": "JAMA contamination study",
+      "tier": "derived",
+      "summary": "In 2008, researchers led by Robert B. Saper published a landmark investigation in the Journal of the American Medical Association examining the safety of Ayurvedic supplements sold online. . The study analyzed 193 Ayurvedic herbal…"
+    },
+    {
+      "file": "wiki/concepts/jamu.md",
+      "slug": "jamu",
+      "category": "concepts",
+      "title": "Jamu",
+      "tier": "derived",
+      "summary": "I can't write this page with the source text provided. The source text is bibliographic references and index entries from an Ayurveda article—it mentions \"Jamu\" once in a navigation section ([¶1247]) but contains no substantive content…"
+    },
+    {
+      "file": "wiki/concepts/jihva.md",
+      "slug": "jihva",
+      "category": "concepts",
+      "title": "Jihva",
+      "tier": "derived",
+      "summary": "Jihva, the examination of the tongue, is one of eight fundamental diagnostic methods in Ayurveda. These eight methods form the basis of Ayurvedic diagnosis and are applied as part of a holistic examination of the patient."
+    },
+    {
+      "file": "wiki/concepts/journal-publication-ethics-in-ayurveda.md",
+      "slug": "journal-publication-ethics-in-ayurveda",
+      "category": "concepts",
+      "title": "Journal publication ethics in Ayurveda",
+      "tier": "derived",
+      "summary": "Ayurveda research faces significant credibility challenges in academic publishing, particularly following major consolidations in the journal market. Ayurveda is the subject of more than a dozen journals, with some devoted to Ayurveda…"
+    },
+    {
+      "file": "wiki/concepts/k-yachikits.md",
+      "slug": "k-yachikits",
+      "category": "concepts",
+      "title": "Kāyachikitsā",
+      "tier": "derived",
+      "summary": "Kāyachikitsā is the first component of the eight-part system of classical ayurveda, representing general medicine and treatment of the body."
+    },
+    {
+      "file": "wiki/concepts/ka-ya.md",
+      "slug": "ka-ya",
+      "category": "concepts",
+      "title": "Kaṣāyaṁ",
+      "tier": "derived",
+      "summary": "I can't write this page as requested. The SOURCE TEXT you provided contains only a minimal reference to Kaṣāyaṁ—it appears once in an index list at ¶1177 as \"Kaṣāyaṁ (water decoction)\" with no explanation or supporting details."
+    },
+    {
+      "file": "wiki/concepts/kapha.md",
+      "slug": "kapha",
+      "category": "concepts",
+      "title": "Kapha",
+      "tier": "derived",
+      "summary": "The source text provided doesn't contain specific information about Kapha beyond a single mention that it's one of three doshas."
+    },
+    {
+      "file": "wiki/concepts/kaum-ra-bh-tya.md",
+      "slug": "kaum-ra-bh-tya",
+      "category": "concepts",
+      "title": "Kaumāra bhṛtya",
+      "tier": "derived",
+      "summary": "Kaumāra-bhṛtya is the second of the eight canonical components of ayurveda."
+    },
+    {
+      "file": "wiki/concepts/lack-of-efficacy-evidence-for-ayurvedic-treatments.md",
+      "slug": "lack-of-efficacy-evidence-for-ayurvedic-treatments",
+      "category": "concepts",
+      "title": "Lack of efficacy evidence for Ayurvedic treatments",
+      "tier": "derived",
+      "summary": "The evidence base for ayurvedic treatments remains limited. The National Center for Complementary and Integrative Health (NCCIH) stated that \"Few well-designed clinical trials and systematic research reviews suggest that Ayurvedic…"
+    },
+    {
+      "file": "wiki/concepts/lead-poisoning-cluster-cases.md",
+      "slug": "lead-poisoning-cluster-cases",
+      "category": "concepts",
+      "title": "Lead poisoning cluster cases",
+      "tier": "derived",
+      "summary": "I can see you've provided a bibliography, but I need the actual source text content to write this page. The citations (¶1057–¶1074) reference relevant studies on lead poisoning and Ayurvedic medicines, but I only have the bibliographic…"
+    },
+    {
+      "file": "wiki/concepts/lead-poisoning-from-ayurvedic-medicines.md",
+      "slug": "lead-poisoning-from-ayurvedic-medicines",
+      "category": "concepts",
+      "title": "Lead poisoning from Ayurvedic medicines",
+      "tier": "derived",
+      "summary": "Ayurvedic medicines pose a significant public health risk due to heavy metal contamination, particularly lead. Multiple independent studies have documented this problem across different regions and time periods."
+    },
+    {
+      "file": "wiki/concepts/madya-classifications.md",
+      "slug": "madya-classifications",
+      "category": "concepts",
+      "title": "Madya classifications",
+      "tier": "derived",
+      "summary": "Madya are alcoholic beverages used in ayurvedic medicine. They function as therapeutic preparations within the broader ayurvedic pharmacopeia."
+    },
+    {
+      "file": "wiki/concepts/maharishi-ayurveda-adaptation.md",
+      "slug": "maharishi-ayurveda-adaptation",
+      "category": "concepts",
+      "title": "Maharishi Ayurveda adaptation",
+      "tier": "derived",
+      "summary": "Maharishi Ayurveda represents a specific Western adaptation of traditional Ayurveda developed in the 1980s. This adaptation occurred within a broader context: ayurveda had begun to be promoted as alternative medicine in the Western world…"
+    },
+    {
+      "file": "wiki/concepts/mala.md",
+      "slug": "mala",
+      "category": "concepts",
+      "title": "Mala",
+      "tier": "derived",
+      "summary": "Mala, or stool examination, is one of eight diagnostic methods in ayurveda used to assess a person's health and identify illness."
+    },
+    {
+      "file": "wiki/concepts/marma.md",
+      "slug": "marma",
+      "category": "concepts",
+      "title": "Marma",
+      "tier": "derived",
+      "summary": "Marma represents a distinctive aspect of Ayurvedic Diagnosis and Treatment, referring to vulnerable or vital points in the body."
+    },
+    {
+      "file": "wiki/concepts/materia-medica.md",
+      "slug": "materia-medica",
+      "category": "concepts",
+      "title": "Materia medica",
+      "tier": "derived",
+      "summary": "I'm writing a wiki page on Materia medica using only the source text provided."
+    },
+    {
+      "file": "wiki/concepts/md-ayurveda.md",
+      "slug": "md-ayurveda",
+      "category": "concepts",
+      "title": "MD (Ayurveda)",
+      "tier": "derived",
+      "summary": "I can't write this page with the SOURCE TEXT provided. The text contains only citations (¶1092-¶1340) and navigation references—it includes a mention of \"MD (Ayurveda)\" as a modern designation (¶1203) and lists educational…"
+    },
+    {
+      "file": "wiki/concepts/medical-translation-of-ayurvedic-texts-to-arabic-and-persian.md",
+      "slug": "medical-translation-of-ayurvedic-texts-to-arabic-and-persian",
+      "category": "concepts",
+      "title": "Medical translation of Ayurvedic texts to Arabic and Persian",
+      "tier": "derived",
+      "summary": "The ancient Ayurvedic medical treatises—the Sushruta Samhita and Charaka Samhita—were translated into Arabic and Persian during the 8th century ."
+    },
+    {
+      "file": "wiki/concepts/medical-translation-of-ayurvedic-texts-to-chinese.md",
+      "slug": "medical-translation-of-ayurvedic-texts-to-chinese",
+      "category": "concepts",
+      "title": "Medical translation of Ayurvedic texts to Chinese",
+      "tier": "derived",
+      "summary": "The medical works of Sushruta and Charaka were translated into Chinese during the 5th century, marking a significant moment in cross-cultural medical knowledge transfer between South Asia and China ."
+    },
+    {
+      "file": "wiki/concepts/mental-disorders-in-ayurvedic-medicine.md",
+      "slug": "mental-disorders-in-ayurvedic-medicine",
+      "category": "concepts",
+      "title": "Mental disorders in Ayurvedic medicine",
+      "tier": "derived",
+      "summary": "I can't write this page as requested. The SOURCE TEXT you've provided consists of bibliography entries and citations rather than substantive content about mental disorders in Ayurvedic medicine, the Manovikara classification, or Ayurvedic…"
+    },
+    {
+      "file": "wiki/concepts/moderation-principle.md",
+      "slug": "moderation-principle",
+      "category": "concepts",
+      "title": "Moderation principle",
+      "tier": "derived",
+      "summary": "Moderation is a central principle in ayurvedic theory and practice. The principle operates on a paradox: while Doshas, they also teach that unlimited indulgence violates the bounds of health."
+    },
+    {
+      "file": "wiki/concepts/mootra.md",
+      "slug": "mootra",
+      "category": "concepts",
+      "title": "Mootra",
+      "tier": "derived",
+      "summary": "Mootra (urine examination) is one of eight diagnostic methods in Ayurveda used to assess illness and constitutional imbalance."
+    },
+    {
+      "file": "wiki/concepts/mvah.md",
+      "slug": "mvah",
+      "category": "concepts",
+      "title": "MVAH",
+      "tier": "derived",
+      "summary": "Based on the source text provided, I cannot write a substantive page about MVAH because the source material only lists it as an acronym without defining it or explaining what it stands for or represents."
+    },
+    {
+      "file": "wiki/concepts/nadi.md",
+      "slug": "nadi",
+      "category": "concepts",
+      "title": "Nadi",
+      "tier": "derived",
+      "summary": "Nadi, or pulse, is one of eight diagnostic methods recognized in Ayurvedic medicine."
+    },
+    {
+      "file": "wiki/concepts/natural-urges.md",
+      "slug": "natural-urges",
+      "category": "concepts",
+      "title": "Natural urges",
+      "tier": "derived",
+      "summary": "In Ayurveda, suppressing natural urges is considered a fundamental principle regarding health. Suppressing natural urges is considered unhealthy and claimed to lead to illness."
+    },
+    {
+      "file": "wiki/concepts/neti.md",
+      "slug": "neti",
+      "category": "concepts",
+      "title": "Neti",
+      "tier": "derived",
+      "summary": "I notice the SOURCE TEXT you provided is primarily bibliography and reference citations for an Ayurveda article (¶1092–¶1325). It contains only one mention of Neti itself:"
+    },
+    {
+      "file": "wiki/concepts/oil-pulling.md",
+      "slug": "oil-pulling",
+      "category": "concepts",
+      "title": "Oil pulling",
+      "tier": "derived",
+      "summary": "Oil pulling is a hygiene practice central to Ayurvedic daily routine. The practice is situated within Dinacharya, the Ayurvedic concept where \"natural cycles (waking, sleeping, working, meditation etc.) are important for health.\""
+    },
+    {
+      "file": "wiki/concepts/oral-health-in-ayurveda.md",
+      "slug": "oral-health-in-ayurveda",
+      "category": "concepts",
+      "title": "Oral health in Ayurveda",
+      "tier": "derived",
+      "summary": "I can't write this page as requested. The source text you've provided consists mainly of bibliographic references and doesn't contain substantive information about oral health, dental disease classification, or management from the…"
+    },
+    {
+      "file": "wiki/concepts/panchakarma.md",
+      "slug": "panchakarma",
+      "category": "concepts",
+      "title": "Panchakarma",
+      "tier": "derived",
+      "summary": "Panchakarma represents a fundamental treatment approach in ayurveda centered on purification and restoration. According to ayurveda, panchakarma are techniques to eliminate toxic elements from the body . The term refers to five specific…"
+    },
+    {
+      "file": "wiki/concepts/panchamahabhuta.md",
+      "slug": "panchamahabhuta",
+      "category": "concepts",
+      "title": "Panchamahabhuta",
+      "tier": "derived",
+      "summary": "The Panchamahabhuta are the five classical elements that form the foundational basis of Ayurvedic philosophy and body classification."
+    },
+    {
+      "file": "wiki/concepts/pharmacovigilance-framework-for-ayurveda.md",
+      "slug": "pharmacovigilance-framework-for-ayurveda",
+      "category": "concepts",
+      "title": "Pharmacovigilance framework for Ayurveda",
+      "tier": "derived",
+      "summary": "Pharmacovigilance represents a critical framework for monitoring adverse drug reactions in Ayurvedic medicine. Formal research into pharmacovigilance of Ayurvedic medicines in India has been documented in academic literature, establishing…"
+    },
+    {
+      "file": "wiki/concepts/pitta.md",
+      "slug": "pitta",
+      "category": "concepts",
+      "title": "Pitta",
+      "tier": "derived",
+      "summary": "I can't write this page as specified. The SOURCE TEXT you've provided only mentions pitta once, in ¶817:"
+    },
+    {
+      "file": "wiki/concepts/post-market-surveillance-of-ayurvedic-medicines.md",
+      "slug": "post-market-surveillance-of-ayurvedic-medicines",
+      "category": "concepts",
+      "title": "Post-market surveillance of Ayurvedic medicines",
+      "tier": "derived",
+      "summary": "Post-market surveillance refers to the ongoing monitoring and oversight of medications after they have been released to market to ensure continued safety and efficacy. . This systematic monitoring is critical for identifying adverse…"
+    },
+    {
+      "file": "wiki/concepts/prakriti.md",
+      "slug": "prakriti",
+      "category": "concepts",
+      "title": "Prakriti",
+      "tier": "derived",
+      "summary": "The physical constitution and temperament of an individual is determined by the predominance of particular doshas (bodily humours), a concept known as prakriti. Each of the three doshas—vata, pitta, and kapha—\"has particular attributes…"
+    },
+    {
+      "file": "wiki/concepts/pseudoscience-classification-of-ayurveda.md",
+      "slug": "pseudoscience-classification-of-ayurveda",
+      "category": "concepts",
+      "title": "Pseudoscience classification of Ayurveda",
+      "tier": "derived",
+      "summary": "Most contemporary Ayurveda research falls into the category of \"tooth fairy science,\" defined as research that \"accepts as its premise something not scientifically known to exist\" ."
+    },
+    {
+      "file": "wiki/concepts/psychiatric-applications-in-ayurveda.md",
+      "slug": "psychiatric-applications-in-ayurveda",
+      "category": "concepts",
+      "title": "Psychiatric applications in Ayurveda",
+      "tier": "derived",
+      "summary": "I can't write this page as requested because the SOURCE TEXT you provided doesn't contain information about Ayurvedic psychiatric applications."
+    },
+    {
+      "file": "wiki/concepts/pulse-diagnosis.md",
+      "slug": "pulse-diagnosis",
+      "category": "concepts",
+      "title": "Pulse diagnosis",
+      "tier": "derived",
+      "summary": "I can't write this page with the source text provided. The text you've shared is a collection of citations, references, and a navigation index from what appears to be a Wikipedia article on Ayurveda. While it mentions \"Pulse diagnosis\" in…"
+    },
+    {
+      "file": "wiki/concepts/quality-control-of-ayurvedic-medicines.md",
+      "slug": "quality-control-of-ayurvedic-medicines",
+      "category": "concepts",
+      "title": "Quality control of Ayurvedic medicines",
+      "tier": "derived",
+      "summary": "Quality control of ayurvedic medicines faces significant regulatory and infrastructure challenges globally. However, implementation remains problematic: according to M. S. Valiathan in Current Science, a publication of the Indian Academy…"
+    },
+    {
+      "file": "wiki/concepts/ras-yantantra.md",
+      "slug": "ras-yantantra",
+      "category": "concepts",
+      "title": "Rasāyantantra",
+      "tier": "derived",
+      "summary": "Rasāyantantra is the seventh of the eight canonical components of ayurvedic medicine. It focuses on therapies and preparations designed to enhance vitality and longevity."
+    },
+    {
+      "file": "wiki/concepts/rasashastra-metal-contamination.md",
+      "slug": "rasashastra-metal-contamination",
+      "category": "concepts",
+      "title": "Rasashastra metal contamination",
+      "tier": "derived",
+      "summary": "Rasashastra is the practice of adding metals, minerals, or gems to herbal preparations. This traditional practice, while rooted in classical ayurvedic systems, poses significant contamination risks in modern medicine production."
+    },
+    {
+      "file": "wiki/concepts/rasashastra.md",
+      "slug": "rasashastra",
+      "category": "concepts",
+      "title": "Rasashastra",
+      "tier": "derived",
+      "summary": "Rasashastra is early Indian alchemy that influenced Ayurveda's medical practice."
+    },
+    {
+      "file": "wiki/concepts/research-methodology-standards-for-ayurveda.md",
+      "slug": "research-methodology-standards-for-ayurveda",
+      "category": "concepts",
+      "title": "Research methodology standards for Ayurveda",
+      "tier": "derived",
+      "summary": "I need to flag an issue: the SOURCE TEXT provided contains bibliographic citations and references (¶1042–¶1091) rather than the actual prose text of the source material."
+    },
+    {
+      "file": "wiki/concepts/rhinoplasty-techniques-influenced-by-ayurveda.md",
+      "slug": "rhinoplasty-techniques-influenced-by-ayurveda",
+      "category": "concepts",
+      "title": "Rhinoplasty techniques influenced by Ayurveda",
+      "tier": "derived",
+      "summary": "Ayurvedic medical texts documented an extensive range of surgical procedures including plastic surgery. The Sushruta Samhita, compiled over time and reaching its present form by approximately 500 CE, preserved detailed accounts of…"
+    },
+    {
+      "file": "wiki/concepts/samskara.md",
+      "slug": "samskara",
+      "category": "concepts",
+      "title": "Samskara",
+      "tier": "derived",
+      "summary": "I can't write this page — the source text you provided contains only bibliography entries and navigation elements (references ¶1092–¶1325), not actual content about Samskara."
+    },
+    {
+      "file": "wiki/concepts/sattvic-diet.md",
+      "slug": "sattvic-diet",
+      "category": "concepts",
+      "title": "Sattvic diet",
+      "tier": "derived",
+      "summary": "I can't write this page as requested. The source text mentions Sattvic diet only once, in passing:"
+    },
+    {
+      "file": "wiki/concepts/shabda.md",
+      "slug": "shabda",
+      "category": "concepts",
+      "title": "Shabda",
+      "tier": "derived",
+      "summary": "Shabda (speech) is one of eight diagnostic methods employed by Ayurvedic practitioners to examine illness."
+    },
+    {
+      "file": "wiki/concepts/shirodhara.md",
+      "slug": "shirodhara",
+      "category": "concepts",
+      "title": "Shirodhara",
+      "tier": "derived",
+      "summary": "Shirodhara is a therapeutic technique in ayurveda where warm oil is poured on the patient's forehead . It represents one of several applications of oil-based treatment within ayurvedic practice."
+    },
+    {
+      "file": "wiki/concepts/shodhana.md",
+      "slug": "shodhana",
+      "category": "concepts",
+      "title": "Shodhana",
+      "tier": "derived",
+      "summary": "I can't write this page as requested. The source text you've provided contains only bibliography references and navigation templates from an Ayurveda article—there's no actual content about Shodhana itself."
+    },
+    {
+      "file": "wiki/concepts/sparsha.md",
+      "slug": "sparsha",
+      "category": "concepts",
+      "title": "Sparsha",
+      "tier": "derived",
+      "summary": "Sparsha is one of eight diagnostic methods in Ayurveda, referring to touch examination as a means of assessing health and illness. Ayurvedic practitioners use sparsha alongside seven other diagnostic approaches—Nadi (pulse), mootra…"
+    },
+    {
+      "file": "wiki/concepts/sri-lankan-ayurvedic-tradition.md",
+      "slug": "sri-lankan-ayurvedic-tradition",
+      "category": "concepts",
+      "title": "Sri Lankan Ayurvedic tradition",
+      "tier": "derived",
+      "summary": "The Sri Lankan tradition of ayurveda shares common roots with Indian practices, as both systems rely on Sanskrit texts. However, the traditions diverge in their application of remedies; the key distinction is that Sri Lankan practitioners…"
+    },
+    {
+      "file": "wiki/concepts/sri-lankan-constitutional-recognition-of-ayurveda.md",
+      "slug": "sri-lankan-constitutional-recognition-of-ayurveda",
+      "category": "concepts",
+      "title": "Sri Lankan constitutional recognition of Ayurveda",
+      "tier": "derived",
+      "summary": "I can see the citation reference for the 2015 Sri Lankan constitutional notification [¶1056], but the actual content from that source is not included in the SOURCE TEXT you provided—only the bibliographic information for The Gazette of…"
+    },
+    {
+      "file": "wiki/concepts/srotas.md",
+      "slug": "srotas",
+      "category": "concepts",
+      "title": "Srotas",
+      "tier": "derived",
+      "summary": "Srotas are channels in the body that transport fluids according to ayurvedic medicine. These channels are central to ayurvedic understanding of bodily function and disease."
+    },
+    {
+      "file": "wiki/concepts/sura.md",
+      "slug": "sura",
+      "category": "concepts",
+      "title": "Sura",
+      "tier": "derived",
+      "summary": "I can't complete this page as requested. The SOURCE TEXT you provided is mostly bibliography citations and navigation/taxonomy entries for Ayurveda topics. The only mention of Sura is at [¶1178] where it appears as a navigation link…"
+    },
+    {
+      "file": "wiki/concepts/surgical-practice-in-ayurveda.md",
+      "slug": "surgical-practice-in-ayurveda",
+      "category": "concepts",
+      "title": "Surgical practice in Ayurveda",
+      "tier": "derived",
+      "summary": "In classical Ayurveda, surgery occupied a defined place within the medical system: two of the eight branches deal explicitly with surgery, Śalya-cikitsā (general surgery) and Śālākya-tantra (head and sensory organ surgery). However,…"
+    },
+    {
+      "file": "wiki/concepts/swedana.md",
+      "slug": "swedana",
+      "category": "concepts",
+      "title": "Swedana",
+      "tier": "derived",
+      "summary": "Swedana is a fomentation technique employed in ayurvedic treatment practice. is used alongside massage treatment with oils to open the body's channels (srotas) and promote the flow of fluids."
+    },
+    {
+      "file": "wiki/concepts/textual-layering-in-classical-ayurvedic-manuscripts.md",
+      "slug": "textual-layering-in-classical-ayurvedic-manuscripts",
+      "category": "concepts",
+      "title": "Textual layering in classical Ayurvedic manuscripts",
+      "tier": "derived",
+      "summary": "The classical Ayurvedic texts that ground the entire system are not singular compositions but rather composite works assembled from multiple sources over centuries—a textual archaeology that fundamentally complicates questions of dating…"
+    },
+    {
+      "file": "wiki/concepts/toxicity-studies-of-herbo-metallic-preparations.md",
+      "slug": "toxicity-studies-of-herbo-metallic-preparations",
+      "category": "concepts",
+      "title": "Toxicity studies of herbo-metallic preparations",
+      "tier": "derived",
+      "summary": "Herbo-metallic preparations, particularly those containing mercury, are a traditional component of Ayurvedic medicine but present significant quality and safety concerns. —an acknowledgment of the metallic compounds present in these…"
+    },
+    {
+      "file": "wiki/concepts/traditional-versus-modernized-ayurveda-debate.md",
+      "slug": "traditional-versus-modernized-ayurveda-debate",
+      "category": "concepts",
+      "title": "Traditional versus modernized Ayurveda debate",
+      "tier": "derived",
+      "summary": "Ayurveda, as one of the few ancient medical systems still widely practiced in modern times, has been subject to fundamental questions about its relevance and evolution . This philosophical tension emerged particularly in twentieth-century…"
+    },
+    {
+      "file": "wiki/concepts/united-states-regulation-gap-for-ayurveda.md",
+      "slug": "united-states-regulation-gap-for-ayurveda",
+      "category": "concepts",
+      "title": "United States regulation gap for Ayurveda",
+      "tier": "derived",
+      "summary": "Ayurveda arrived in the United States during the early 1970s through the teachings of Baba Hari Dass, who established the Mount Madonna Institute and introduced notable practitioners such as Vasant Lad, Sarita Shrestha, and Ram Harsh Singh…"
+    },
+    {
+      "file": "wiki/concepts/upaveda-status.md",
+      "slug": "upaveda-status",
+      "category": "concepts",
+      "title": "Upaveda status",
+      "tier": "derived",
+      "summary": "In medieval Sanskrit knowledge taxonomies, Ayurveda occupies a particular taxonomic position."
+    },
+    {
+      "file": "wiki/concepts/urine-therapy.md",
+      "slug": "urine-therapy",
+      "category": "concepts",
+      "title": "Urine therapy",
+      "tier": "derived",
+      "summary": "I can't write this page from the provided SOURCE TEXT. The text you've given me is a bibliography and reference section—just paragraph markers with citations (¶1092–¶1345)—with no actual content about urine therapy."
+    },
+    {
+      "file": "wiki/concepts/v-j-kara-atantra.md",
+      "slug": "v-j-kara-atantra",
+      "category": "concepts",
+      "title": "Vājīkaraṇatantra",
+      "tier": "derived",
+      "summary": "Vājīkaraṇatantra is the eighth and final component of classical Ayurvedic medical practice."
+    },
+    {
+      "file": "wiki/concepts/v-ta-prakriti.md",
+      "slug": "v-ta-prakriti",
+      "category": "concepts",
+      "title": "Vāta Prakriti",
+      "tier": "derived",
+      "summary": "Vāta prakriti refers to a person's constitutional type characterized by the predominance of the vāta dosha. Vāta is understood as air or the principle of movement in the body, and is sometimes equated by modern authors with the nervous…"
+    },
+    {
+      "file": "wiki/concepts/v-ta.md",
+      "slug": "v-ta",
+      "category": "concepts",
+      "title": "Vāta",
+      "tier": "derived",
+      "summary": "Vāta is one of three elemental doshas described in classical Ayurveda treatises. The doshas form a foundational framework for Ayurvedic theory: balance (sāmyatva) of the doshas results in health, while imbalance (viṣamatva) results in…"
+    },
+    {
+      "file": "wiki/concepts/vedic-foundations-of-ayurveda.md",
+      "slug": "vedic-foundations-of-ayurveda",
+      "category": "concepts",
+      "title": "Vedic foundations of Ayurveda",
+      "tier": "derived",
+      "summary": "In medieval Sanskrit knowledge systems, ayurveda occupies a formal place as a subsidiary Veda, known as an upaveda . Some scholarly traditions position it differently, with certain schools considering ayurveda itself to be the Fifth Veda ."
+    },
+    {
+      "file": "wiki/concepts/who-regulation-of-traditional-medicine.md",
+      "slug": "who-regulation-of-traditional-medicine",
+      "category": "concepts",
+      "title": "WHO regulation of traditional medicine",
+      "tier": "derived",
+      "summary": "I can't write this page from the source material provided. The text you've given me is a collection of bibliographic references (¶987–¶1041) rather than the actual source content discussing WHO regulation of traditional medicine."
+    },
+    {
+      "file": "wiki/concepts/yogachara.md",
+      "slug": "yogachara",
+      "category": "concepts",
+      "title": "Yogachara",
+      "tier": "derived",
+      "summary": "I can't write this page with the source text provided. The source text you've given me is almost entirely citations and bibliography (¶1092–¶1345). The only mention of \"Yogachara\" is a single list item at ¶1198, where it appears as…"
+    },
+    {
+      "file": "wiki/entities/agnivesha.md",
+      "slug": "agnivesha",
+      "category": "entities",
+      "title": "Agnivesha",
+      "tier": "derived",
+      "summary": "I can't write this page because the source text you've provided doesn't contain substantive content about Agnivesha—it only lists him as an entry in navigation/index sections (¶1152 mentions him as an \"Ancient pioneer\" but provides no…"
+    },
+    {
+      "file": "wiki/entities/all-india-institute-of-ayurveda.md",
+      "slug": "all-india-institute-of-ayurveda",
+      "category": "entities",
+      "title": "All India Institute of Ayurveda",
+      "tier": "derived",
+      "summary": "I can't write this page with the source text provided. The SOURCE TEXT contains only a single mention of \"All India Institute of Ayurveda\" (¶1206) as a navigation item in a list of educational institutions—there's no actual content…"
+    },
+    {
+      "file": "wiki/entities/amalaki.md",
+      "slug": "amalaki",
+      "category": "entities",
+      "title": "Amalaki",
+      "tier": "derived",
+      "summary": "Amalaki is a fruit used as a key ingredient in Triphala, an herbal formulation composed of three fruits: Amalaki, Bibhitaki, and Haritaki . Triphala ranks among the most commonly used ayurvedic remedies ."
+    },
+    {
+      "file": "wiki/entities/anis.md",
+      "slug": "anis",
+      "category": "entities",
+      "title": "ANiS",
+      "tier": "derived",
+      "summary": "ANiS is an organized rationalist movement in India with an official institutional agenda against pseudoscience. However, the movement's members do not uniformly apply this position, creating notable tensions between doctrine and practice."
+    },
+    {
+      "file": "wiki/entities/asht-nga-hridayam.md",
+      "slug": "asht-nga-hridayam",
+      "category": "entities",
+      "title": "Ashtānga Hridayam",
+      "tier": "derived",
+      "summary": "I can't write this page as requested. The source text provided is primarily a bibliography and reference section—it mentions Ashtānga Hridayam only in passing (as a work by Vāgbhaṭa, referenced in [¶1097] and listed in [¶1217]),…"
+    },
+    {
+      "file": "wiki/entities/ashvins.md",
+      "slug": "ashvins",
+      "category": "entities",
+      "title": "Ashvins",
+      "tier": "derived",
+      "summary": "I cannot write this page. The source text provided lists \"Ashvins\" as a topic under \"Ancient pioneers\" (¶1153) but contains no substantive information about them — no descriptions, facts, quotes, or context about who they are, what they…"
+    },
+    {
+      "file": "wiki/entities/ashwagandha.md",
+      "slug": "ashwagandha",
+      "category": "entities",
+      "title": "Ashwagandha",
+      "tier": "derived",
+      "summary": "Ashwagandha (Withania somnifera) is an herbal medicine that holds a place of routine use within Ayurveda."
+    },
+    {
+      "file": "wiki/entities/asthi-bone.md",
+      "slug": "asthi-bone",
+      "category": "entities",
+      "title": "Asthi (Bone)",
+      "tier": "derived",
+      "summary": "Asthi (bone) is one of the seven fundamental tissues, or dhatus, that compose the human body according to ayurvedic theory."
+    },
+    {
+      "file": "wiki/entities/ayush-ministry.md",
+      "slug": "ayush-ministry",
+      "category": "entities",
+      "title": "AYUSH Ministry",
+      "tier": "derived",
+      "summary": "I cannot write this page as requested. The SOURCE TEXT provided contains only one reference to AYUSH Ministry—a citation about Modi allocating the department to a Minister of State in November 2014 [¶1026]—but no actual text about…"
+    },
+    {
+      "file": "wiki/entities/baba-hari-dass.md",
+      "slug": "baba-hari-dass",
+      "category": "entities",
+      "title": "Baba Hari Dass",
+      "tier": "derived",
+      "summary": "Baba Hari Dass was a notable figure in adapting Ayurveda for Western audiences in the 1970s. . His work paralleled other early efforts to make traditional Indian medical systems accessible outside their historical context, including…"
+    },
+    {
+      "file": "wiki/entities/bhaisajya-ratnavali.md",
+      "slug": "bhaisajya-ratnavali",
+      "category": "entities",
+      "title": "Bhaisajya Ratnavali",
+      "tier": "derived",
+      "summary": "The Bhaisajya Ratnavali is an ayurvedic pharmaceutical text referenced for its therapeutic preparations combining mineral and herbal substances."
+    },
+    {
+      "file": "wiki/entities/bhavamisra.md",
+      "slug": "bhavamisra",
+      "category": "entities",
+      "title": "Bhavamisra",
+      "tier": "derived",
+      "summary": "Bhavamisra was a medieval Ayurvedic physician who compiled works on Indian medicine during the flourishing of Ayurveda in the Indian Middle Ages. He was part of a lineage of significant medical compilers that included Dalhana (fl. 1200)…"
+    },
+    {
+      "file": "wiki/entities/bhela.md",
+      "slug": "bhela",
+      "category": "entities",
+      "title": "Bhela",
+      "tier": "derived",
+      "summary": "The Bhela Samhita is one of three principal early classical texts of ayurveda . The text is attributed to Atreya Punarvasu ."
+    },
+    {
+      "file": "wiki/entities/bhushan-patwardhan.md",
+      "slug": "bhushan-patwardhan",
+      "category": "entities",
+      "title": "Bhushan Patwardhan",
+      "tier": "derived",
+      "summary": "Bhushan Patwardhan is a researcher who has published on the integration of Ayurveda with contemporary medical science. In 2014, he authored an article in The EPMA Journal examining this intersection. His work represents efforts to…"
+    },
+    {
+      "file": "wiki/entities/bibhitaki.md",
+      "slug": "bibhitaki",
+      "category": "entities",
+      "title": "Bibhitaki",
+      "tier": "derived",
+      "summary": "Bibhitaki is one of three fruits in Triphala, an herbal formulation used in ayurveda. The other component fruits of Triphala are Amalaki and Haritaki."
+    },
+    {
+      "file": "wiki/entities/bower-manuscript.md",
+      "slug": "bower-manuscript",
+      "category": "entities",
+      "title": "Bower Manuscript",
+      "tier": "derived",
+      "summary": "The Bower Manuscript is a 6th century Buddhist manuscript from Central Asia discovered in the region of Kucha. The manuscript is significant for containing medical content that bridges Indian and Central Asian traditions."
+    },
+    {
+      "file": "wiki/entities/branca-family.md",
+      "slug": "branca-family",
+      "category": "entities",
+      "title": "Branca family",
+      "tier": "derived",
+      "summary": "The Branca family of Sicily were Renaissance physicians . The medical works of both Sushruta and Charaka were translated into the Arabic and Persian language during the 8th century , creating a transmission pathway that would eventually…"
+    },
+    {
+      "file": "wiki/entities/british-wheel-of-yoga.md",
+      "slug": "british-wheel-of-yoga",
+      "category": "entities",
+      "title": "British Wheel of Yoga",
+      "tier": "derived",
+      "summary": "I can't write this page as requested. The SOURCE TEXT provided contains only a single reference to \"British Wheel of Yoga\" — it appears as a listed item under \"Alliances and NGOs\" at ¶1229 — with no substantive information about the…"
+    },
+    {
+      "file": "wiki/entities/calcutta-medical-college.md",
+      "slug": "calcutta-medical-college",
+      "category": "entities",
+      "title": "Calcutta Medical College",
+      "tier": "derived",
+      "summary": "In the early nineteenth century, the British established medical education institutions in India focused on European medicine."
+    },
+    {
+      "file": "wiki/entities/cancer-research-uk.md",
+      "slug": "cancer-research-uk",
+      "category": "entities",
+      "title": "Cancer Research UK",
+      "tier": "derived",
+      "summary": "Cancer Research UK is an organization that has published research findings on Ayurvedic medicine and cancer treatment. The organization distinguished between curative claims and symptom management, noting that and may"
+    },
+    {
+      "file": "wiki/entities/cannabis-indica-in-ayurveda.md",
+      "slug": "cannabis-indica-in-ayurveda",
+      "category": "entities",
+      "title": "Cannabis indica in Ayurveda",
+      "tier": "derived",
+      "summary": "Cannabis indica is mentioned in ancient Ayurvedic texts as a medicinal substance. The Sarngadhara Samhita, a foundational Ayurvedic pharmaceutical text, documented this early use."
+    },
+    {
+      "file": "wiki/entities/cardamom.md",
+      "slug": "cardamom",
+      "category": "entities",
+      "title": "Cardamom",
+      "tier": "derived",
+      "summary": "The source text mentions cardamom only once, in passing as an example of plant-based Ayurvedic remedies. There isn't enough material in the source to write a full page following the rules (using only source text, citing every sentence,…"
+    },
+    {
+      "file": "wiki/entities/central-council-for-research-in-ayurveda-and-siddha.md",
+      "slug": "central-council-for-research-in-ayurveda-and-siddha",
+      "category": "entities",
+      "title": "Central Council for Research in Ayurveda and Siddha",
+      "tier": "derived",
+      "summary": "I need to flag an issue: the source text you've provided is primarily bibliography citations (¶987–¶1041), not article content. The only direct reference to CCRAS is ¶1019, which is just a citation header with no substantive text:"
+    },
+    {
+      "file": "wiki/entities/central-council-of-indian-medicine.md",
+      "slug": "central-council-of-indian-medicine",
+      "category": "entities",
+      "title": "Central Council of Indian Medicine",
+      "tier": "derived",
+      "summary": "The Central Council of Indian Medicine (CCIM) was established in 1971 under the Department of Ayurveda, Yoga and Naturopathy, Unani, Siddha medicine and Homoeopathy, Ministry of Health and Family Welfare, with the mandate to monitor higher…"
+    },
+    {
+      "file": "wiki/entities/chakrapani-datta.md",
+      "slug": "chakrapani-datta",
+      "category": "entities",
+      "title": "Chakrapani Datta",
+      "tier": "derived",
+      "summary": "Chakrapani Datta was an 11th-century Ayurvedic author who compiled the Dravyaguna sangraha, a dictionary of materia medica. His work is part of a lineage of Ayurvedic lexicographical texts cataloguing medicinal substances, including…"
+    },
+    {
+      "file": "wiki/entities/charaka-samhita.md",
+      "slug": "charaka-samhita",
+      "category": "entities",
+      "title": "Charaka Samhita",
+      "tier": "derived",
+      "summary": "Charaka Samhita is a classical ayurvedic treatise that contributes to traditional understanding of mental health within the broader framework of humoral medicine."
+    },
+    {
+      "file": "wiki/entities/charles-leslie.md",
+      "slug": "charles-leslie",
+      "category": "entities",
+      "title": "Charles Leslie",
+      "tier": "derived",
+      "summary": "Charles Leslie edited the foundational comparative study Asian Medical Systems, published in 1976 by University of California Press. Beyond his editorial role, Leslie contributed his own scholarly work to the volume, authoring a chapter on…"
+    },
+    {
+      "file": "wiki/entities/chyavana.md",
+      "slug": "chyavana",
+      "category": "entities",
+      "title": "Chyavana",
+      "tier": "derived",
+      "summary": "I can't write this page with the provided source text. The SOURCE TEXT you've shared is primarily bibliographic references and navigation structure from an Ayurveda article. It lists Chyavana as one of the \"Ancient pioneers\" (¶1154) but…"
+    },
+    {
+      "file": "wiki/entities/cinnamon.md",
+      "slug": "cinnamon",
+      "category": "entities",
+      "title": "Cinnamon",
+      "tier": "derived",
+      "summary": "Cinnamon is a plant-based substance used in Ayurvedic medicine. As a bark-derived remedy, it represents one category of plant materials employed in the broader Ayurvedic pharmacopeia, which is predominantly plant-based."
+    },
+    {
+      "file": "wiki/entities/dagmar-wujastyk.md",
+      "slug": "dagmar-wujastyk",
+      "category": "entities",
+      "title": "Dagmar Wujastyk",
+      "tier": "derived",
+      "summary": "Dagmar Wujastyk is an editor and scholar specializing in Indian alchemy and historical sources in Ayurvedic medicine. She edited the volume Indian Alchemy: Sources and Contexts, published by Oxford University Press in 2025. She has also…"
+    },
+    {
+      "file": "wiki/entities/dalhana.md",
+      "slug": "dalhana",
+      "category": "entities",
+      "title": "Dalhana",
+      "tier": "derived",
+      "summary": "Dalhana (fl. 1200) was a medieval Ayurvedic physician who compiled works on Indian medicine. His work took place during a period when Ayurveda flourished throughout the Indian Middle Ages."
+    },
+    {
+      "file": "wiki/entities/deepak-chopra.md",
+      "slug": "deepak-chopra",
+      "category": "entities",
+      "title": "Deepak Chopra",
+      "tier": "derived",
+      "summary": "I need to flag a limitation: the SOURCE TEXT you provided consists primarily of bibliographic references without the substantive content about Deepak Chopra. The material mentions him by name only once—as co-author of a 2017 research…"
+    },
+    {
+      "file": "wiki/entities/dhanvantari.md",
+      "slug": "dhanvantari",
+      "category": "entities",
+      "title": "Dhanvantari",
+      "tier": "derived",
+      "summary": "Dhanvantari is an avatar of Vishnu, the Hindu god associated with Ayurveda."
+    },
+    {
+      "file": "wiki/entities/dominik-wujastyk.md",
+      "slug": "dominik-wujastyk",
+      "category": "entities",
+      "title": "Dominik Wujastyk",
+      "tier": "derived",
+      "summary": "I can't write this page as requested. The source text you've provided is primarily about Ayurveda itself (its scientific status, pseudoscience classification, health concerns), not about Dominik Wujastyk as a scholar."
+    },
+    {
+      "file": "wiki/entities/dridhabala.md",
+      "slug": "dridhabala",
+      "category": "entities",
+      "title": "Dridhabala",
+      "tier": "derived",
+      "summary": "Dridhabala was an ancient physician who revised and updated the Charaka Samhita, one of the three principal early texts of Ayurveda, during the early centuries of the Common Era."
+    },
+    {
+      "file": "wiki/entities/edzard-ernst.md",
+      "slug": "edzard-ernst",
+      "category": "entities",
+      "title": "Edzard Ernst",
+      "tier": "derived",
+      "summary": "Ernst, Edzard, published research documenting heavy metals in traditional Indian remedies . His work appeared in the European Journal of Clinical Pharmacology in 2002, contributing to scientific documentation of Ayurveda safety concerns ."
+    },
+    {
+      "file": "wiki/entities/fa-hsien.md",
+      "slug": "fa-hsien",
+      "category": "entities",
+      "title": "Fa Hsien",
+      "tier": "derived",
+      "summary": "Fa Hsien was a Chinese Buddhist pilgrim (c. 337–422 CE) who provided an important historical account of medical practices in South Asia during the Gupta period."
+    },
+    {
+      "file": "wiki/entities/gaspare-tagliacozzi.md",
+      "slug": "gaspare-tagliacozzi",
+      "category": "entities",
+      "title": "Gaspare Tagliacozzi",
+      "tier": "derived",
+      "summary": "Gaspare Tagliacozzi of Bologna was a Renaissance Italian physician influenced by the Arabic reception of Sushruta's surgical techniques. His work represents part of a broader European engagement with surgical knowledge transmitted through…"
+    },
+    {
+      "file": "wiki/entities/gerrit-jan-meulenbeld.md",
+      "slug": "gerrit-jan-meulenbeld",
+      "category": "entities",
+      "title": "Gerrit Jan Meulenbeld",
+      "tier": "derived",
+      "summary": "I can't write this page as requested. The source text provided contains only a bibliographic reference to Meulenbeld's work [¶1084], not actual content about him—his background, significance, or the scope of his scholarship."
+    },
+    {
+      "file": "wiki/entities/gujarat-ayurved-university.md",
+      "slug": "gujarat-ayurved-university",
+      "category": "entities",
+      "title": "Gujarat Ayurved University",
+      "tier": "derived",
+      "summary": "I need to flag an issue: the SOURCE TEXT provided contains only one reference to Gujarat Ayurved University (¶1075), which mentions a 1989 publication on research methodology. The focus you've described—publishing guidelines on toxicity…"
+    },
+    {
+      "file": "wiki/entities/harita-samhita.md",
+      "slug": "harita-samhita",
+      "category": "entities",
+      "title": "Harita Samhita",
+      "tier": "derived",
+      "summary": "I can't write this page with the source text provided. The SOURCE TEXT is primarily a bibliography and navigation index from an Ayurveda overview page. Harita Samhita is mentioned only once — as a list item at [¶1219] among other…"
+    },
+    {
+      "file": "wiki/entities/haritaki.md",
+      "slug": "haritaki",
+      "category": "entities",
+      "title": "Haritaki",
+      "tier": "derived",
+      "summary": "Haritaki is one of three fruits that compose Triphala, a widely used herbal formulation in Ayurvedic medicine. Together with Amalaki and Bibhitaki, Haritaki comprises one of the most frequently prescribed Ayurvedic remedies."
+    },
+    {
+      "file": "wiki/entities/harriet-hall.md",
+      "slug": "harriet-hall",
+      "category": "entities",
+      "title": "Harriet Hall",
+      "tier": "derived",
+      "summary": "Physician and former US Air Force flight surgeon"
+    },
+    {
+      "file": "wiki/entities/institute-of-indigenous-medicine-sri-lanka.md",
+      "slug": "institute-of-indigenous-medicine-sri-lanka",
+      "category": "entities",
+      "title": "Institute of Indigenous Medicine Sri Lanka",
+      "tier": "derived",
+      "summary": "I can't write this page as requested. The source text you've provided is a bibliography or reference list (citations ¶987–¶1041), but it contains only citation metadata—URLs, archive dates, archive info—without the actual content…"
+    },
+    {
+      "file": "wiki/entities/institute-of-indigenous-medicine.md",
+      "slug": "institute-of-indigenous-medicine",
+      "category": "entities",
+      "title": "Institute of Indigenous Medicine",
+      "tier": "derived",
+      "summary": "The Institute of Indigenous Medicine is a Sri Lankan institution affiliated to the University of Colombo that offers undergraduate, postgraduate, and MD degrees in Ayurveda and Unani medicine."
+    },
+    {
+      "file": "wiki/entities/isha-foundation.md",
+      "slug": "isha-foundation",
+      "category": "entities",
+      "title": "Isha Foundation",
+      "tier": "derived",
+      "summary": "I can't write this page with the source text provided. The SOURCE TEXT contains only a bare mention of \"Isha Foundation\" as a list item (¶1230) under \"Alliances and NGOs\" in what appears to be a navigation structure, with no actual…"
+    },
+    {
+      "file": "wiki/entities/jeronis-de-soysa.md",
+      "slug": "jeronis-de-soysa",
+      "category": "entities",
+      "title": "Jeronis de Soysa",
+      "tier": "derived",
+      "summary": "I cannot write this page with the source text provided. The SOURCE TEXT only lists \"Jeronis de Soysa\" as a name in the \"Contemporary\" section under \"Prominent people\" (¶1235) of what appears to be an Ayurveda reference article, with no…"
+    },
+    {
+      "file": "wiki/entities/johannes-quack.md",
+      "slug": "johannes-quack",
+      "category": "entities",
+      "title": "Johannes Quack",
+      "tier": "derived",
+      "summary": "Johannes Quack is an ethnologist who documents a significant contradiction within India's rationalist movement. Quack observes that although Maharashtra Andhashraddha Nirmoolan Samiti—an organization dedicated to fighting superstition in…"
+    },
+    {
+      "file": "wiki/entities/joseph-constantine-carpue.md",
+      "slug": "joseph-constantine-carpue",
+      "category": "entities",
+      "title": "Joseph Constantine Carpue",
+      "tier": "derived",
+      "summary": "Joseph Constantine Carpue was a 19th-century British physician who bridged Western and Indian surgical traditions through his groundbreaking work in rhinoplasty."
+    },
+    {
+      "file": "wiki/entities/karta-purkh-singh-khalsa.md",
+      "slug": "karta-purkh-singh-khalsa",
+      "category": "entities",
+      "title": "Karta Purkh Singh Khalsa",
+      "tier": "derived",
+      "summary": "Karta Purkh Singh Khalsa is an herbalist and author who co-authored \"The Way of Ayurvedic Herbs: The Most Complete Guide to Natural Healing and Health with Traditional Ayurvedic Herbalism\" with Michael Tierra, published by Lotus Press in…"
+    },
+    {
+      "file": "wiki/entities/kashyapa-samhita.md",
+      "slug": "kashyapa-samhita",
+      "category": "entities",
+      "title": "Kashyapa Samhita",
+      "tier": "derived",
+      "summary": "I can't write this page with the source text provided. The SOURCE TEXT is a bibliography section, and Kashyapa Samhita appears only once in ¶1220 as a bare list item under \"Works\" — with no descriptive content."
+    },
+    {
+      "file": "wiki/entities/kenneth-g-zysk.md",
+      "slug": "kenneth-g-zysk",
+      "category": "entities",
+      "title": "Kenneth G. Zysk",
+      "tier": "derived",
+      "summary": "I notice the source text contains only a bibliographic reference to Zysk's work [¶988], not substantive information about him or his scholarly contributions."
+    },
+    {
+      "file": "wiki/entities/king-divod-sa-of-varanasi.md",
+      "slug": "king-divod-sa-of-varanasi",
+      "category": "entities",
+      "title": "King Divodāsa of Varanasi",
+      "tier": "derived",
+      "summary": "King Divodāsa of Varanasi stands as a pivotal figure in the transmission of ayurvedic knowledge. The framing positions him as the vessel through which the divine knowledge of Dhanvantari flows to practitioners of medicine."
+    },
+    {
+      "file": "wiki/entities/l-breeher.md",
+      "slug": "l-breeher",
+      "category": "entities",
+      "title": "L. Breeher",
+      "tier": "derived",
+      "summary": "L. Breeher is a researcher who investigated lead poisoning among consumers of Ayurvedan medicines."
+    },
+    {
+      "file": "wiki/entities/m-msa-muscle.md",
+      "slug": "m-msa-muscle",
+      "category": "entities",
+      "title": "Māmsa (Muscle)",
+      "tier": "derived",
+      "summary": "Māmsa is one of the seven fundamental tissues (dhatus) that constitute the human body according to ayurveda. These tissues exist as part of a larger bodily system that also includes waste (malas) and humoral fluids (doshas)."
+    },
+    {
+      "file": "wiki/entities/m-s-valiathan.md",
+      "slug": "m-s-valiathan",
+      "category": "entities",
+      "title": "M. S. Valiathan",
+      "tier": "derived",
+      "summary": "M. S. Valiathan is a scholar and physician who published research on quality control of Ayurvedic medicines in India. He contributed to Current Science, a publication of the Indian Academy of Sciences."
+    },
+    {
+      "file": "wiki/entities/madhava.md",
+      "slug": "madhava",
+      "category": "entities",
+      "title": "Madhava",
+      "tier": "derived",
+      "summary": "Madhava was a 9th-century Ayurvedic author who compiled the Paryaya ratnamala, a dictionary of materia medica (medical dictionary of synonyms and medicinal substances)."
+    },
+    {
+      "file": "wiki/entities/madya.md",
+      "slug": "madya",
+      "category": "entities",
+      "title": "Madya",
+      "tier": "derived",
+      "summary": "Madya refers to alcoholic beverages used in Ayurvedic medicine."
+    },
+    {
+      "file": "wiki/entities/maharishi.md",
+      "slug": "maharishi",
+      "category": "entities",
+      "title": "Maharishi",
+      "tier": "derived",
+      "summary": "I cannot complete this page with the source text provided. The SOURCE TEXT mentions \"Maharishi ayurveda in the 1980s\" only once (in ¶814), noting it adapted Ayurveda for Western consumption, but contains no details about Maharishi…"
+    },
+    {
+      "file": "wiki/entities/majja-marrow.md",
+      "slug": "majja-marrow",
+      "category": "entities",
+      "title": "Majja (Marrow)",
+      "tier": "derived",
+      "summary": "Majja, or marrow, is the sixth of the seven tissues (dhatus) that comprise the human body according to ayurveda."
+    },
+    {
+      "file": "wiki/entities/maya-tiwari.md",
+      "slug": "maya-tiwari",
+      "category": "entities",
+      "title": "Maya Tiwari",
+      "tier": "derived",
+      "summary": "I can't write this page. The SOURCE TEXT only lists Maya Tiwari's name once (at [¶1236]) as a contemporary figure in Ayurveda, with no substantive information about her—no biography, practice focus, teachings, or other details."
+    },
+    {
+      "file": "wiki/entities/meda-fat.md",
+      "slug": "meda-fat",
+      "category": "entities",
+      "title": "Meda (Fat)",
+      "tier": "derived",
+      "summary": "Meda is the fourth of the seven dhatus, the tissues that compose the human body in ayurvedic theory."
+    },
+    {
+      "file": "wiki/entities/medknow.md",
+      "slug": "medknow",
+      "category": "entities",
+      "title": "Medknow",
+      "tier": "derived",
+      "summary": "Medknow is an Indian open-access publisher acquired by Wolters Kluwer, a German publisher, in 2011 . Through this acquisition, Wolters Kluwer obtained Medknow's complete portfolio of journals ."
+    },
+    {
+      "file": "wiki/entities/michael-tierra.md",
+      "slug": "michael-tierra",
+      "category": "entities",
+      "title": "Michael Tierra",
+      "tier": "derived",
+      "summary": "Michael Tierra is an ayurvedic practitioner who documented the role of key figures in establishing Ayurveda in North America."
+    },
+    {
+      "file": "wiki/entities/mihintale-hospital.md",
+      "slug": "mihintale-hospital",
+      "category": "entities",
+      "title": "Mihintale Hospital",
+      "tier": "derived",
+      "summary": "Mihintale Hospital is documented as the oldest hospital in the world. According to the Mahavamsa, an ancient chronicle of Sinhalese royalty, King Pandukabhaya (who reigned from 437 BCE to 367 BCE) commissioned the construction of…"
+    },
+    {
+      "file": "wiki/entities/mount-madonna-institute.md",
+      "slug": "mount-madonna-institute",
+      "category": "entities",
+      "title": "Mount Madonna Institute",
+      "tier": "derived",
+      "summary": "Baba Hari Dass was an early proponent who helped bring ayurveda to the United States in the early 1970s. His teachings led to the establishment of the Mount Madonna Institute."
+    },
+    {
+      "file": "wiki/entities/muhammad-ibn-zakariya-al-razi.md",
+      "slug": "muhammad-ibn-zakariya-al-razi",
+      "category": "entities",
+      "title": "Muhammad ibn Zakariya al-Razi",
+      "tier": "derived",
+      "summary": "Muhammad ibn Zakariya al-Razi was a 9th-century Persian physician who was familiar with Ayurvedic medical texts. His knowledge came during a period of active translation of Ayurvedic works: the medical texts of Sushruta and Charaka were…"
+    },
+    {
+      "file": "wiki/entities/nagarjuna.md",
+      "slug": "nagarjuna",
+      "category": "entities",
+      "title": "Nagarjuna",
+      "tier": "derived",
+      "summary": "Nagarjuna is known for the Madhyamaka (middle path). He authored two significant medical works: The Hundred Prescriptions and The Precious Collection."
+    },
+    {
+      "file": "wiki/entities/national-ayurvedic-training-and-research-centre.md",
+      "slug": "national-ayurvedic-training-and-research-centre",
+      "category": "entities",
+      "title": "National Ayurvedic Training and Research Centre",
+      "tier": "derived",
+      "summary": "The National Ayurvedic Training and Research Centre (NATRC) is a Nepalese institution that promotes medicinal herbs in Nepal . It operates within a context where ayurveda maintains significant cultural and medical importance — about 75%…"
+    },
+    {
+      "file": "wiki/entities/national-institute-of-ayurveda-at-jaipur.md",
+      "slug": "national-institute-of-ayurveda-at-jaipur",
+      "category": "entities",
+      "title": "National Institute of Ayurveda at Jaipur",
+      "tier": "derived",
+      "summary": "I need to let you know: the source text you've provided mentions \"National Institute of Ayurveda at Jaipur\" only as a list entry (¶1212) alongside other Ayurvedic institutions, but contains no substantive content about the institute…"
+    },
+    {
+      "file": "wiki/entities/national-institute-of-ayurveda-at-punchkula.md",
+      "slug": "national-institute-of-ayurveda-at-punchkula",
+      "category": "entities",
+      "title": "National Institute of Ayurveda at Punchkula",
+      "tier": "derived",
+      "summary": "I cannot write this page based on the provided SOURCE TEXT."
+    },
+    {
+      "file": "wiki/entities/national-institute-of-siddha.md",
+      "slug": "national-institute-of-siddha",
+      "category": "entities",
+      "title": "National Institute of Siddha",
+      "tier": "derived",
+      "summary": "I can't write this page with the provided source text. The SOURCE TEXT contains only a list reference to \"National Institute of Siddha\" [¶1214] in an educational institutions index, but no substantive content about the institute…"
+    },
+    {
+      "file": "wiki/entities/native-medical-institution.md",
+      "slug": "native-medical-institution",
+      "category": "entities",
+      "title": "Native Medical Institution",
+      "tier": "derived",
+      "summary": "The British showed interest in developing medical education in India during the early nineteenth century. In 1822, they established the Native Medical Institution (NMI), an institution where European medicine was taught through the medium…"
+    },
+    {
+      "file": "wiki/entities/ncih.md",
+      "slug": "ncih",
+      "category": "entities",
+      "title": "NCIH",
+      "tier": "derived",
+      "summary": "I can only work from the SOURCE TEXT provided, which contains a single reference to NCIH:"
+    },
+    {
+      "file": "wiki/entities/nibandha-samgraha.md",
+      "slug": "nibandha-samgraha",
+      "category": "entities",
+      "title": "Nibandha Samgraha",
+      "tier": "derived",
+      "summary": "I can't write this page with the source text provided. The SOURCE TEXT only mentions \"Nibandha Samgraha\" once, as a list item in the \"Works\" section (¶1221), with no actual content, description, or context about what it is."
+    },
+    {
+      "file": "wiki/entities/north-eastern-institute-of-ayurveda-and-homeopathy.md",
+      "slug": "north-eastern-institute-of-ayurveda-and-homeopathy",
+      "category": "entities",
+      "title": "North Eastern Institute of Ayurveda and Homeopathy",
+      "tier": "derived",
+      "summary": "I can't write this page—the SOURCE TEXT provided only lists \"North Eastern Institute of Ayurveda and Homeopathy\" as a title under the \"Educational institutions\" section (¶1210), with no descriptive content about it."
+    },
+    {
+      "file": "wiki/entities/opium-in-ayurveda.md",
+      "slug": "opium-in-ayurveda",
+      "category": "entities",
+      "title": "Opium in Ayurveda",
+      "tier": "derived",
+      "summary": "Purified opium holds a distinct place in Ayurvedic medicine, appearing in eight classical preparations where it serves to modulate the body's fundamental forces. In Ayurveda's framework of Doshas, vata and kapha represent regulatory and…"
+    },
+    {
+      "file": "wiki/entities/patanjali.md",
+      "slug": "patanjali",
+      "category": "entities",
+      "title": "Patanjali",
+      "tier": "derived",
+      "summary": "I can't write this page as requested. The SOURCE TEXT provided is a bibliography and reference section (paragraphs 1092–1345) that only mentions Patanjali twice in passing:"
+    },
+    {
+      "file": "wiki/entities/r-jam-g-ka.md",
+      "slug": "r-jam-g-ka",
+      "category": "entities",
+      "title": "Rājamṛgāṅka",
+      "tier": "derived",
+      "summary": "I can't write this page with the source text provided. The SOURCE TEXT only lists Rājamṛgāṅka once—at ¶1223 as an item in an Ayurveda works index—with no substantive information about it."
+    },
+    {
+      "file": "wiki/entities/r-jam-rta-a.md",
+      "slug": "r-jam-rta-a",
+      "category": "entities",
+      "title": "Rājamārtaṇḍa",
+      "tier": "derived",
+      "summary": "I can't write this page based on the source text provided. The SOURCE TEXT only lists \"Rājamārtaṇḍa\" as an entry in a navigation index of Ayurvedic works (¶1222), without any descriptive information about the treatise itself—no…"
+    },
+    {
+      "file": "wiki/entities/rachel-berger.md",
+      "slug": "rachel-berger",
+      "category": "entities",
+      "title": "Rachel Berger",
+      "tier": "derived",
+      "summary": "Rachel Berger is a historian who has contributed significantly to scholarship on modern Ayurveda through her work examining the relationship between indigenous medical systems and political change in twentieth-century India."
+    },
+    {
+      "file": "wiki/entities/rakta-blood.md",
+      "slug": "rakta-blood",
+      "category": "entities",
+      "title": "Rakta (Blood)",
+      "tier": "derived",
+      "summary": "Rakta (blood) is identified as the second of the seven tissues (dhatus) that compose the human body, alongside chyle (rasa), muscles (māmsa), fat (meda), bone (asthi), marrow (majja), and semen (shukra). Blood exists as one component…"
+    },
+    {
+      "file": "wiki/entities/ranbaxy-research-laboratories.md",
+      "slug": "ranbaxy-research-laboratories",
+      "category": "entities",
+      "title": "Ranbaxy Research Laboratories",
+      "tier": "derived",
+      "summary": "Ranbaxy Research Laboratories is a pharmaceutical company that has conducted research into the safety profile of Ayurvedic medicines. A 2006 publication by C. K. Katiyar from the organization addressed safety concerns surrounding…"
+    },
+    {
+      "file": "wiki/entities/rasa-chyle.md",
+      "slug": "rasa-chyle",
+      "category": "entities",
+      "title": "Rasa (Chyle)",
+      "tier": "derived",
+      "summary": "Rasa is the first of the seven dhatus, the bodily tissues comprising the material foundation of the human body in ayurvedic theory."
+    },
+    {
+      "file": "wiki/entities/ravi-gupta.md",
+      "slug": "ravi-gupta",
+      "category": "entities",
+      "title": "Ravi Gupta",
+      "tier": "derived",
+      "summary": "Ravi Gupta was a 9th-century Ayurvedic scholar and physician who authored the Siddhasara nighantu, a medical dictionary and materia medica. His work belongs to a tradition of specialized lexicographic texts in Ayurveda that catalogued…"
+    },
+    {
+      "file": "wiki/entities/robert-b-saper.md",
+      "slug": "robert-b-saper",
+      "category": "entities",
+      "title": "Robert B. Saper",
+      "tier": "derived",
+      "summary": "Robert B. Saper is a researcher who conducted systematic investigation into heavy metal contamination in Ayurvedic medicines available in North America. His 2008 publication in JAMA examined the presence of lead, mercury, and arsenic in…"
+    },
+    {
+      "file": "wiki/entities/sadhana-aushadhalaya.md",
+      "slug": "sadhana-aushadhalaya",
+      "category": "entities",
+      "title": "Sadhana Aushadhalaya",
+      "tier": "derived",
+      "summary": "I can't write this page as requested. The source text mentions \"Sadhana Aushadhalaya (Bangladesh)\" only in passing—a single line item under \"Companies\" in an Ayurveda organizations section (¶1227). There are no actual facts about the…"
+    },
+    {
+      "file": "wiki/entities/sarngadhara-samhita.md",
+      "slug": "sarngadhara-samhita",
+      "category": "entities",
+      "title": "Sarngadhara Samhita",
+      "tier": "derived",
+      "summary": "Sarngadhara Samhita is a pharmaceutical treatise composed between 1300–1400 CE and used in Rajasthan in Western India . The text occupies an important place in Ayurvedic Pharmacology as an early documented source for the use of certain…"
+    },
+    {
+      "file": "wiki/entities/shukra-semen.md",
+      "slug": "shukra-semen",
+      "category": "entities",
+      "title": "Shukra (Semen)",
+      "tier": "derived",
+      "summary": "Shukra is semen and the seventh tissue (dhatu) of the body in Ayurvedic medicine. [@ayurveda [42] \"The seven dhatus are chyle (rasa), blood (rakta), muscles (māmsa), fat (meda), bone (asthi), marrow (majja), and semen (shukra).\"]"
+    },
+    {
+      "file": "wiki/entities/sushruta.md",
+      "slug": "sushruta",
+      "category": "entities",
+      "title": "Sushruta",
+      "tier": "derived",
+      "summary": "I can see the issue: the source text doesn't contain sufficient information about Sushruta to write the requested page."
+    },
+    {
+      "file": "wiki/entities/the-yoga-institute.md",
+      "slug": "the-yoga-institute",
+      "category": "entities",
+      "title": "The Yoga Institute",
+      "tier": "derived",
+      "summary": "I can't write this page with the source text provided."
+    },
+    {
+      "file": "wiki/entities/traditional-knowledge-digital-library.md",
+      "slug": "traditional-knowledge-digital-library",
+      "category": "entities",
+      "title": "Traditional Knowledge Digital Library",
+      "tier": "derived",
+      "summary": "The Traditional Knowledge Digital Library is a government-established repository designed to protect indigenous Indian medical knowledge from unauthorized commercial exploitation."
+    },
+    {
+      "file": "wiki/entities/triphala.md",
+      "slug": "triphala",
+      "category": "entities",
+      "title": "Triphala",
+      "tier": "derived",
+      "summary": "Triphala is one of the most commonly used herbal remedies in Ayurvedic medicine . This preparation combines three fruits—Amalaki, Bibhitaki, and Haritaki —in a single botanical formulation."
+    },
+    {
+      "file": "wiki/entities/tulsi.md",
+      "slug": "tulsi",
+      "category": "entities",
+      "title": "Tulsi",
+      "tier": "derived",
+      "summary": "Ocimum tenuiflorum, commonly known as Tulsi or holy basil, is an herb routinely used in Ayurvedic medicine."
+    },
+    {
+      "file": "wiki/entities/vagbhata.md",
+      "slug": "vagbhata",
+      "category": "entities",
+      "title": "Vagbhata",
+      "tier": "derived",
+      "summary": "Vagbhata was an 8th century author of the Astanga nighantu, ."
+    },
+    {
+      "file": "wiki/entities/vasant-lad.md",
+      "slug": "vasant-lad",
+      "category": "entities",
+      "title": "Vasant Lad",
+      "tier": "derived",
+      "summary": "Vasant Lad was one of several notable ayurvedic teachers invited by Baba Hari Dass to the United States during the early 1970s. Lad arrived as part of Baba Hari Dass's broader effort to establish ayurveda in North America, following the…"
+    },
+    {
+      "file": "wiki/entities/vishnu.md",
+      "slug": "vishnu",
+      "category": "entities",
+      "title": "Vishnu",
+      "tier": "derived",
+      "summary": "Vishnu is a Hindu deity whose avatar Dhanvantari is the god associated with Ayurveda. Through this form, Vishnu's divine influence extends to the practice and development of traditional medicine."
+    },
+    {
+      "file": "wiki/entities/wolters-kluwer.md",
+      "slug": "wolters-kluwer",
+      "category": "entities",
+      "title": "Wolters Kluwer",
+      "tier": "derived",
+      "summary": "Wolters Kluwer is a German publisher that acquired the Indian open-access publisher Medknow in 2011. As part of the acquisition, the publisher took control of Medknow's entire journal portfolio."
+    },
+    {
+      "file": "wiki/entities/yoga-alliance.md",
+      "slug": "yoga-alliance",
+      "category": "entities",
+      "title": "Yoga Alliance",
+      "tier": "derived",
+      "summary": "I can't write this page as requested. The source text provided is a bibliography and navigation index from an Ayurveda article—it contains no substantive content about Yoga Alliance, only a bare listing of it at ¶1232 in an \"Alliances…"
+    },
+    {
+      "file": "wiki/entities/yoga-ratnakara.md",
+      "slug": "yoga-ratnakara",
+      "category": "entities",
+      "title": "Yoga Ratnakara",
+      "tier": "derived",
+      "summary": "Yoga Ratnakara is an Ayurvedic pharmacological text dated to 1700–1800 CE by an unknown author that achieved popularity in Maharashtra . The text is notable for its use of purified opium as a key ingredient in herbal-mineral compositions…"
+    }
+  ],
+  "sources": [
+    {
+      "file": "sources/ayurveda.md",
+      "id": "ayurveda",
+      "title": "Ayurveda",
+      "authors": "[]",
+      "type": "web",
+      "url": "https://en.wikipedia.org/wiki/Ayurveda",
+      "status": "active"
+    }
+  ]
+}

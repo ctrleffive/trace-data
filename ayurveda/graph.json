@@ -1,0 +1,3196 @@
+{
+  "nodes": [
+    {
+      "slug": "animal-products-in-ayurveda",
+      "title": "Animal products in Ayurveda",
+      "category": "topics"
+    },
+    {
+      "slug": "ayurveda-western-adaptation",
+      "title": "Ayurveda Western adaptation",
+      "category": "topics"
+    },
+    {
+      "slug": "ayurveda-among-traditional-medicine-systems",
+      "title": "Ayurveda among traditional medicine systems",
+      "category": "topics"
+    },
+    {
+      "slug": "ayurveda-in-india",
+      "title": "Ayurveda in India",
+      "category": "topics"
+    },
+    {
+      "slug": "ayurveda-in-sri-lanka",
+      "title": "Ayurveda in Sri Lanka",
+      "category": "topics"
+    },
+    {
+      "slug": "ayurveda-in-traditional-medicine-systems",
+      "title": "Ayurveda in traditional medicine systems",
+      "category": "topics"
+    },
+    {
+      "slug": "ayurvedic-diagnostic-techniques",
+      "title": "Ayurvedic Diagnostic Techniques",
+      "category": "topics"
+    },
+    {
+      "slug": "ayurvedic-professional-pathways-and-roles",
+      "title": "Ayurvedic Professional Pathways and Roles",
+      "category": "topics"
+    },
+    {
+      "slug": "ayurvedic-purification-and-cleansing-therapies",
+      "title": "Ayurvedic Purification and Cleansing Therapies",
+      "category": "topics"
+    },
+    {
+      "slug": "ayurvedic-substances-and-preparation-methods",
+      "title": "Ayurvedic Substances and Preparation Methods",
+      "category": "topics"
+    },
+    {
+      "slug": "classical-ayurvedic-texts",
+      "title": "Classical ayurvedic texts",
+      "category": "topics"
+    },
+    {
+      "slug": "colonial-era-medical-education-transition-in-india",
+      "title": "Colonial-era medical education transition in India",
+      "category": "topics"
+    },
+    {
+      "slug": "diagnostic-methods-in-ayurveda",
+      "title": "Diagnostic methods in Ayurveda",
+      "category": "topics"
+    },
+    {
+      "slug": "ethnomedicine-and-ayurveda",
+      "title": "Ethnomedicine and Ayurveda",
+      "category": "topics"
+    },
+    {
+      "slug": "evidence-integration-and-methodological-rigor",
+      "title": "Evidence integration and methodological rigor",
+      "category": "topics"
+    },
+    {
+      "slug": "global-ayurveda",
+      "title": "Global Ayurveda",
+      "category": "topics"
+    },
+    {
+      "slug": "global-ayurveda-market",
+      "title": "Global Ayurveda market",
+      "category": "topics"
+    },
+    {
+      "slug": "history-of-ayurveda",
+      "title": "History of Ayurveda",
+      "category": "topics"
+    },
+    {
+      "slug": "hygiene-in-ayurveda",
+      "title": "Hygiene in Ayurveda",
+      "category": "topics"
+    },
+    {
+      "slug": "indian-government-institutionalization-of-ayurveda",
+      "title": "Indian government institutionalization of Ayurveda",
+      "category": "topics"
+    },
+    {
+      "slug": "influence-of-ayurveda-on-european-surgical-tradition",
+      "title": "Influence of Ayurveda on European surgical tradition",
+      "category": "topics"
+    },
+    {
+      "slug": "institutional-development-of-ayurveda-in-india",
+      "title": "Institutional development of Ayurveda in India",
+      "category": "topics"
+    },
+    {
+      "slug": "international-yoga-and-ayurveda-organizations",
+      "title": "International Yoga and Ayurveda Organizations",
+      "category": "topics"
+    },
+    {
+      "slug": "international-transmission-of-ayurvedic-medical-knowledge",
+      "title": "International transmission of Ayurvedic medical knowledge",
+      "category": "topics"
+    },
+    {
+      "slug": "major-ayurvedic-educational-institutions-in-india",
+      "title": "Major Ayurvedic Educational Institutions in India",
+      "category": "topics"
+    },
+    {
+      "slug": "mineral-substances-in-ayurveda",
+      "title": "Mineral substances in Ayurveda",
+      "category": "topics"
+    },
+    {
+      "slug": "modern-ayurveda",
+      "title": "Modern Ayurveda",
+      "category": "topics"
+    },
+    {
+      "slug": "plant-based-ayurvedic-remedies",
+      "title": "Plant-based Ayurvedic remedies",
+      "category": "topics"
+    },
+    {
+      "slug": "regional-variations-in-ayurvedic-medicine-systems",
+      "title": "Regional variations in Ayurvedic medicine systems",
+      "category": "topics"
+    },
+    {
+      "slug": "regulatory-challenges-in-global-ayurveda",
+      "title": "Regulatory challenges in global Ayurveda",
+      "category": "topics"
+    },
+    {
+      "slug": "regulatory-fragmentation-globally",
+      "title": "Regulatory fragmentation globally",
+      "category": "topics"
+    },
+    {
+      "slug": "research-infrastructure-in-modern-ayurveda",
+      "title": "Research infrastructure in modern Ayurveda",
+      "category": "topics"
+    },
+    {
+      "slug": "safety-and-quality-crises-in-global-ayurveda",
+      "title": "Safety and quality crises in global Ayurveda",
+      "category": "topics"
+    },
+    {
+      "slug": "scientific-and-medical-skepticism-toward-ayurveda",
+      "title": "Scientific and medical skepticism toward Ayurveda",
+      "category": "topics"
+    },
+    {
+      "slug": "scientific-criticism-of-ayurveda",
+      "title": "Scientific criticism of Ayurveda",
+      "category": "topics"
+    },
+    {
+      "slug": "sushruta-samhita",
+      "title": "Sushruta Samhita",
+      "category": "topics"
+    },
+    {
+      "slug": "systemic-heavy-metal-contamination-crisis",
+      "title": "Systemic heavy metal contamination crisis",
+      "category": "topics"
+    },
+    {
+      "slug": "toxicity-and-safety-crisis-in-ayurvedic-medicines",
+      "title": "Toxicity and safety crisis in Ayurvedic medicines",
+      "category": "topics"
+    },
+    {
+      "slug": "treatment-and-prevention-in-ayurveda",
+      "title": "Treatment and prevention in Ayurveda",
+      "category": "topics"
+    },
+    {
+      "slug": "western-adoption-of-ayurveda-since-1970s",
+      "title": "Western adoption of Ayurveda since 1970s",
+      "category": "topics"
+    },
+    {
+      "slug": "western-expansion-of-ayurveda-1970s-present",
+      "title": "Western expansion of Ayurveda 1970s-present",
+      "category": "topics"
+    },
+    {
+      "slug": "academic-legitimacy-and-scientific-skepticism",
+      "title": "Academic legitimacy and scientific skepticism",
+      "category": "synthesis"
+    },
+    {
+      "slug": "ayurveda-and-hindu-philosophy",
+      "title": "Ayurveda and Hindu philosophy",
+      "category": "synthesis"
+    },
+    {
+      "slug": "ayurveda-and-philosophical-traditions",
+      "title": "Ayurveda and philosophical traditions",
+      "category": "synthesis"
+    },
+    {
+      "slug": "ayurveda-as-contested-medical-system-in-modernity",
+      "title": "Ayurveda as contested medical system in modernity",
+      "category": "synthesis"
+    },
+    {
+      "slug": "ayurveda-as-contested-modern-medicine",
+      "title": "Ayurveda as contested modern medicine",
+      "category": "synthesis"
+    },
+    {
+      "slug": "ayurveda-as-medical-system",
+      "title": "Ayurveda as medical system",
+      "category": "synthesis"
+    },
+    {
+      "slug": "ayurveda-s-cross-cultural-medical-influence",
+      "title": "Ayurveda's Cross-Cultural Medical Influence",
+      "category": "synthesis"
+    },
+    {
+      "slug": "ayurveda-s-dual-categorization-problem",
+      "title": "Ayurveda's dual categorization problem",
+      "category": "synthesis"
+    },
+    {
+      "slug": "ayurvedic-constitutional-theory",
+      "title": "Ayurvedic constitutional theory",
+      "category": "synthesis"
+    },
+    {
+      "slug": "ayurvedic-diagnostic-philosophy",
+      "title": "Ayurvedic diagnostic philosophy",
+      "category": "synthesis"
+    },
+    {
+      "slug": "ayurvedic-pharmacology",
+      "title": "Ayurvedic pharmacology",
+      "category": "synthesis"
+    },
+    {
+      "slug": "classical-ayurvedic-literature-and-textual-evolution",
+      "title": "Classical Ayurvedic Literature and Textual Evolution",
+      "category": "synthesis"
+    },
+    {
+      "slug": "contested-status-of-ayurveda-in-modern-science",
+      "title": "Contested status of Ayurveda in modern science",
+      "category": "synthesis"
+    },
+    {
+      "slug": "continuity-and-change-in-classical-ayurvedic-literature",
+      "title": "Continuity and change in classical Ayurvedic literature",
+      "category": "synthesis"
+    },
+    {
+      "slug": "global-spread-of-yoga-and-ayurveda-since-1970s",
+      "title": "Global Spread of Yoga and Ayurveda Since 1970s",
+      "category": "synthesis"
+    },
+    {
+      "slug": "historical-adaptation-of-ayurveda",
+      "title": "Historical adaptation of Ayurveda",
+      "category": "synthesis"
+    },
+    {
+      "slug": "institutional-vs-scientific-assessment-of-ayurveda",
+      "title": "Institutional vs. scientific assessment of Ayurveda",
+      "category": "synthesis"
+    },
+    {
+      "slug": "institutionalization-of-ayurveda-in-modern-india",
+      "title": "Institutionalization of Ayurveda in Modern India",
+      "category": "synthesis"
+    },
+    {
+      "slug": "knowledge-politics-of-traditional-medicine",
+      "title": "Knowledge politics of traditional medicine",
+      "category": "synthesis"
+    },
+    {
+      "slug": "the-manufacturing-safety-crisis-and-solutions",
+      "title": "The manufacturing safety crisis and solutions",
+      "category": "synthesis"
+    },
+    {
+      "slug": "translation-and-institutional-embedding-of-ayurveda",
+      "title": "Translation and institutional embedding of Ayurveda",
+      "category": "synthesis"
+    },
+    {
+      "slug": "ayush-medical-officer",
+      "title": "AYUSH Medical Officer",
+      "category": "concepts"
+    },
+    {
+      "slug": "aakruti",
+      "title": "Aakruti",
+      "category": "concepts"
+    },
+    {
+      "slug": "abhyanga",
+      "title": "Abhyanga",
+      "category": "concepts"
+    },
+    {
+      "slug": "adverse-drug-reactions-in-ayurveda",
+      "title": "Adverse drug reactions in Ayurveda",
+      "category": "concepts"
+    },
+    {
+      "slug": "agadatantra",
+      "title": "Agadatantra",
+      "category": "concepts"
+    },
+    {
+      "slug": "agni",
+      "title": "Agni",
+      "category": "concepts"
+    },
+    {
+      "slug": "ama",
+      "title": "Ama",
+      "category": "concepts"
+    },
+    {
+      "slug": "ama-in-ayurvedic-pathology",
+      "title": "Ama in Ayurvedic pathology",
+      "category": "concepts"
+    },
+    {
+      "slug": "ashtavaidya",
+      "title": "Ashtavaidya",
+      "category": "concepts"
+    },
+    {
+      "slug": "australian-regulatory-action-on-ayurveda",
+      "title": "Australian regulatory action on Ayurveda",
+      "category": "concepts"
+    },
+    {
+      "slug": "ayurveda",
+      "title": "Ayurveda",
+      "category": "concepts"
+    },
+    {
+      "slug": "ayurveda-adoption-in-nepal",
+      "title": "Ayurveda adoption in Nepal",
+      "category": "concepts"
+    },
+    {
+      "slug": "ayurveda-as-fifth-veda",
+      "title": "Ayurveda as fifth Veda",
+      "category": "concepts"
+    },
+    {
+      "slug": "ayurveda-in-pseudoscience-discourse",
+      "title": "Ayurveda in pseudoscience discourse",
+      "category": "concepts"
+    },
+    {
+      "slug": "ayurveda-pseudoscience-classification",
+      "title": "Ayurveda pseudoscience classification",
+      "category": "concepts"
+    },
+    {
+      "slug": "ayurvedic-evidence-base",
+      "title": "Ayurvedic evidence base",
+      "category": "concepts"
+    },
+    {
+      "slug": "ayurvedic-licensure-and-legal-status",
+      "title": "Ayurvedic licensure and legal status",
+      "category": "concepts"
+    },
+    {
+      "slug": "ayurvedic-medical-education",
+      "title": "Ayurvedic medical education",
+      "category": "concepts"
+    },
+    {
+      "slug": "ayurvedic-practitioner-standardization",
+      "title": "Ayurvedic practitioner standardization",
+      "category": "concepts"
+    },
+    {
+      "slug": "ayurvedic-surgical-techniques",
+      "title": "Ayurvedic surgical techniques",
+      "category": "concepts"
+    },
+    {
+      "slug": "ayurvedic-therapies",
+      "title": "Ayurvedic therapies",
+      "category": "concepts"
+    },
+    {
+      "slug": "bams-degree",
+      "title": "BAMS degree",
+      "category": "concepts"
+    },
+    {
+      "slug": "basti",
+      "title": "Basti",
+      "category": "concepts"
+    },
+    {
+      "slug": "bhasmas-and-purification-failure",
+      "title": "Bhasmas and purification failure",
+      "category": "concepts"
+    },
+    {
+      "slug": "bh-tavidy",
+      "title": "Bhūtavidyā",
+      "category": "concepts"
+    },
+    {
+      "slug": "biomedicalisation-of-ayurveda",
+      "title": "Biomedicalisation of Ayurveda",
+      "category": "concepts"
+    },
+    {
+      "slug": "cancer-treatment-applications",
+      "title": "Cancer treatment applications",
+      "category": "concepts"
+    },
+    {
+      "slug": "cardiovascular-disease-applications-in-ayurveda",
+      "title": "Cardiovascular disease applications in Ayurveda",
+      "category": "concepts"
+    },
+    {
+      "slug": "churna",
+      "title": "Churna",
+      "category": "concepts"
+    },
+    {
+      "slug": "colonial-impact-on-indian-medicine",
+      "title": "Colonial impact on Indian medicine",
+      "category": "concepts"
+    },
+    {
+      "slug": "commercialization-and-ethical-issues-in-global-ayurveda",
+      "title": "Commercialization and ethical issues in global Ayurveda",
+      "category": "concepts"
+    },
+    {
+      "slug": "contested-medical-status-of-ayurveda",
+      "title": "Contested medical status of Ayurveda",
+      "category": "concepts"
+    },
+    {
+      "slug": "dating-and-compilation-of-classical-ayurvedic-texts",
+      "title": "Dating and compilation of classical Ayurvedic texts",
+      "category": "concepts"
+    },
+    {
+      "slug": "dhatus",
+      "title": "Dhatus",
+      "category": "concepts"
+    },
+    {
+      "slug": "dinacharya",
+      "title": "Dinacharya",
+      "category": "concepts"
+    },
+    {
+      "slug": "dosha",
+      "title": "Dosha",
+      "category": "concepts"
+    },
+    {
+      "slug": "dosha-balance",
+      "title": "Dosha balance",
+      "category": "concepts"
+    },
+    {
+      "slug": "dosha-imbalance",
+      "title": "Dosha imbalance",
+      "category": "concepts"
+    },
+    {
+      "slug": "doshas",
+      "title": "Doshas",
+      "category": "concepts"
+    },
+    {
+      "slug": "druk",
+      "title": "Druk",
+      "category": "concepts"
+    },
+    {
+      "slug": "early-ayurvedic-surgical-procedures",
+      "title": "Early Ayurvedic surgical procedures",
+      "category": "concepts"
+    },
+    {
+      "slug": "eight-components-of-ayurveda",
+      "title": "Eight components of Ayurveda",
+      "category": "concepts"
+    },
+    {
+      "slug": "fda-import-alert-program",
+      "title": "FDA import alert program",
+      "category": "concepts"
+    },
+    {
+      "slug": "fda-import-alerts-on-ayurvedic-products",
+      "title": "FDA import alerts on Ayurvedic products",
+      "category": "concepts"
+    },
+    {
+      "slug": "fraud-in-western-ayurveda-promotion",
+      "title": "Fraud in Western Ayurveda promotion",
+      "category": "concepts"
+    },
+    {
+      "slug": "gomutra",
+      "title": "Gomutra",
+      "category": "concepts"
+    },
+    {
+      "slug": "gunas",
+      "title": "Gunas",
+      "category": "concepts"
+    },
+    {
+      "slug": "guru-shishya-tradition",
+      "title": "Guru–shishya tradition",
+      "category": "concepts"
+    },
+    {
+      "slug": "heavy-metal-contamination-in-ayurvedic-medicines",
+      "title": "Heavy metal contamination in Ayurvedic medicines",
+      "category": "concepts"
+    },
+    {
+      "slug": "hemostasis-in-ayurveda",
+      "title": "Hemostasis in Ayurveda",
+      "category": "concepts"
+    },
+    {
+      "slug": "herbal-toxicity-communication-gap",
+      "title": "Herbal toxicity communication gap",
+      "category": "concepts"
+    },
+    {
+      "slug": "herbo-metallic-preparation-toxicity",
+      "title": "Herbo-metallic preparation toxicity",
+      "category": "concepts"
+    },
+    {
+      "slug": "holistic-approach-in-ayurveda",
+      "title": "Holistic approach in Ayurveda",
+      "category": "concepts"
+    },
+    {
+      "slug": "holistic-healing-model-in-ayurveda",
+      "title": "Holistic healing model in Ayurveda",
+      "category": "concepts"
+    },
+    {
+      "slug": "ideological-tensions-over-ayurveda-status",
+      "title": "Ideological tensions over Ayurveda status",
+      "category": "concepts"
+    },
+    {
+      "slug": "institutional-healthcare-in-gupta-empire",
+      "title": "Institutional healthcare in Gupta empire",
+      "category": "concepts"
+    },
+    {
+      "slug": "insurance-coverage-for-ayurvedic-treatments",
+      "title": "Insurance coverage for Ayurvedic treatments",
+      "category": "concepts"
+    },
+    {
+      "slug": "intellectual-property-protection-for-traditional-medicine",
+      "title": "Intellectual property protection for traditional medicine",
+      "category": "concepts"
+    },
+    {
+      "slug": "jama-contamination-study",
+      "title": "JAMA contamination study",
+      "category": "concepts"
+    },
+    {
+      "slug": "jamu",
+      "title": "Jamu",
+      "category": "concepts"
+    },
+    {
+      "slug": "jihva",
+      "title": "Jihva",
+      "category": "concepts"
+    },
+    {
+      "slug": "journal-publication-ethics-in-ayurveda",
+      "title": "Journal publication ethics in Ayurveda",
+      "category": "concepts"
+    },
+    {
+      "slug": "kapha",
+      "title": "Kapha",
+      "category": "concepts"
+    },
+    {
+      "slug": "kaum-ra-bh-tya",
+      "title": "Kaumāra bhṛtya",
+      "category": "concepts"
+    },
+    {
+      "slug": "ka-ya",
+      "title": "Kaṣāyaṁ",
+      "category": "concepts"
+    },
+    {
+      "slug": "k-yachikits",
+      "title": "Kāyachikitsā",
+      "category": "concepts"
+    },
+    {
+      "slug": "lack-of-efficacy-evidence-for-ayurvedic-treatments",
+      "title": "Lack of efficacy evidence for Ayurvedic treatments",
+      "category": "concepts"
+    },
+    {
+      "slug": "lead-poisoning-cluster-cases",
+      "title": "Lead poisoning cluster cases",
+      "category": "concepts"
+    },
+    {
+      "slug": "lead-poisoning-from-ayurvedic-medicines",
+      "title": "Lead poisoning from Ayurvedic medicines",
+      "category": "concepts"
+    },
+    {
+      "slug": "md-ayurveda",
+      "title": "MD (Ayurveda)",
+      "category": "concepts"
+    },
+    {
+      "slug": "mvah",
+      "title": "MVAH",
+      "category": "concepts"
+    },
+    {
+      "slug": "madya-classifications",
+      "title": "Madya classifications",
+      "category": "concepts"
+    },
+    {
+      "slug": "maharishi-ayurveda-adaptation",
+      "title": "Maharishi Ayurveda adaptation",
+      "category": "concepts"
+    },
+    {
+      "slug": "mala",
+      "title": "Mala",
+      "category": "concepts"
+    },
+    {
+      "slug": "marma",
+      "title": "Marma",
+      "category": "concepts"
+    },
+    {
+      "slug": "materia-medica",
+      "title": "Materia medica",
+      "category": "concepts"
+    },
+    {
+      "slug": "medical-translation-of-ayurvedic-texts-to-arabic-and-persian",
+      "title": "Medical translation of Ayurvedic texts to Arabic and Persian",
+      "category": "concepts"
+    },
+    {
+      "slug": "medical-translation-of-ayurvedic-texts-to-chinese",
+      "title": "Medical translation of Ayurvedic texts to Chinese",
+      "category": "concepts"
+    },
+    {
+      "slug": "mental-disorders-in-ayurvedic-medicine",
+      "title": "Mental disorders in Ayurvedic medicine",
+      "category": "concepts"
+    },
+    {
+      "slug": "moderation-principle",
+      "title": "Moderation principle",
+      "category": "concepts"
+    },
+    {
+      "slug": "mootra",
+      "title": "Mootra",
+      "category": "concepts"
+    },
+    {
+      "slug": "nadi",
+      "title": "Nadi",
+      "category": "concepts"
+    },
+    {
+      "slug": "natural-urges",
+      "title": "Natural urges",
+      "category": "concepts"
+    },
+    {
+      "slug": "neti",
+      "title": "Neti",
+      "category": "concepts"
+    },
+    {
+      "slug": "oil-pulling",
+      "title": "Oil pulling",
+      "category": "concepts"
+    },
+    {
+      "slug": "oral-health-in-ayurveda",
+      "title": "Oral health in Ayurveda",
+      "category": "concepts"
+    },
+    {
+      "slug": "panchakarma",
+      "title": "Panchakarma",
+      "category": "concepts"
+    },
+    {
+      "slug": "panchamahabhuta",
+      "title": "Panchamahabhuta",
+      "category": "concepts"
+    },
+    {
+      "slug": "pharmacovigilance-framework-for-ayurveda",
+      "title": "Pharmacovigilance framework for Ayurveda",
+      "category": "concepts"
+    },
+    {
+      "slug": "pitta",
+      "title": "Pitta",
+      "category": "concepts"
+    },
+    {
+      "slug": "post-market-surveillance-of-ayurvedic-medicines",
+      "title": "Post-market surveillance of Ayurvedic medicines",
+      "category": "concepts"
+    },
+    {
+      "slug": "prakriti",
+      "title": "Prakriti",
+      "category": "concepts"
+    },
+    {
+      "slug": "pseudoscience-classification-of-ayurveda",
+      "title": "Pseudoscience classification of Ayurveda",
+      "category": "concepts"
+    },
+    {
+      "slug": "psychiatric-applications-in-ayurveda",
+      "title": "Psychiatric applications in Ayurveda",
+      "category": "concepts"
+    },
+    {
+      "slug": "pulse-diagnosis",
+      "title": "Pulse diagnosis",
+      "category": "concepts"
+    },
+    {
+      "slug": "quality-control-of-ayurvedic-medicines",
+      "title": "Quality control of Ayurvedic medicines",
+      "category": "concepts"
+    },
+    {
+      "slug": "rasashastra",
+      "title": "Rasashastra",
+      "category": "concepts"
+    },
+    {
+      "slug": "rasashastra-metal-contamination",
+      "title": "Rasashastra metal contamination",
+      "category": "concepts"
+    },
+    {
+      "slug": "ras-yantantra",
+      "title": "Rasāyantantra",
+      "category": "concepts"
+    },
+    {
+      "slug": "research-methodology-standards-for-ayurveda",
+      "title": "Research methodology standards for Ayurveda",
+      "category": "concepts"
+    },
+    {
+      "slug": "rhinoplasty-techniques-influenced-by-ayurveda",
+      "title": "Rhinoplasty techniques influenced by Ayurveda",
+      "category": "concepts"
+    },
+    {
+      "slug": "samskara",
+      "title": "Samskara",
+      "category": "concepts"
+    },
+    {
+      "slug": "sattvic-diet",
+      "title": "Sattvic diet",
+      "category": "concepts"
+    },
+    {
+      "slug": "shabda",
+      "title": "Shabda",
+      "category": "concepts"
+    },
+    {
+      "slug": "shirodhara",
+      "title": "Shirodhara",
+      "category": "concepts"
+    },
+    {
+      "slug": "shodhana",
+      "title": "Shodhana",
+      "category": "concepts"
+    },
+    {
+      "slug": "sparsha",
+      "title": "Sparsha",
+      "category": "concepts"
+    },
+    {
+      "slug": "sri-lankan-ayurvedic-tradition",
+      "title": "Sri Lankan Ayurvedic tradition",
+      "category": "concepts"
+    },
+    {
+      "slug": "sri-lankan-constitutional-recognition-of-ayurveda",
+      "title": "Sri Lankan constitutional recognition of Ayurveda",
+      "category": "concepts"
+    },
+    {
+      "slug": "srotas",
+      "title": "Srotas",
+      "category": "concepts"
+    },
+    {
+      "slug": "sura",
+      "title": "Sura",
+      "category": "concepts"
+    },
+    {
+      "slug": "surgical-practice-in-ayurveda",
+      "title": "Surgical practice in Ayurveda",
+      "category": "concepts"
+    },
+    {
+      "slug": "swedana",
+      "title": "Swedana",
+      "category": "concepts"
+    },
+    {
+      "slug": "textual-layering-in-classical-ayurvedic-manuscripts",
+      "title": "Textual layering in classical Ayurvedic manuscripts",
+      "category": "concepts"
+    },
+    {
+      "slug": "toxicity-studies-of-herbo-metallic-preparations",
+      "title": "Toxicity studies of herbo-metallic preparations",
+      "category": "concepts"
+    },
+    {
+      "slug": "traditional-versus-modernized-ayurveda-debate",
+      "title": "Traditional versus modernized Ayurveda debate",
+      "category": "concepts"
+    },
+    {
+      "slug": "united-states-regulation-gap-for-ayurveda",
+      "title": "United States regulation gap for Ayurveda",
+      "category": "concepts"
+    },
+    {
+      "slug": "upaveda-status",
+      "title": "Upaveda status",
+      "category": "concepts"
+    },
+    {
+      "slug": "urine-therapy",
+      "title": "Urine therapy",
+      "category": "concepts"
+    },
+    {
+      "slug": "vedic-foundations-of-ayurveda",
+      "title": "Vedic foundations of Ayurveda",
+      "category": "concepts"
+    },
+    {
+      "slug": "v-j-kara-atantra",
+      "title": "Vājīkaraṇatantra",
+      "category": "concepts"
+    },
+    {
+      "slug": "v-ta",
+      "title": "Vāta",
+      "category": "concepts"
+    },
+    {
+      "slug": "v-ta-prakriti",
+      "title": "Vāta Prakriti",
+      "category": "concepts"
+    },
+    {
+      "slug": "who-regulation-of-traditional-medicine",
+      "title": "WHO regulation of traditional medicine",
+      "category": "concepts"
+    },
+    {
+      "slug": "yogachara",
+      "title": "Yogachara",
+      "category": "concepts"
+    },
+    {
+      "slug": "alyatantra",
+      "title": "Śalyatantra",
+      "category": "concepts"
+    },
+    {
+      "slug": "h-l-kyatantra",
+      "title": "Śhālākyatantra",
+      "category": "concepts"
+    },
+    {
+      "slug": "anis",
+      "title": "ANiS",
+      "category": "entities"
+    },
+    {
+      "slug": "ayush-ministry",
+      "title": "AYUSH Ministry",
+      "category": "entities"
+    },
+    {
+      "slug": "agnivesha",
+      "title": "Agnivesha",
+      "category": "entities"
+    },
+    {
+      "slug": "all-india-institute-of-ayurveda",
+      "title": "All India Institute of Ayurveda",
+      "category": "entities"
+    },
+    {
+      "slug": "amalaki",
+      "title": "Amalaki",
+      "category": "entities"
+    },
+    {
+      "slug": "asht-nga-hridayam",
+      "title": "Ashtānga Hridayam",
+      "category": "entities"
+    },
+    {
+      "slug": "ashvins",
+      "title": "Ashvins",
+      "category": "entities"
+    },
+    {
+      "slug": "ashwagandha",
+      "title": "Ashwagandha",
+      "category": "entities"
+    },
+    {
+      "slug": "asthi-bone",
+      "title": "Asthi (Bone)",
+      "category": "entities"
+    },
+    {
+      "slug": "baba-hari-dass",
+      "title": "Baba Hari Dass",
+      "category": "entities"
+    },
+    {
+      "slug": "bhaisajya-ratnavali",
+      "title": "Bhaisajya Ratnavali",
+      "category": "entities"
+    },
+    {
+      "slug": "bhavamisra",
+      "title": "Bhavamisra",
+      "category": "entities"
+    },
+    {
+      "slug": "bhela",
+      "title": "Bhela",
+      "category": "entities"
+    },
+    {
+      "slug": "bhushan-patwardhan",
+      "title": "Bhushan Patwardhan",
+      "category": "entities"
+    },
+    {
+      "slug": "bibhitaki",
+      "title": "Bibhitaki",
+      "category": "entities"
+    },
+    {
+      "slug": "bower-manuscript",
+      "title": "Bower Manuscript",
+      "category": "entities"
+    },
+    {
+      "slug": "branca-family",
+      "title": "Branca family",
+      "category": "entities"
+    },
+    {
+      "slug": "british-wheel-of-yoga",
+      "title": "British Wheel of Yoga",
+      "category": "entities"
+    },
+    {
+      "slug": "calcutta-medical-college",
+      "title": "Calcutta Medical College",
+      "category": "entities"
+    },
+    {
+      "slug": "cancer-research-uk",
+      "title": "Cancer Research UK",
+      "category": "entities"
+    },
+    {
+      "slug": "cannabis-indica-in-ayurveda",
+      "title": "Cannabis indica in Ayurveda",
+      "category": "entities"
+    },
+    {
+      "slug": "cardamom",
+      "title": "Cardamom",
+      "category": "entities"
+    },
+    {
+      "slug": "central-council-for-research-in-ayurveda-and-siddha",
+      "title": "Central Council for Research in Ayurveda and Siddha",
+      "category": "entities"
+    },
+    {
+      "slug": "central-council-of-indian-medicine",
+      "title": "Central Council of Indian Medicine",
+      "category": "entities"
+    },
+    {
+      "slug": "chakrapani-datta",
+      "title": "Chakrapani Datta",
+      "category": "entities"
+    },
+    {
+      "slug": "charaka-samhita",
+      "title": "Charaka Samhita",
+      "category": "entities"
+    },
+    {
+      "slug": "charles-leslie",
+      "title": "Charles Leslie",
+      "category": "entities"
+    },
+    {
+      "slug": "chyavana",
+      "title": "Chyavana",
+      "category": "entities"
+    },
+    {
+      "slug": "cinnamon",
+      "title": "Cinnamon",
+      "category": "entities"
+    },
+    {
+      "slug": "dagmar-wujastyk",
+      "title": "Dagmar Wujastyk",
+      "category": "entities"
+    },
+    {
+      "slug": "dalhana",
+      "title": "Dalhana",
+      "category": "entities"
+    },
+    {
+      "slug": "deepak-chopra",
+      "title": "Deepak Chopra",
+      "category": "entities"
+    },
+    {
+      "slug": "dhanvantari",
+      "title": "Dhanvantari",
+      "category": "entities"
+    },
+    {
+      "slug": "dominik-wujastyk",
+      "title": "Dominik Wujastyk",
+      "category": "entities"
+    },
+    {
+      "slug": "dridhabala",
+      "title": "Dridhabala",
+      "category": "entities"
+    },
+    {
+      "slug": "edzard-ernst",
+      "title": "Edzard Ernst",
+      "category": "entities"
+    },
+    {
+      "slug": "fa-hsien",
+      "title": "Fa Hsien",
+      "category": "entities"
+    },
+    {
+      "slug": "gaspare-tagliacozzi",
+      "title": "Gaspare Tagliacozzi",
+      "category": "entities"
+    },
+    {
+      "slug": "gerrit-jan-meulenbeld",
+      "title": "Gerrit Jan Meulenbeld",
+      "category": "entities"
+    },
+    {
+      "slug": "gujarat-ayurved-university",
+      "title": "Gujarat Ayurved University",
+      "category": "entities"
+    },
+    {
+      "slug": "harita-samhita",
+      "title": "Harita Samhita",
+      "category": "entities"
+    },
+    {
+      "slug": "haritaki",
+      "title": "Haritaki",
+      "category": "entities"
+    },
+    {
+      "slug": "harriet-hall",
+      "title": "Harriet Hall",
+      "category": "entities"
+    },
+    {
+      "slug": "institute-of-indigenous-medicine",
+      "title": "Institute of Indigenous Medicine",
+      "category": "entities"
+    },
+    {
+      "slug": "institute-of-indigenous-medicine-sri-lanka",
+      "title": "Institute of Indigenous Medicine Sri Lanka",
+      "category": "entities"
+    },
+    {
+      "slug": "isha-foundation",
+      "title": "Isha Foundation",
+      "category": "entities"
+    },
+    {
+      "slug": "jeronis-de-soysa",
+      "title": "Jeronis de Soysa",
+      "category": "entities"
+    },
+    {
+      "slug": "johannes-quack",
+      "title": "Johannes Quack",
+      "category": "entities"
+    },
+    {
+      "slug": "joseph-constantine-carpue",
+      "title": "Joseph Constantine Carpue",
+      "category": "entities"
+    },
+    {
+      "slug": "karta-purkh-singh-khalsa",
+      "title": "Karta Purkh Singh Khalsa",
+      "category": "entities"
+    },
+    {
+      "slug": "kashyapa-samhita",
+      "title": "Kashyapa Samhita",
+      "category": "entities"
+    },
+    {
+      "slug": "kenneth-g-zysk",
+      "title": "Kenneth G. Zysk",
+      "category": "entities"
+    },
+    {
+      "slug": "king-divod-sa-of-varanasi",
+      "title": "King Divodāsa of Varanasi",
+      "category": "entities"
+    },
+    {
+      "slug": "l-breeher",
+      "title": "L. Breeher",
+      "category": "entities"
+    },
+    {
+      "slug": "m-s-valiathan",
+      "title": "M. S. Valiathan",
+      "category": "entities"
+    },
+    {
+      "slug": "madhava",
+      "title": "Madhava",
+      "category": "entities"
+    },
+    {
+      "slug": "madya",
+      "title": "Madya",
+      "category": "entities"
+    },
+    {
+      "slug": "maharishi",
+      "title": "Maharishi",
+      "category": "entities"
+    },
+    {
+      "slug": "majja-marrow",
+      "title": "Majja (Marrow)",
+      "category": "entities"
+    },
+    {
+      "slug": "maya-tiwari",
+      "title": "Maya Tiwari",
+      "category": "entities"
+    },
+    {
+      "slug": "meda-fat",
+      "title": "Meda (Fat)",
+      "category": "entities"
+    },
+    {
+      "slug": "medknow",
+      "title": "Medknow",
+      "category": "entities"
+    },
+    {
+      "slug": "michael-tierra",
+      "title": "Michael Tierra",
+      "category": "entities"
+    },
+    {
+      "slug": "mihintale-hospital",
+      "title": "Mihintale Hospital",
+      "category": "entities"
+    },
+    {
+      "slug": "mount-madonna-institute",
+      "title": "Mount Madonna Institute",
+      "category": "entities"
+    },
+    {
+      "slug": "muhammad-ibn-zakariya-al-razi",
+      "title": "Muhammad ibn Zakariya al-Razi",
+      "category": "entities"
+    },
+    {
+      "slug": "m-msa-muscle",
+      "title": "Māmsa (Muscle)",
+      "category": "entities"
+    },
+    {
+      "slug": "ncih",
+      "title": "NCIH",
+      "category": "entities"
+    },
+    {
+      "slug": "nagarjuna",
+      "title": "Nagarjuna",
+      "category": "entities"
+    },
+    {
+      "slug": "national-ayurvedic-training-and-research-centre",
+      "title": "National Ayurvedic Training and Research Centre",
+      "category": "entities"
+    },
+    {
+      "slug": "national-institute-of-ayurveda-at-jaipur",
+      "title": "National Institute of Ayurveda at Jaipur",
+      "category": "entities"
+    },
+    {
+      "slug": "national-institute-of-ayurveda-at-punchkula",
+      "title": "National Institute of Ayurveda at Punchkula",
+      "category": "entities"
+    },
+    {
+      "slug": "national-institute-of-siddha",
+      "title": "National Institute of Siddha",
+      "category": "entities"
+    },
+    {
+      "slug": "native-medical-institution",
+      "title": "Native Medical Institution",
+      "category": "entities"
+    },
+    {
+      "slug": "nibandha-samgraha",
+      "title": "Nibandha Samgraha",
+      "category": "entities"
+    },
+    {
+      "slug": "north-eastern-institute-of-ayurveda-and-homeopathy",
+      "title": "North Eastern Institute of Ayurveda and Homeopathy",
+      "category": "entities"
+    },
+    {
+      "slug": "opium-in-ayurveda",
+      "title": "Opium in Ayurveda",
+      "category": "entities"
+    },
+    {
+      "slug": "patanjali",
+      "title": "Patanjali",
+      "category": "entities"
+    },
+    {
+      "slug": "rachel-berger",
+      "title": "Rachel Berger",
+      "category": "entities"
+    },
+    {
+      "slug": "rakta-blood",
+      "title": "Rakta (Blood)",
+      "category": "entities"
+    },
+    {
+      "slug": "ranbaxy-research-laboratories",
+      "title": "Ranbaxy Research Laboratories",
+      "category": "entities"
+    },
+    {
+      "slug": "rasa-chyle",
+      "title": "Rasa (Chyle)",
+      "category": "entities"
+    },
+    {
+      "slug": "ravi-gupta",
+      "title": "Ravi Gupta",
+      "category": "entities"
+    },
+    {
+      "slug": "robert-b-saper",
+      "title": "Robert B. Saper",
+      "category": "entities"
+    },
+    {
+      "slug": "r-jam-rta-a",
+      "title": "Rājamārtaṇḍa",
+      "category": "entities"
+    },
+    {
+      "slug": "r-jam-g-ka",
+      "title": "Rājamṛgāṅka",
+      "category": "entities"
+    },
+    {
+      "slug": "sadhana-aushadhalaya",
+      "title": "Sadhana Aushadhalaya",
+      "category": "entities"
+    },
+    {
+      "slug": "sarngadhara-samhita",
+      "title": "Sarngadhara Samhita",
+      "category": "entities"
+    },
+    {
+      "slug": "shukra-semen",
+      "title": "Shukra (Semen)",
+      "category": "entities"
+    },
+    {
+      "slug": "sushruta",
+      "title": "Sushruta",
+      "category": "entities"
+    },
+    {
+      "slug": "the-yoga-institute",
+      "title": "The Yoga Institute",
+      "category": "entities"
+    },
+    {
+      "slug": "traditional-knowledge-digital-library",
+      "title": "Traditional Knowledge Digital Library",
+      "category": "entities"
+    },
+    {
+      "slug": "triphala",
+      "title": "Triphala",
+      "category": "entities"
+    },
+    {
+      "slug": "tulsi",
+      "title": "Tulsi",
+      "category": "entities"
+    },
+    {
+      "slug": "vagbhata",
+      "title": "Vagbhata",
+      "category": "entities"
+    },
+    {
+      "slug": "vasant-lad",
+      "title": "Vasant Lad",
+      "category": "entities"
+    },
+    {
+      "slug": "vishnu",
+      "title": "Vishnu",
+      "category": "entities"
+    },
+    {
+      "slug": "wolters-kluwer",
+      "title": "Wolters Kluwer",
+      "category": "entities"
+    },
+    {
+      "slug": "yoga-alliance",
+      "title": "Yoga Alliance",
+      "category": "entities"
+    },
+    {
+      "slug": "yoga-ratnakara",
+      "title": "Yoga Ratnakara",
+      "category": "entities"
+    }
+  ],
+  "edges": [
+    [
+      "ayurveda",
+      "animal-products-in-ayurveda"
+    ],
+    [
+      "ayurveda",
+      "ayurveda-western-adaptation"
+    ],
+    [
+      "ayurveda-pseudoscience-classification",
+      "ayurveda-in-india"
+    ],
+    [
+      "ayurveda",
+      "ayurveda-in-india"
+    ],
+    [
+      "institute-of-indigenous-medicine",
+      "ayurveda-in-sri-lanka"
+    ],
+    [
+      "ayurveda",
+      "ayurveda-in-sri-lanka"
+    ],
+    [
+      "ayurveda",
+      "ayurveda-in-traditional-medicine-systems"
+    ],
+    [
+      "ayurveda",
+      "classical-ayurvedic-texts"
+    ],
+    [
+      "ayurveda",
+      "colonial-era-medical-education-transition-in-india"
+    ],
+    [
+      "ayurveda",
+      "diagnostic-methods-in-ayurveda"
+    ],
+    [
+      "ayurveda",
+      "ethnomedicine-and-ayurveda"
+    ],
+    [
+      "ayurveda",
+      "evidence-integration-and-methodological-rigor"
+    ],
+    [
+      "ayurveda",
+      "global-ayurveda"
+    ],
+    [
+      "ayurveda",
+      "global-ayurveda-market"
+    ],
+    [
+      "ayurveda",
+      "history-of-ayurveda"
+    ],
+    [
+      "ayurveda",
+      "hygiene-in-ayurveda"
+    ],
+    [
+      "ayurveda",
+      "indian-government-institutionalization-of-ayurveda"
+    ],
+    [
+      "ayurveda",
+      "influence-of-ayurveda-on-european-surgical-tradition"
+    ],
+    [
+      "ayurveda",
+      "international-transmission-of-ayurvedic-medical-knowledge"
+    ],
+    [
+      "ayurveda",
+      "mineral-substances-in-ayurveda"
+    ],
+    [
+      "ayurveda",
+      "modern-ayurveda"
+    ],
+    [
+      "ayurveda",
+      "plant-based-ayurvedic-remedies"
+    ],
+    [
+      "ayurveda",
+      "regional-variations-in-ayurvedic-medicine-systems"
+    ],
+    [
+      "ayurveda",
+      "regulatory-challenges-in-global-ayurveda"
+    ],
+    [
+      "ayurveda",
+      "regulatory-fragmentation-globally"
+    ],
+    [
+      "ayurveda",
+      "research-infrastructure-in-modern-ayurveda"
+    ],
+    [
+      "ayurveda",
+      "scientific-and-medical-skepticism-toward-ayurveda"
+    ],
+    [
+      "ayurveda",
+      "scientific-criticism-of-ayurveda"
+    ],
+    [
+      "bhavamisra",
+      "sushruta-samhita"
+    ],
+    [
+      "bhela",
+      "sushruta-samhita"
+    ],
+    [
+      "branca-family",
+      "sushruta-samhita"
+    ],
+    [
+      "dhanvantari",
+      "sushruta-samhita"
+    ],
+    [
+      "dridhabala",
+      "sushruta-samhita"
+    ],
+    [
+      "early-ayurvedic-surgical-procedures",
+      "sushruta-samhita"
+    ],
+    [
+      "influence-of-ayurveda-on-european-surgical-tradition",
+      "sushruta-samhita"
+    ],
+    [
+      "international-transmission-of-ayurvedic-medical-knowledge",
+      "sushruta-samhita"
+    ],
+    [
+      "joseph-constantine-carpue",
+      "sushruta-samhita"
+    ],
+    [
+      "medical-translation-of-ayurvedic-texts-to-arabic-and-persian",
+      "sushruta-samhita"
+    ],
+    [
+      "rhinoplasty-techniques-influenced-by-ayurveda",
+      "sushruta-samhita"
+    ],
+    [
+      "textual-layering-in-classical-ayurvedic-manuscripts",
+      "sushruta-samhita"
+    ],
+    [
+      "ayurveda",
+      "sushruta-samhita"
+    ],
+    [
+      "ayurveda",
+      "systemic-heavy-metal-contamination-crisis"
+    ],
+    [
+      "ayurveda",
+      "toxicity-and-safety-crisis-in-ayurvedic-medicines"
+    ],
+    [
+      "ayurveda",
+      "treatment-and-prevention-in-ayurveda"
+    ],
+    [
+      "ayurveda",
+      "western-adoption-of-ayurveda-since-1970s"
+    ],
+    [
+      "ayurveda",
+      "western-expansion-of-ayurveda-1970s-present"
+    ],
+    [
+      "ayurveda",
+      "academic-legitimacy-and-scientific-skepticism"
+    ],
+    [
+      "ayurveda",
+      "ayurveda-and-philosophical-traditions"
+    ],
+    [
+      "ayurveda",
+      "ayurveda-as-contested-medical-system-in-modernity"
+    ],
+    [
+      "ayurveda",
+      "ayurveda-as-contested-modern-medicine"
+    ],
+    [
+      "ayurveda",
+      "ayurveda-as-medical-system"
+    ],
+    [
+      "ayurveda",
+      "ayurvedic-constitutional-theory"
+    ],
+    [
+      "ayurveda",
+      "ayurvedic-diagnostic-philosophy"
+    ],
+    [
+      "sarngadhara-samhita",
+      "ayurvedic-pharmacology"
+    ],
+    [
+      "ayurveda",
+      "ayurvedic-pharmacology"
+    ],
+    [
+      "ayurveda",
+      "contested-status-of-ayurveda-in-modern-science"
+    ],
+    [
+      "ayurveda",
+      "continuity-and-change-in-classical-ayurvedic-literature"
+    ],
+    [
+      "ayurveda",
+      "historical-adaptation-of-ayurveda"
+    ],
+    [
+      "ayurveda",
+      "knowledge-politics-of-traditional-medicine"
+    ],
+    [
+      "ayurveda",
+      "the-manufacturing-safety-crisis-and-solutions"
+    ],
+    [
+      "ayurveda",
+      "translation-and-institutional-embedding-of-ayurveda"
+    ],
+    [
+      "druk",
+      "aakruti"
+    ],
+    [
+      "jihva",
+      "aakruti"
+    ],
+    [
+      "nadi",
+      "aakruti"
+    ],
+    [
+      "ayurveda",
+      "aakruti"
+    ],
+    [
+      "ayurveda",
+      "abhyanga"
+    ],
+    [
+      "bh-tavidy",
+      "agadatantra"
+    ],
+    [
+      "h-l-kyatantra",
+      "agadatantra"
+    ],
+    [
+      "k-yachikits",
+      "agadatantra"
+    ],
+    [
+      "ras-yantantra",
+      "agadatantra"
+    ],
+    [
+      "v-j-kara-atantra",
+      "agadatantra"
+    ],
+    [
+      "ayurveda",
+      "agadatantra"
+    ],
+    [
+      "panchakarma",
+      "ama"
+    ],
+    [
+      "ayurveda",
+      "ama"
+    ],
+    [
+      "ayurveda",
+      "australian-regulatory-action-on-ayurveda"
+    ],
+    [
+      "alyatantra",
+      "ayurveda"
+    ],
+    [
+      "ashwagandha",
+      "ayurveda"
+    ],
+    [
+      "ayurveda-adoption-in-nepal",
+      "ayurveda"
+    ],
+    [
+      "ayurvedic-surgical-techniques",
+      "ayurveda"
+    ],
+    [
+      "baba-hari-dass",
+      "ayurveda"
+    ],
+    [
+      "bams-degree",
+      "ayurveda"
+    ],
+    [
+      "branca-family",
+      "ayurveda"
+    ],
+    [
+      "cancer-research-uk",
+      "ayurveda"
+    ],
+    [
+      "charles-leslie",
+      "ayurveda"
+    ],
+    [
+      "dhanvantari",
+      "ayurveda"
+    ],
+    [
+      "dosha-balance",
+      "ayurveda"
+    ],
+    [
+      "dridhabala",
+      "ayurveda"
+    ],
+    [
+      "edzard-ernst",
+      "ayurveda"
+    ],
+    [
+      "fa-hsien",
+      "ayurveda"
+    ],
+    [
+      "johannes-quack",
+      "ayurveda"
+    ],
+    [
+      "king-divod-sa-of-varanasi",
+      "ayurveda"
+    ],
+    [
+      "l-breeher",
+      "ayurveda"
+    ],
+    [
+      "m-s-valiathan",
+      "ayurveda"
+    ],
+    [
+      "medknow",
+      "ayurveda"
+    ],
+    [
+      "mount-madonna-institute",
+      "ayurveda"
+    ],
+    [
+      "muhammad-ibn-zakariya-al-razi",
+      "ayurveda"
+    ],
+    [
+      "rasashastra",
+      "ayurveda"
+    ],
+    [
+      "ravi-gupta",
+      "ayurveda"
+    ],
+    [
+      "v-ta",
+      "ayurveda"
+    ],
+    [
+      "vishnu",
+      "ayurveda"
+    ],
+    [
+      "wolters-kluwer",
+      "ayurveda"
+    ],
+    [
+      "ayurveda",
+      "ayurveda-as-fifth-veda"
+    ],
+    [
+      "ayurveda",
+      "ayurveda-in-pseudoscience-discourse"
+    ],
+    [
+      "ayurveda",
+      "ayurveda-pseudoscience-classification"
+    ],
+    [
+      "ayurveda",
+      "ayurvedic-evidence-base"
+    ],
+    [
+      "ayurveda",
+      "ayurvedic-licensure-and-legal-status"
+    ],
+    [
+      "ayurveda",
+      "ayurvedic-medical-education"
+    ],
+    [
+      "ayurveda",
+      "ayurvedic-practitioner-standardization"
+    ],
+    [
+      "ayurveda",
+      "ayurvedic-therapies"
+    ],
+    [
+      "ayurveda",
+      "bhasmas-and-purification-failure"
+    ],
+    [
+      "h-l-kyatantra",
+      "bh-tavidy"
+    ],
+    [
+      "k-yachikits",
+      "bh-tavidy"
+    ],
+    [
+      "v-j-kara-atantra",
+      "bh-tavidy"
+    ],
+    [
+      "ayurveda",
+      "bh-tavidy"
+    ],
+    [
+      "ayurveda",
+      "biomedicalisation-of-ayurveda"
+    ],
+    [
+      "ayurveda",
+      "cancer-treatment-applications"
+    ],
+    [
+      "gomutra",
+      "churna"
+    ],
+    [
+      "ayurveda",
+      "commercialization-and-ethical-issues-in-global-ayurveda"
+    ],
+    [
+      "ayurveda",
+      "dating-and-compilation-of-classical-ayurvedic-texts"
+    ],
+    [
+      "asthi-bone",
+      "dhatus"
+    ],
+    [
+      "meda-fat",
+      "dhatus"
+    ],
+    [
+      "srotas",
+      "dhatus"
+    ],
+    [
+      "ayurveda",
+      "dhatus"
+    ],
+    [
+      "oil-pulling",
+      "dinacharya"
+    ],
+    [
+      "ayurveda",
+      "dinacharya"
+    ],
+    [
+      "moderation-principle",
+      "dosha"
+    ],
+    [
+      "prakriti",
+      "dosha"
+    ],
+    [
+      "ras-yantantra",
+      "dosha"
+    ],
+    [
+      "v-ta",
+      "dosha"
+    ],
+    [
+      "ayurveda",
+      "dosha"
+    ],
+    [
+      "ayurveda",
+      "dosha-imbalance"
+    ],
+    [
+      "ama",
+      "doshas"
+    ],
+    [
+      "ashwagandha",
+      "doshas"
+    ],
+    [
+      "asthi-bone",
+      "doshas"
+    ],
+    [
+      "dhatus",
+      "doshas"
+    ],
+    [
+      "gunas",
+      "doshas"
+    ],
+    [
+      "holistic-approach-in-ayurveda",
+      "doshas"
+    ],
+    [
+      "madya",
+      "doshas"
+    ],
+    [
+      "majja-marrow",
+      "doshas"
+    ],
+    [
+      "meda-fat",
+      "doshas"
+    ],
+    [
+      "moderation-principle",
+      "doshas"
+    ],
+    [
+      "opium-in-ayurveda",
+      "doshas"
+    ],
+    [
+      "panchakarma",
+      "doshas"
+    ],
+    [
+      "panchamahabhuta",
+      "doshas"
+    ],
+    [
+      "rasashastra",
+      "doshas"
+    ],
+    [
+      "srotas",
+      "doshas"
+    ],
+    [
+      "swedana",
+      "doshas"
+    ],
+    [
+      "tulsi",
+      "doshas"
+    ],
+    [
+      "ayurveda",
+      "doshas"
+    ],
+    [
+      "jihva",
+      "druk"
+    ],
+    [
+      "nadi",
+      "druk"
+    ],
+    [
+      "ayurveda",
+      "druk"
+    ],
+    [
+      "ayurveda",
+      "early-ayurvedic-surgical-procedures"
+    ],
+    [
+      "ayurveda",
+      "eight-components-of-ayurveda"
+    ],
+    [
+      "ayurveda",
+      "fda-import-alerts-on-ayurvedic-products"
+    ],
+    [
+      "ayurveda",
+      "fraud-in-western-ayurveda-promotion"
+    ],
+    [
+      "ayurveda",
+      "gomutra"
+    ],
+    [
+      "meda-fat",
+      "gunas"
+    ],
+    [
+      "panchamahabhuta",
+      "gunas"
+    ],
+    [
+      "ayurveda",
+      "gunas"
+    ],
+    [
+      "ayurveda-pseudoscience-classification",
+      "heavy-metal-contamination-in-ayurvedic-medicines"
+    ],
+    [
+      "toxicity-and-safety-crisis-in-ayurvedic-medicines",
+      "heavy-metal-contamination-in-ayurvedic-medicines"
+    ],
+    [
+      "ayurveda",
+      "heavy-metal-contamination-in-ayurvedic-medicines"
+    ],
+    [
+      "ayurveda",
+      "hemostasis-in-ayurveda"
+    ],
+    [
+      "ayurveda",
+      "herbal-toxicity-communication-gap"
+    ],
+    [
+      "ayurveda",
+      "herbo-metallic-preparation-toxicity"
+    ],
+    [
+      "ayurveda",
+      "holistic-approach-in-ayurveda"
+    ],
+    [
+      "ayurveda",
+      "holistic-healing-model-in-ayurveda"
+    ],
+    [
+      "ayurveda",
+      "ideological-tensions-over-ayurveda-status"
+    ],
+    [
+      "ayurveda",
+      "institutional-healthcare-in-gupta-empire"
+    ],
+    [
+      "ayurveda",
+      "insurance-coverage-for-ayurvedic-treatments"
+    ],
+    [
+      "ayurveda",
+      "intellectual-property-protection-for-traditional-medicine"
+    ],
+    [
+      "ayurveda",
+      "jama-contamination-study"
+    ],
+    [
+      "nadi",
+      "jihva"
+    ],
+    [
+      "sparsha",
+      "jihva"
+    ],
+    [
+      "ayurveda",
+      "jihva"
+    ],
+    [
+      "ayurveda",
+      "journal-publication-ethics-in-ayurveda"
+    ],
+    [
+      "dosha-balance",
+      "kapha"
+    ],
+    [
+      "madya",
+      "kapha"
+    ],
+    [
+      "opium-in-ayurveda",
+      "kapha"
+    ],
+    [
+      "v-ta",
+      "kapha"
+    ],
+    [
+      "alyatantra",
+      "kaum-ra-bh-tya"
+    ],
+    [
+      "h-l-kyatantra",
+      "kaum-ra-bh-tya"
+    ],
+    [
+      "k-yachikits",
+      "kaum-ra-bh-tya"
+    ],
+    [
+      "v-j-kara-atantra",
+      "kaum-ra-bh-tya"
+    ],
+    [
+      "ayurveda",
+      "kaum-ra-bh-tya"
+    ],
+    [
+      "alyatantra",
+      "k-yachikits"
+    ],
+    [
+      "dosha-imbalance",
+      "k-yachikits"
+    ],
+    [
+      "h-l-kyatantra",
+      "k-yachikits"
+    ],
+    [
+      "v-j-kara-atantra",
+      "k-yachikits"
+    ],
+    [
+      "ayurveda",
+      "k-yachikits"
+    ],
+    [
+      "ayurveda",
+      "lack-of-efficacy-evidence-for-ayurvedic-treatments"
+    ],
+    [
+      "toxicity-and-safety-crisis-in-ayurvedic-medicines",
+      "lead-poisoning-from-ayurvedic-medicines"
+    ],
+    [
+      "ayurveda",
+      "lead-poisoning-from-ayurvedic-medicines"
+    ],
+    [
+      "ayurveda",
+      "madya-classifications"
+    ],
+    [
+      "ayurveda",
+      "maharishi-ayurveda-adaptation"
+    ],
+    [
+      "druk",
+      "mala"
+    ],
+    [
+      "jihva",
+      "mala"
+    ],
+    [
+      "nadi",
+      "mala"
+    ],
+    [
+      "ayurveda",
+      "mala"
+    ],
+    [
+      "ayurveda",
+      "marma"
+    ],
+    [
+      "ravi-gupta",
+      "materia-medica"
+    ],
+    [
+      "ayurveda",
+      "materia-medica"
+    ],
+    [
+      "ayurveda",
+      "medical-translation-of-ayurvedic-texts-to-arabic-and-persian"
+    ],
+    [
+      "ayurveda",
+      "medical-translation-of-ayurvedic-texts-to-chinese"
+    ],
+    [
+      "ayurveda",
+      "moderation-principle"
+    ],
+    [
+      "druk",
+      "mootra"
+    ],
+    [
+      "jihva",
+      "mootra"
+    ],
+    [
+      "nadi",
+      "mootra"
+    ],
+    [
+      "ayurveda",
+      "mootra"
+    ],
+    [
+      "sparsha",
+      "nadi"
+    ],
+    [
+      "ayurveda",
+      "nadi"
+    ],
+    [
+      "ayurveda",
+      "natural-urges"
+    ],
+    [
+      "ayurveda",
+      "oil-pulling"
+    ],
+    [
+      "ayurveda",
+      "panchakarma"
+    ],
+    [
+      "meda-fat",
+      "panchamahabhuta"
+    ],
+    [
+      "ayurveda",
+      "panchamahabhuta"
+    ],
+    [
+      "ayurveda",
+      "pharmacovigilance-framework-for-ayurveda"
+    ],
+    [
+      "dosha-balance",
+      "pitta"
+    ],
+    [
+      "madya",
+      "pitta"
+    ],
+    [
+      "opium-in-ayurveda",
+      "pitta"
+    ],
+    [
+      "v-ta",
+      "pitta"
+    ],
+    [
+      "ayurveda",
+      "pitta"
+    ],
+    [
+      "ayurveda",
+      "post-market-surveillance-of-ayurvedic-medicines"
+    ],
+    [
+      "ashwagandha",
+      "prakriti"
+    ],
+    [
+      "gunas",
+      "prakriti"
+    ],
+    [
+      "panchamahabhuta",
+      "prakriti"
+    ],
+    [
+      "ayurveda",
+      "prakriti"
+    ],
+    [
+      "ayurveda",
+      "pseudoscience-classification-of-ayurveda"
+    ],
+    [
+      "ayurveda",
+      "quality-control-of-ayurvedic-medicines"
+    ],
+    [
+      "materia-medica",
+      "rasashastra"
+    ],
+    [
+      "the-manufacturing-safety-crisis-and-solutions",
+      "rasashastra"
+    ],
+    [
+      "yoga-ratnakara",
+      "rasashastra"
+    ],
+    [
+      "ayurveda",
+      "rasashastra-metal-contamination"
+    ],
+    [
+      "bh-tavidy",
+      "ras-yantantra"
+    ],
+    [
+      "h-l-kyatantra",
+      "ras-yantantra"
+    ],
+    [
+      "k-yachikits",
+      "ras-yantantra"
+    ],
+    [
+      "v-j-kara-atantra",
+      "ras-yantantra"
+    ],
+    [
+      "ayurveda",
+      "ras-yantantra"
+    ],
+    [
+      "ayurveda",
+      "rhinoplasty-techniques-influenced-by-ayurveda"
+    ],
+    [
+      "ayurveda",
+      "sattvic-diet"
+    ],
+    [
+      "druk",
+      "shabda"
+    ],
+    [
+      "jihva",
+      "shabda"
+    ],
+    [
+      "nadi",
+      "shabda"
+    ],
+    [
+      "ayurveda",
+      "shabda"
+    ],
+    [
+      "ayurveda",
+      "shirodhara"
+    ],
+    [
+      "druk",
+      "sparsha"
+    ],
+    [
+      "ayurveda",
+      "sparsha"
+    ],
+    [
+      "ayurveda",
+      "sri-lankan-ayurvedic-tradition"
+    ],
+    [
+      "ama",
+      "srotas"
+    ],
+    [
+      "swedana",
+      "srotas"
+    ],
+    [
+      "ayurveda",
+      "srotas"
+    ],
+    [
+      "ayurveda",
+      "surgical-practice-in-ayurveda"
+    ],
+    [
+      "ayurveda",
+      "swedana"
+    ],
+    [
+      "ayurveda",
+      "textual-layering-in-classical-ayurvedic-manuscripts"
+    ],
+    [
+      "ayurveda",
+      "toxicity-studies-of-herbo-metallic-preparations"
+    ],
+    [
+      "ayurveda",
+      "traditional-versus-modernized-ayurveda-debate"
+    ],
+    [
+      "ayurveda",
+      "united-states-regulation-gap-for-ayurveda"
+    ],
+    [
+      "ayurveda",
+      "upaveda-status"
+    ],
+    [
+      "gomutra",
+      "urine-therapy"
+    ],
+    [
+      "ayurveda",
+      "vedic-foundations-of-ayurveda"
+    ],
+    [
+      "h-l-kyatantra",
+      "v-j-kara-atantra"
+    ],
+    [
+      "ayurveda",
+      "v-j-kara-atantra"
+    ],
+    [
+      "ayurveda",
+      "v-ta-prakriti"
+    ],
+    [
+      "bh-tavidy",
+      "alyatantra"
+    ],
+    [
+      "h-l-kyatantra",
+      "alyatantra"
+    ],
+    [
+      "v-j-kara-atantra",
+      "alyatantra"
+    ],
+    [
+      "ayurveda",
+      "h-l-kyatantra"
+    ],
+    [
+      "ayurveda",
+      "anis"
+    ],
+    [
+      "bibhitaki",
+      "amalaki"
+    ],
+    [
+      "ayurveda",
+      "amalaki"
+    ],
+    [
+      "tulsi",
+      "ashwagandha"
+    ],
+    [
+      "m-msa-muscle",
+      "asthi-bone"
+    ],
+    [
+      "ayurveda",
+      "asthi-bone"
+    ],
+    [
+      "karta-purkh-singh-khalsa",
+      "baba-hari-dass"
+    ],
+    [
+      "michael-tierra",
+      "baba-hari-dass"
+    ],
+    [
+      "vasant-lad",
+      "baba-hari-dass"
+    ],
+    [
+      "yoga-ratnakara",
+      "bhaisajya-ratnavali"
+    ],
+    [
+      "ayurveda",
+      "bhaisajya-ratnavali"
+    ],
+    [
+      "dalhana",
+      "bhavamisra"
+    ],
+    [
+      "ayurveda",
+      "bhavamisra"
+    ],
+    [
+      "ayurveda",
+      "bhela"
+    ],
+    [
+      "ayurveda",
+      "bhushan-patwardhan"
+    ],
+    [
+      "ayurveda",
+      "bibhitaki"
+    ],
+    [
+      "ayurveda",
+      "bower-manuscript"
+    ],
+    [
+      "medical-translation-of-ayurvedic-texts-to-arabic-and-persian",
+      "branca-family"
+    ],
+    [
+      "colonial-era-medical-education-transition-in-india",
+      "calcutta-medical-college"
+    ],
+    [
+      "ayurveda",
+      "calcutta-medical-college"
+    ],
+    [
+      "ayurveda",
+      "cannabis-indica-in-ayurveda"
+    ],
+    [
+      "ayurveda",
+      "central-council-of-indian-medicine"
+    ],
+    [
+      "ayurveda",
+      "chakrapani-datta"
+    ],
+    [
+      "bhavamisra",
+      "charaka-samhita"
+    ],
+    [
+      "bhela",
+      "charaka-samhita"
+    ],
+    [
+      "dridhabala",
+      "charaka-samhita"
+    ],
+    [
+      "early-ayurvedic-surgical-procedures",
+      "charaka-samhita"
+    ],
+    [
+      "medical-translation-of-ayurvedic-texts-to-arabic-and-persian",
+      "charaka-samhita"
+    ],
+    [
+      "sushruta-samhita",
+      "charaka-samhita"
+    ],
+    [
+      "textual-layering-in-classical-ayurvedic-manuscripts",
+      "charaka-samhita"
+    ],
+    [
+      "ayurveda",
+      "charaka-samhita"
+    ],
+    [
+      "ayurveda",
+      "cinnamon"
+    ],
+    [
+      "ayurveda",
+      "dagmar-wujastyk"
+    ],
+    [
+      "ayurveda",
+      "dalhana"
+    ],
+    [
+      "ayurveda",
+      "deepak-chopra"
+    ],
+    [
+      "king-divod-sa-of-varanasi",
+      "dhanvantari"
+    ],
+    [
+      "vishnu",
+      "dhanvantari"
+    ],
+    [
+      "medical-translation-of-ayurvedic-texts-to-arabic-and-persian",
+      "gaspare-tagliacozzi"
+    ],
+    [
+      "ayurveda",
+      "gaspare-tagliacozzi"
+    ],
+    [
+      "ayurveda",
+      "harita-samhita"
+    ],
+    [
+      "bibhitaki",
+      "haritaki"
+    ],
+    [
+      "ayurveda",
+      "haritaki"
+    ],
+    [
+      "ayurveda",
+      "harriet-hall"
+    ],
+    [
+      "national-ayurvedic-training-and-research-centre",
+      "institute-of-indigenous-medicine"
+    ],
+    [
+      "ayurveda",
+      "institute-of-indigenous-medicine"
+    ],
+    [
+      "ayurveda",
+      "joseph-constantine-carpue"
+    ],
+    [
+      "ayurveda",
+      "karta-purkh-singh-khalsa"
+    ],
+    [
+      "ayurveda",
+      "kenneth-g-zysk"
+    ],
+    [
+      "ayurveda",
+      "madhava"
+    ],
+    [
+      "ayurveda",
+      "madya"
+    ],
+    [
+      "asthi-bone",
+      "majja-marrow"
+    ],
+    [
+      "ayurveda",
+      "majja-marrow"
+    ],
+    [
+      "m-msa-muscle",
+      "meda-fat"
+    ],
+    [
+      "ayurveda",
+      "meda-fat"
+    ],
+    [
+      "karta-purkh-singh-khalsa",
+      "michael-tierra"
+    ],
+    [
+      "ayurveda",
+      "michael-tierra"
+    ],
+    [
+      "ayurveda",
+      "mihintale-hospital"
+    ],
+    [
+      "medical-translation-of-ayurvedic-texts-to-arabic-and-persian",
+      "muhammad-ibn-zakariya-al-razi"
+    ],
+    [
+      "ayurveda",
+      "m-msa-muscle"
+    ],
+    [
+      "ayurveda",
+      "ncih"
+    ],
+    [
+      "ayurveda",
+      "nagarjuna"
+    ],
+    [
+      "ayurveda",
+      "national-ayurvedic-training-and-research-centre"
+    ],
+    [
+      "ayurveda",
+      "national-institute-of-ayurveda-at-jaipur"
+    ],
+    [
+      "calcutta-medical-college",
+      "native-medical-institution"
+    ],
+    [
+      "ayurveda",
+      "native-medical-institution"
+    ],
+    [
+      "ayurveda",
+      "opium-in-ayurveda"
+    ],
+    [
+      "ayurveda",
+      "rachel-berger"
+    ],
+    [
+      "asthi-bone",
+      "rakta-blood"
+    ],
+    [
+      "m-msa-muscle",
+      "rakta-blood"
+    ],
+    [
+      "ayurveda",
+      "rakta-blood"
+    ],
+    [
+      "ayurveda",
+      "ranbaxy-research-laboratories"
+    ],
+    [
+      "ayurveda",
+      "rasa-chyle"
+    ],
+    [
+      "ayurveda",
+      "robert-b-saper"
+    ],
+    [
+      "bhaisajya-ratnavali",
+      "sarngadhara-samhita"
+    ],
+    [
+      "cannabis-indica-in-ayurveda",
+      "sarngadhara-samhita"
+    ],
+    [
+      "yoga-ratnakara",
+      "sarngadhara-samhita"
+    ],
+    [
+      "ayurveda",
+      "sarngadhara-samhita"
+    ],
+    [
+      "dhanvantari",
+      "sushruta"
+    ],
+    [
+      "king-divod-sa-of-varanasi",
+      "sushruta"
+    ],
+    [
+      "ayurveda",
+      "sushruta"
+    ],
+    [
+      "ayurveda",
+      "traditional-knowledge-digital-library"
+    ],
+    [
+      "amalaki",
+      "triphala"
+    ],
+    [
+      "bibhitaki",
+      "triphala"
+    ],
+    [
+      "haritaki",
+      "triphala"
+    ],
+    [
+      "ayurveda",
+      "triphala"
+    ],
+    [
+      "ayurveda",
+      "tulsi"
+    ],
+    [
+      "ayurveda",
+      "vagbhata"
+    ],
+    [
+      "ayurveda",
+      "vasant-lad"
+    ],
+    [
+      "ayurveda",
+      "yoga-ratnakara"
+    ]
+  ],
+  "backlinks": {
+    "aakruti": [
+      "druk",
+      "jihva",
+      "nadi"
+    ],
+    "agadatantra": [
+      "bh-tavidy",
+      "h-l-kyatantra",
+      "k-yachikits",
+      "ras-yantantra",
+      "v-j-kara-atantra"
+    ],
+    "alyatantra": [
+      "bh-tavidy",
+      "h-l-kyatantra",
+      "k-yachikits",
+      "v-j-kara-atantra"
+    ],
+    "ama": [
+      "panchakarma"
+    ],
+    "amalaki": [
+      "bibhitaki"
+    ],
+    "ashwagandha": [
+      "tulsi"
+    ],
+    "asthi-bone": [
+      "m-msa-muscle"
+    ],
+    "ayurveda": [
+      "aakruti",
+      "agadatantra",
+      "alyatantra",
+      "ashwagandha",
+      "ayurveda-adoption-in-nepal",
+      "ayurvedic-surgical-techniques",
+      "baba-hari-dass",
+      "bams-degree",
+      "branca-family",
+      "cancer-research-uk",
+      "charles-leslie",
+      "dhanvantari",
+      "dosha-balance",
+      "dridhabala",
+      "edzard-ernst",
+      "fa-hsien",
+      "global-ayurveda-market",
+      "johannes-quack",
+      "king-divod-sa-of-varanasi",
+      "l-breeher",
+      "m-s-valiathan",
+      "medknow",
+      "modern-ayurveda",
+      "mount-madonna-institute",
+      "muhammad-ibn-zakariya-al-razi",
+      "rasashastra",
+      "ravi-gupta",
+      "v-ta",
+      "vishnu",
+      "wolters-kluwer"
+    ],
+    "ayurveda-in-india": [
+      "ayurveda-pseudoscience-classification"
+    ],
+    "ayurveda-in-sri-lanka": [
+      "institute-of-indigenous-medicine"
+    ],
+    "ayurvedic-pharmacology": [
+      "sarngadhara-samhita"
+    ],
+    "baba-hari-dass": [
+      "karta-purkh-singh-khalsa",
+      "michael-tierra",
+      "vasant-lad"
+    ],
+    "bh-tavidy": [
+      "h-l-kyatantra",
+      "k-yachikits",
+      "v-j-kara-atantra"
+    ],
+    "bhaisajya-ratnavali": [
+      "yoga-ratnakara"
+    ],
+    "bhavamisra": [
+      "dalhana"
+    ],
+    "branca-family": [
+      "medical-translation-of-ayurvedic-texts-to-arabic-and-persian"
+    ],
+    "calcutta-medical-college": [
+      "colonial-era-medical-education-transition-in-india"
+    ],
+    "charaka-samhita": [
+      "bhavamisra",
+      "bhela",
+      "dridhabala",
+      "early-ayurvedic-surgical-procedures",
+      "medical-translation-of-ayurvedic-texts-to-arabic-and-persian",
+      "sushruta-samhita",
+      "textual-layering-in-classical-ayurvedic-manuscripts"
+    ],
+    "churna": [
+      "gomutra"
+    ],
+    "dalhana": [
+      "bhavamisra"
+    ],
+    "dhanvantari": [
+      "king-divod-sa-of-varanasi",
+      "vishnu"
+    ],
+    "dhatus": [
+      "asthi-bone",
+      "meda-fat",
+      "srotas"
+    ],
+    "dinacharya": [
+      "oil-pulling"
+    ],
+    "dosha": [
+      "moderation-principle",
+      "prakriti",
+      "ras-yantantra",
+      "v-ta"
+    ],
+    "doshas": [
+      "ama",
+      "ashwagandha",
+      "asthi-bone",
+      "dhatus",
+      "gunas",
+      "holistic-approach-in-ayurveda",
+      "madya",
+      "majja-marrow",
+      "meda-fat",
+      "moderation-principle",
+      "opium-in-ayurveda",
+      "panchakarma",
+      "panchamahabhuta",
+      "rasashastra",
+      "srotas",
+      "swedana",
+      "tulsi"
+    ],
+    "druk": [
+      "jihva",
+      "nadi"
+    ],
+    "gaspare-tagliacozzi": [
+      "medical-translation-of-ayurvedic-texts-to-arabic-and-persian"
+    ],
+    "gunas": [
+      "meda-fat",
+      "panchamahabhuta"
+    ],
+    "h-l-kyatantra": [
+      "alyatantra",
+      "k-yachikits",
+      "v-j-kara-atantra"
+    ],
+    "haritaki": [
+      "bibhitaki"
+    ],
+    "heavy-metal-contamination-in-ayurvedic-medicines": [
+      "ayurveda-pseudoscience-classification",
+      "toxicity-and-safety-crisis-in-ayurvedic-medicines"
+    ],
+    "institute-of-indigenous-medicine": [
+      "national-ayurvedic-training-and-research-centre"
+    ],
+    "jihva": [
+      "druk",
+      "nadi",
+      "sparsha"
+    ],
+    "k-yachikits": [
+      "alyatantra",
+      "bh-tavidy",
+      "dosha-imbalance",
+      "h-l-kyatantra",
+      "v-j-kara-atantra"
+    ],
+    "kapha": [
+      "dosha-balance",
+      "madya",
+      "opium-in-ayurveda",
+      "v-ta"
+    ],
+    "kaum-ra-bh-tya": [
+      "alyatantra",
+      "h-l-kyatantra",
+      "k-yachikits",
+      "v-j-kara-atantra"
+    ],
+    "lead-poisoning-from-ayurvedic-medicines": [
+      "toxicity-and-safety-crisis-in-ayurvedic-medicines"
+    ],
+    "majja-marrow": [
+      "asthi-bone"
+    ],
+    "mala": [
+      "druk",
+      "jihva",
+      "nadi"
+    ],
+    "materia-medica": [
+      "ravi-gupta"
+    ],
+    "meda-fat": [
+      "m-msa-muscle"
+    ],
+    "michael-tierra": [
+      "karta-purkh-singh-khalsa"
+    ],
+    "mootra": [
+      "druk",
+      "jihva",
+      "nadi"
+    ],
+    "muhammad-ibn-zakariya-al-razi": [
+      "medical-translation-of-ayurvedic-texts-to-arabic-and-persian"
+    ],
+    "nadi": [
+      "druk",
+      "jihva",
+      "mootra",
+      "sparsha"
+    ],
+    "native-medical-institution": [
+      "calcutta-medical-college"
+    ],
+    "panchamahabhuta": [
+      "meda-fat"
+    ],
+    "pitta": [
+      "dosha-balance",
+      "madya",
+      "opium-in-ayurveda",
+      "v-ta"
+    ],
+    "prakriti": [
+      "ashwagandha",
+      "gunas",
+      "panchamahabhuta"
+    ],
+    "rakta-blood": [
+      "asthi-bone",
+      "m-msa-muscle"
+    ],
+    "ras-yantantra": [
+      "bh-tavidy",
+      "h-l-kyatantra",
+      "k-yachikits",
+      "v-j-kara-atantra"
+    ],
+    "rasashastra": [
+      "materia-medica",
+      "the-manufacturing-safety-crisis-and-solutions",
+      "yoga-ratnakara"
+    ],
+    "sarngadhara-samhita": [
+      "bhaisajya-ratnavali",
+      "cannabis-indica-in-ayurveda",
+      "yoga-ratnakara"
+    ],
+    "shabda": [
+      "druk",
+      "jihva",
+      "nadi"
+    ],
+    "sparsha": [
+      "druk",
+      "jihva",
+      "nadi"
+    ],
+    "srotas": [
+      "ama",
+      "swedana"
+    ],
+    "sushruta": [
+      "dhanvantari",
+      "king-divod-sa-of-varanasi"
+    ],
+    "sushruta-samhita": [
+      "bhavamisra",
+      "bhela",
+      "branca-family",
+      "dhanvantari",
+      "dridhabala",
+      "early-ayurvedic-surgical-procedures",
+      "influence-of-ayurveda-on-european-surgical-tradition",
+      "international-transmission-of-ayurvedic-medical-knowledge",
+      "joseph-constantine-carpue",
+      "medical-translation-of-ayurvedic-texts-to-arabic-and-persian",
+      "rhinoplasty-techniques-influenced-by-ayurveda",
+      "textual-layering-in-classical-ayurvedic-manuscripts"
+    ],
+    "triphala": [
+      "amalaki",
+      "bibhitaki",
+      "haritaki"
+    ],
+    "urine-therapy": [
+      "gomutra"
+    ],
+    "v-j-kara-atantra": [
+      "h-l-kyatantra",
+      "k-yachikits",
+      "ras-yantantra"
+    ],
+    "vishnu": [
+      "dhanvantari"
+    ]
+  },
+  "disputes": {}
+}
