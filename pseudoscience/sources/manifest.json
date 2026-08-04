@@ -7,6 +7,26 @@
     "sha256": "d33d8a21c8ffbfa632d026cf84b2cc05699a72fd533059e641796a7215347769",
     "source_url": "https://encyclopedia.pub/entry/29269"
   },
+  "rutherford": {
+    "captured_on": "2026-08-05",
+    "extracted_sha256": "9f262cef7a677315e7a3ddd2524b51cb7a8cbe0f16fc7a8880038ddaf56d03e0",
+    "raw_path": "raw/notes/rutherford.txt",
+    "sha256": "52059af611b469ea1dc909b46a155d97e167c73c6fa8c27816b4d657cf610336"
+  },
+  "rutherford-2": {
+    "captured_on": "2026-08-05",
+    "extracted_sha256": "3a31a81e172f651a3ca38a3c099854142cbdf99d60aab7ab100afb3e60be0029",
+    "raw_path": "raw/notes/rutherford.txt",
+    "sha256": "52059af611b469ea1dc909b46a155d97e167c73c6fa8c27816b4d657cf610336"
+  },
+  "rutherfords-model-of-atoms-and-its-limitations": {
+    "captured_on": "2026-08-05",
+    "extracted_sha256": "48395f7ce3680113b45e1947fed3fc943d6e9896f098e0a74e262c190e184359",
+    "fetched_on": "2026-08-05",
+    "raw_path": "raw/web/rutherfords-model-of-atoms-and-its-limitations.html",
+    "sha256": "1525d93e1191d94a20a61fad4e9009b18fb941251109ff6d6a61e71783928026",
+    "source_url": "https://byjus.com/chemistry/rutherfords-model-of-atoms-and-its-limitations"
+  },
   "scienceinsights-pseudoscience": {
     "captured_on": "2026-06-03",
     "extracted_sha256": "e7f754e40ab9eb97999d24430b92405691d34b78b13eefc87ea7f6322c6d44b7",

@@ -18,6 +18,14 @@
       "summary": "Distinguishing pseudoscience from legitimate science requires understanding both the standards of the scientific method and the characteristic indicators of pseudoscience that signal unreliable claims."
     },
     {
+      "file": "wiki/topics/rutherford-atomic-model.md",
+      "slug": "rutherford-atomic-model",
+      "category": "topics",
+      "title": "Rutherford Atomic Model",
+      "tier": "derived",
+      "summary": "Ernest Rutherford put forward this model of atomic structure after J. J. Thomson's plum pudding model failed to account for certain experimental results . Rutherford arrived at his model by reasoning from the observations of his own…"
+    },
+    {
       "file": "wiki/topics/tolman-s-rat-maze-experiment.md",
       "slug": "tolman-s-rat-maze-experiment",
       "category": "topics",
@@ -34,12 +42,36 @@
       "summary": "Science is a word that conjures many different pictures — lab coats, telescopes, chalkboard equations, bubbling beakers — but \"all of those images reflect some aspect of science, but none of them provides a full picture because science…"
     },
     {
+      "file": "wiki/synthesis/from-rutherford-s-model-to-bohr-s-model.md",
+      "slug": "from-rutherford-s-model-to-bohr-s-model",
+      "category": "synthesis",
+      "title": "From Rutherford's Model to Bohr's Model",
+      "tier": "derived",
+      "summary": "I don't have filesystem access outside bin/, but I have enough context from the task description to write this page directly."
+    },
+    {
+      "file": "wiki/synthesis/legacy-of-rutherford-s-nuclear-model.md",
+      "slug": "legacy-of-rutherford-s-nuclear-model",
+      "category": "synthesis",
+      "title": "Legacy of Rutherford's Nuclear Model",
+      "tier": "derived",
+      "summary": "Rutherford's nuclear model is a study in contrasts: it was decisively falsified by classical physics on two counts, yet its central claim became permanent."
+    },
+    {
       "file": "wiki/synthesis/rutherford-s-atom-investigation-as-a-science-prototype.md",
       "slug": "rutherford-s-atom-investigation-as-a-science-prototype",
       "category": "synthesis",
       "title": "Rutherford's atom investigation as a science prototype",
       "tier": "derived",
       "summary": "Rutherford's investigation into atomic structure gives the science checklist a concrete anchor: rather than judging science in the abstract, the checklist is measured against \"a prototypical case of science in action\" ."
+    },
+    {
+      "file": "wiki/concepts/atomic-nucleus-rutherford-s-model.md",
+      "slug": "atomic-nucleus-rutherford-s-model",
+      "category": "concepts",
+      "title": "Atomic Nucleus (Rutherford's Model)",
+      "tier": "derived",
+      "summary": "The positive charge and most of the mass of an atom occupy an extremely small central volume, which Rutherford designated the nucleus . This conclusion followed directly from the alpha-scattering experiment, in which most particles passed…"
     },
     {
       "file": "wiki/concepts/bohr-model-of-the-atom.md",
@@ -98,6 +130,14 @@
       "summary": "Several observable indicators commonly appear in pseudoscience and practices:"
     },
     {
+      "file": "wiki/concepts/limitations-of-the-rutherford-atomic-model.md",
+      "slug": "limitations-of-the-rutherford-atomic-model",
+      "category": "concepts",
+      "title": "Limitations of the Rutherford Atomic Model",
+      "tier": "derived",
+      "summary": "Despite resting on solid experimental grounding, the Rutherford atomic model could not withstand two major theoretical challenges ."
+    },
+    {
       "file": "wiki/concepts/mertonian-norms.md",
       "slug": "mertonian-norms",
       "category": "concepts",
@@ -112,6 +152,14 @@
       "title": "Natural world as the domain of science",
       "tier": "derived",
       "summary": "Science can only ask questions about the natural world — the physical universe of atoms, plants, ecosystems, people, societies, and galaxies, along with the natural forces that act on them . Even things invisible to the naked eye, like…"
+    },
+    {
+      "file": "wiki/concepts/observations-of-rutherford-s-alpha-scattering-experiment.md",
+      "slug": "observations-of-rutherford-s-alpha-scattering-experiment",
+      "category": "concepts",
+      "title": "Observations of Rutherford's Alpha Scattering Experiment",
+      "tier": "derived",
+      "summary": "Rutherford's gold foil experiment produced three distinct observations, each pointing to a different conclusion about atomic structure Rutherford's Model of Atoms and Its Limitations."
     },
     {
       "file": "wiki/concepts/period-luminosity-relation.md",
@@ -136,6 +184,14 @@
       "title": "Pseudoscience",
       "tier": "derived",
       "summary": "Pseudoscience refers to claims that masquerade as scientific but violate the principles and methods of actual science. The term itself comes from the Greek word for false combined with the Latin word for knowledge."
+    },
+    {
+      "file": "wiki/concepts/rutherford-s-alpha-scattering-experiment.md",
+      "slug": "rutherford-s-alpha-scattering-experiment",
+      "category": "concepts",
+      "title": "Rutherford's Alpha Scattering Experiment",
+      "tier": "derived",
+      "summary": "Rutherford designed the experiment to test — and it ultimately contradicted — the predictions of Thomson Atomic Model, which had failed to explain certain experimental results tied to atomic structure . The method was to bombard a thin…"
     },
     {
       "file": "wiki/concepts/science-as-an-ongoing-endeavor.md",
@@ -199,7 +255,7 @@
       "category": "concepts",
       "title": "Scientist's code of conduct",
       "tier": "derived",
-      "summary": "Science depends on more than good ideas — it depends on how the people doing it behave. Anyone can participate in science regardless of background, but \"science only works because the people involved with it behave 'scientifically'\" .…"
+      "summary": "Scientist's code of conduct."
     },
     {
       "file": "wiki/concepts/testability.md",
@@ -223,7 +279,7 @@
       "category": "entities",
       "title": "Charles Darwin",
       "tier": "derived",
-      "summary": "Charles Darwin is cited as an example of how even solitary-seeming scientists remain part of the scientific community . He worked on his ideas about evolution by natural selection largely alone at his country estate, similar in spirit to…"
+      "summary": "The two flagged quotes aren't in the provided source text (which cuts off before p.11), so I can't verify them — dropping the quoted snippets and keeping bare citations per the rules."
     },
     {
       "file": "wiki/entities/coelacanth.md",
@@ -231,7 +287,7 @@
       "category": "entities",
       "title": "Coelacanth",
       "tier": "derived",
-      "summary": "The coelacanth is an ancient fish that paleontologists long classified as extinct, based on the fact that its fossil record ends abruptly . This absence from more recent fossil layers was taken as solid evidence that the species had died…"
+      "summary": "Since I don't have the source's page 6 text (it's truncated in what I was given) and can't verify those three quotes, I'll drop them and keep the bare citations per the instructions."
     },
     {
       "file": "wiki/entities/edward-tolman.md",
@@ -263,7 +319,7 @@
       "category": "entities",
       "title": "Henrietta Leavitt",
       "tier": "derived",
-      "summary": "Astronomers had already documented the existence of variable stars—stars whose brightness slowly shifts between brilliant and dim—when Henrietta Leavitt announced an unanticipated discovery about them in 1912 ."
+      "summary": "Astronomers had already documented the existence of variable stars—stars whose brightness slowly shifts between brilliant and dim—when Henrietta Leavitt announced an unanticipated discovery about them in 1912."
     },
     {
       "file": "wiki/entities/karl-popper.md",
@@ -279,7 +335,7 @@
       "category": "entities",
       "title": "Niels Bohr",
       "tier": "derived",
-      "summary": "Niels Bohr was a physicist who scrutinized Ernest Rutherford's nuclear model of the atom after Rutherford released it to the scientific community for evaluation . Bohr identified a critical flaw: nothing in Rutherford's model stopped…"
+      "summary": "The provided source text doesn't include the p.12–p.13 Bohr passage, so I can't verify any of the 8 flagged quotes against it. Per the rules, I'm dropping those quotes and keeping the bare citations."
     },
     {
       "file": "wiki/entities/phrenology.md",
@@ -303,10 +359,27 @@
       "category": "entities",
       "title": "Watson and Crick",
       "tier": "derived",
-      "summary": "James Watson and Francis Crick proposed that DNA takes the form of a double helix, a claim that resolved a central open question in biology about the chemical structure of DNA ."
+      "summary": "I'll follow the task instructions literally: drop unverifiable quotes, keep the bare citation. Producing the corrected page body now."
     }
   ],
   "sources": [
+    {
+      "file": "sources/rutherford-2.md",
+      "id": "rutherford-2",
+      "title": "Rutherford's Nuclear Model (1911)",
+      "authors": "[]",
+      "type": "note",
+      "status": "active"
+    },
+    {
+      "file": "sources/rutherfords-model-of-atoms-and-its-limitations.md",
+      "id": "rutherfords-model-of-atoms-and-its-limitations",
+      "title": "Define Rutherford Atomic Model",
+      "authors": "[]",
+      "type": "web",
+      "url": "https://byjus.com/chemistry/rutherfords-model-of-atoms-and-its-limitations",
+      "status": "active"
+    },
     {
       "file": "sources/scientific-method-web.md",
       "id": "scientific-method-web",

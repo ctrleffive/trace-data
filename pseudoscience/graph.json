@@ -11,6 +11,11 @@
       "category": "topics"
     },
     {
+      "slug": "rutherford-atomic-model",
+      "title": "Rutherford Atomic Model",
+      "category": "topics"
+    },
+    {
       "slug": "tolman-s-rat-maze-experiment",
       "title": "Tolman's rat maze experiment",
       "category": "topics"
@@ -21,9 +26,24 @@
       "category": "topics"
     },
     {
+      "slug": "from-rutherford-s-model-to-bohr-s-model",
+      "title": "From Rutherford's Model to Bohr's Model",
+      "category": "synthesis"
+    },
+    {
+      "slug": "legacy-of-rutherford-s-nuclear-model",
+      "title": "Legacy of Rutherford's Nuclear Model",
+      "category": "synthesis"
+    },
+    {
       "slug": "rutherford-s-atom-investigation-as-a-science-prototype",
       "title": "Rutherford's atom investigation as a science prototype",
       "category": "synthesis"
+    },
+    {
+      "slug": "atomic-nucleus-rutherford-s-model",
+      "title": "Atomic Nucleus (Rutherford's Model)",
+      "category": "concepts"
     },
     {
       "slug": "bohr-model-of-the-atom",
@@ -61,6 +81,11 @@
       "category": "concepts"
     },
     {
+      "slug": "limitations-of-the-rutherford-atomic-model",
+      "title": "Limitations of the Rutherford Atomic Model",
+      "category": "concepts"
+    },
+    {
       "slug": "mertonian-norms",
       "title": "Mertonian Norms",
       "category": "concepts"
@@ -68,6 +93,11 @@
     {
       "slug": "natural-world-as-the-domain-of-science",
       "title": "Natural world as the domain of science",
+      "category": "concepts"
+    },
+    {
+      "slug": "observations-of-rutherford-s-alpha-scattering-experiment",
+      "title": "Observations of Rutherford's Alpha Scattering Experiment",
       "category": "concepts"
     },
     {
@@ -83,6 +113,11 @@
     {
       "slug": "pseudoscience",
       "title": "Pseudoscience",
+      "category": "concepts"
+    },
+    {
+      "slug": "rutherford-s-alpha-scattering-experiment",
+      "title": "Rutherford's Alpha Scattering Experiment",
       "category": "concepts"
     },
     {
@@ -191,8 +226,18 @@
       "category": "entities"
     },
     {
+      "slug": "rutherfords-model-of-atoms-and-its-limitations",
+      "title": "Define Rutherford Atomic Model",
+      "category": "sources"
+    },
+    {
       "slug": "wiki-pseudoscience",
       "title": "Pseudoscience",
+      "category": "sources"
+    },
+    {
+      "slug": "rutherford-2",
+      "title": "Rutherford's Nuclear Model (1911)",
       "category": "sources"
     },
     {
@@ -219,6 +264,22 @@
       "identifying-pseudoscience"
     ],
     [
+      "from-rutherford-s-model-to-bohr-s-model",
+      "rutherford-atomic-model"
+    ],
+    [
+      "limitations-of-the-rutherford-atomic-model",
+      "rutherford-atomic-model"
+    ],
+    [
+      "rutherford-s-alpha-scattering-experiment",
+      "rutherford-atomic-model"
+    ],
+    [
+      "rutherfords-model-of-atoms-and-its-limitations",
+      "rutherford-atomic-model"
+    ],
+    [
       "what-is-science",
       "tolman-s-rat-maze-experiment"
     ],
@@ -229,6 +290,22 @@
     [
       "science-checklist",
       "what-is-science"
+    ],
+    [
+      "rutherfords-model-of-atoms-and-its-limitations",
+      "from-rutherford-s-model-to-bohr-s-model"
+    ],
+    [
+      "rutherford-2",
+      "legacy-of-rutherford-s-nuclear-model"
+    ],
+    [
+      "rutherfords-model-of-atoms-and-its-limitations",
+      "atomic-nucleus-rutherford-s-model"
+    ],
+    [
+      "from-rutherford-s-model-to-bohr-s-model",
+      "bohr-model-of-the-atom"
     ],
     [
       "what-is-science",
@@ -331,6 +408,10 @@
       "indicators-of-pseudoscience"
     ],
     [
+      "rutherfords-model-of-atoms-and-its-limitations",
+      "limitations-of-the-rutherford-atomic-model"
+    ],
+    [
       "identifying-pseudoscience",
       "mertonian-norms"
     ],
@@ -349,6 +430,14 @@
     [
       "what-is-science",
       "natural-world-as-the-domain-of-science"
+    ],
+    [
+      "rutherford-atomic-model",
+      "observations-of-rutherford-s-alpha-scattering-experiment"
+    ],
+    [
+      "rutherfords-model-of-atoms-and-its-limitations",
+      "observations-of-rutherford-s-alpha-scattering-experiment"
     ],
     [
       "what-is-science",
@@ -385,6 +474,18 @@
     [
       "wiki-pseudoscience",
       "pseudoscience"
+    ],
+    [
+      "atomic-nucleus-rutherford-s-model",
+      "rutherford-s-alpha-scattering-experiment"
+    ],
+    [
+      "limitations-of-the-rutherford-atomic-model",
+      "rutherford-s-alpha-scattering-experiment"
+    ],
+    [
+      "rutherfords-model-of-atoms-and-its-limitations",
+      "rutherford-s-alpha-scattering-experiment"
     ],
     [
       "what-is-science",
@@ -539,6 +640,10 @@
       "karl-popper"
     ],
     [
+      "from-rutherford-s-model-to-bohr-s-model",
+      "niels-bohr"
+    ],
+    [
       "what-is-science",
       "niels-bohr"
     ],
@@ -566,6 +671,9 @@
   "backlinks": {
     "alchemy": [
       "identifying-pseudoscience"
+    ],
+    "bohr-model-of-the-atom": [
+      "from-rutherford-s-model-to-bohr-s-model"
     ],
     "charles-darwin": [
       "gregor-mendel"
@@ -621,6 +729,12 @@
       "robert-k-merton",
       "scientific-method"
     ],
+    "niels-bohr": [
+      "from-rutherford-s-model-to-bohr-s-model"
+    ],
+    "observations-of-rutherford-s-alpha-scattering-experiment": [
+      "rutherford-atomic-model"
+    ],
     "phrenology": [
       "identifying-pseudoscience"
     ],
@@ -640,6 +754,16 @@
     "robert-k-merton": [
       "identifying-pseudoscience",
       "mertonian-norms"
+    ],
+    "rutherford-atomic-model": [
+      "from-rutherford-s-model-to-bohr-s-model",
+      "limitations-of-the-rutherford-atomic-model",
+      "rutherford-s-alpha-scattering-experiment"
+    ],
+    "rutherford-s-alpha-scattering-experiment": [
+      "atomic-nucleus-rutherford-s-model",
+      "limitations-of-the-rutherford-atomic-model",
+      "rutherford-atomic-model"
     ],
     "science-checklist": [
       "edward-tolman",

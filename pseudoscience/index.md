@@ -36,3 +36,7 @@ _(none yet)_
 
 - [[wiki-pseudoscience]] — Wikipedia article on pseudoscience
 - [[scientific-method-cornell-notes]] — Cornell notes on the fundamental principles of the scientific method
+
+- **Define Rutherford Atomic Model** ([@rutherfords-model-of-atoms-and-its-limitations]) — [[Rutherford Atomic Model]], [[Rutherford's Alpha Scattering Experiment]], [[Observations of Rutherford's Alpha Scattering Experiment]], [[Atomic Nucleus (Rutherford's Model)]], [[Limitations of the Rutherford Atomic Model]], [[From Rutherford's Model to Bohr's Model]]
+
+- **Rutherford's Nuclear Model (1911)** ([@rutherford-2]) — [[Legacy of Rutherford's Nuclear Model]]

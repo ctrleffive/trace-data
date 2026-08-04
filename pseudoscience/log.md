@@ -83,3 +83,9 @@ Pages extended:
 - reason: no longer available
 - status set to: retracted
 - dependent claims flagged: 0 across 0 pages
+
+## [2026-08-05] ingest | Define Rutherford Atomic Model
+Added source `rutherfords-model-of-atoms-and-its-limitations`; drafted: [[Rutherford Atomic Model]], [[Rutherford's Alpha Scattering Experiment]], [[Observations of Rutherford's Alpha Scattering Experiment]], [[Atomic Nucleus (Rutherford's Model)]], [[Limitations of the Rutherford Atomic Model]], [[From Rutherford's Model to Bohr's Model]]
+
+## [2026-08-05] ingest | Rutherford's Nuclear Model (1911)
+Added source `rutherford-2`; drafted: [[Legacy of Rutherford's Nuclear Model]]
