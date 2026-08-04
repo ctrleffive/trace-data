@@ -1,0 +1,21 @@
+---
+title: "Tolman's rat maze experiment"
+tier: derived
+generated_by: {agent: trace-maintain, model: claude-sonnet-5, date: 2026-08-05}
+derived_from: [what-is-science]
+last_verified: 2026-08-05
+---
+
+Tolman's rat maze experiment, conducted by psychologist Edward Tolman in the 1940s, illustrates that science extends well beyond physics, chemistry, and biology into fields like animal psychology [@what-is-science p.16]. Tolman wanted to know how rats successfully navigate their surroundings, such as a maze containing a hidden reward [@what-is-science p.16 "He wanted to know how rats success-fully navigate their surroundings—for example, a maze containing a hidden reward."]. He suspected rats built mental maps of a maze as they explored it, forming a mental picture of its layout, while many of his colleagues believed rats instead learned through stimulus-response, associating particular cues with particular outcomes without any big-picture understanding [@what-is-science p.16 "Tolman suspected that rats would build mental maps of the maze as they investigated it (forming a mental picture of the layout of the maze), but many of his colleagues thought that rats would learn to navigate the maze through stimulus-response"].
+
+## Applying the Science Checklist
+
+**Natural world?** The brains and behavior of rats are part of the natural world [@what-is-science p.16 "The brains of rats and their workings are a part of the natural world, as is the behav-ior of rats."].
+
+**Aims to explain?** Tolman's investigation aimed to explain how rats navigate their surroundings [@what-is-science p.16 "Tolman aimed to explain how rats navigate their surroundings."].
+
+**Testable ideas?** The mental-map and stimulus-response ideas were both testable, though testing them required clever, logical experimental design [@what-is-science p.16 "The two ideas about how rats navigate (mental maps vs. stimulus-response) are testable, but figuring out how to test them required some clever and logical thinking about experimental design."]. Tolman and his colleagues trained rats in a maze with several possible tunnels; one winding route reliably delivered the reward, and the rats soon learned to favor it [@what-is-science p.16 "Tolman and his colleagues trained rats in a maze which offered them many different tunnels to enter first. One of the tunnels twisted and turned but consistently led to the reward, and the rats quickly learned to go down that tunnel."]. The experimenters then blocked the entrance to that reward tunnel to see what the rats would do [@what-is-science p.17 "Then the experimenters blocked the entrance to the reward tun-nel. What would the rats do?"]. The mental-map hypothesis predicted rats would choose another tunnel that, according to their mental picture of the maze, led toward the food, whereas the stimulus-response hypothesis predicted they would choose whichever tunnel was closest to the original reward tunnel regardless of where it actually led [@what-is-science p.17 "Tolman reasoned that if the rats were navigating with a mental map, they would pick another tunnel that, according to their mental map of the maze, led in the direction of the food. But if the rats were navigating via stimulus-response, Tolman reasoned that they would choose the tunnel closest to the original reward tunnel, regardless of where it led"].
+
+**Relies on evidence?** Tolman and his colleagues tested the mental-map idea with several experiments, including the tunnel-blocking experiment [@what-is-science p.17]. Most of the rats picked a tunnel leading in the direction of the food rather than one merely close to the original reward tunnel, and this evidence supported the idea that rats navigate using something like a mental map [@what-is-science p.17 "they found that most of the rats picked a tunnel that led in the direction of the food, instead of one close to the original reward tunnel. The evidence supported the idea that rats navigate using something like a mental map."].
+
+This case demonstrates that even a non-stereotypical investigation — one that "wouldn't show up in a high school science textbook" — can measure up against the Science Checklist just as well as a prototype case like [[Rutherford and the Atom]] [@what-is-science p.16].

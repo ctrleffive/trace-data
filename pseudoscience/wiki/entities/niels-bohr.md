@@ -1,0 +1,13 @@
+---
+title: "Niels Bohr"
+tier: derived
+generated_by: {agent: trace-maintain, model: claude-sonnet-5, date: 2026-08-05}
+derived_from: [what-is-science]
+last_verified: 2026-08-05
+---
+
+Niels Bohr was a physicist who scrutinized Ernest Rutherford's nuclear model of the atom after Rutherford released it to the scientific community for evaluation [@what-is-science p.12 "Niels Bohr noticed a problem with Rutherford's idea"]. Bohr identified a critical flaw: nothing in Rutherford's model stopped orbiting electrons from spiraling into the nucleus, which would cause the atom to collapse [@what-is-science p.12 "there was nothing keeping the orbiting electrons from spiraling into the nucleus of the atom, causing the whole thing to collapse"]. To resolve this, Bohr modified [[Ernest Rutherford]]'s basic model by proposing that electrons occupy set energy levels [@what-is-science p.12 "Bohr modified Rutherford's basic model by proposing that electrons had set energy levels"]. This modification helped solve the collapse problem and earned Bohr a Nobel Prize [@what-is-science p.12 "which helped solve the problem and earned Bohr a Nobel Prize"].
+
+The result was the atomic model most commonly portrayed in textbooks: a nucleus orbited by electrons at different energy levels [@what-is-science p.13 "a nucleus orbited by electrons at different levels"]. Unlike Rutherford's model, which did not differentiate between electrons, Bohr's model placed electrons into distinct orbits [@what-is-science p.12 "Rutherford's model does not differentiate between any of the electrons, while Bohr's places electrons into orbits with set energy levels"]. Bohr's model itself raised new questions, such as how orbiting electrons avoid violating the rules of electricity and magnetism without spiraling into the nucleus [@what-is-science p.13 "how do orbiting electrons avoid violating the rules of electricity and magnetism when they don't spiral into the nucleus"]. Despite these open questions, the model proved powerful and, with further modification, enabled a wide range of accurate predictions and discoveries, including predicting chemical reaction outcomes, determining the composition of distant stars, and conceiving of the atomic bomb [@what-is-science p.13 "from predicting the outcome of chemical reactions, to determining the composition of distant stars, to conceiving of the atomic bomb"].
+
+Bohr's work exemplifies how science is an ongoing endeavor in which many other scientists have since built on and modified his model [@what-is-science p.12 "Since then, many other scientists have built on and modified Bohr's model"], illustrating the checklist principle that scientific ideas lead to further research [[Scientific Ideas Lead To Ongoing Research]].

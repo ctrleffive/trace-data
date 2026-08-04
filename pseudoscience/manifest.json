@@ -18,12 +18,52 @@
       "summary": "Distinguishing pseudoscience from legitimate science requires understanding both the standards of the scientific method and the characteristic indicators of pseudoscience that signal unreliable claims."
     },
     {
+      "file": "wiki/topics/tolman-s-rat-maze-experiment.md",
+      "slug": "tolman-s-rat-maze-experiment",
+      "category": "topics",
+      "title": "Tolman's rat maze experiment",
+      "tier": "derived",
+      "summary": "Tolman's rat maze experiment, conducted by psychologist Edward Tolman in the 1940s, illustrates that science extends well beyond physics, chemistry, and biology into fields like animal psychology . Tolman wanted to know how rats…"
+    },
+    {
+      "file": "wiki/topics/what-is-science.md",
+      "slug": "what-is-science",
+      "category": "topics",
+      "title": "What is science?",
+      "tier": "derived",
+      "summary": "Science is a word that conjures many different pictures — lab coats, telescopes, chalkboard equations, bubbling beakers — but \"all of those images reflect some aspect of science, but none of them provides a full picture because science…"
+    },
+    {
+      "file": "wiki/synthesis/rutherford-s-atom-investigation-as-a-science-prototype.md",
+      "slug": "rutherford-s-atom-investigation-as-a-science-prototype",
+      "category": "synthesis",
+      "title": "Rutherford's atom investigation as a science prototype",
+      "tier": "derived",
+      "summary": "Rutherford's investigation into atomic structure gives the science checklist a concrete anchor: rather than judging science in the abstract, the checklist is measured against \"a prototypical case of science in action\" ."
+    },
+    {
+      "file": "wiki/concepts/bohr-model-of-the-atom.md",
+      "slug": "bohr-model-of-the-atom",
+      "category": "concepts",
+      "title": "Bohr model of the atom",
+      "tier": "derived",
+      "summary": "Electrons in fixed orbits, not an undifferentiated swarm"
+    },
+    {
       "file": "wiki/concepts/confirmation-bias.md",
       "slug": "confirmation-bias",
       "category": "concepts",
       "title": "Confirmation Bias",
       "tier": "derived",
       "summary": "Confirmation bias is the cognitive tendency to favor information that confirms pre-existing beliefs while dismissing contradictory evidence. This bias is a core characteristic of pseudoscience."
+    },
+    {
+      "file": "wiki/concepts/evidence.md",
+      "slug": "evidence",
+      "category": "concepts",
+      "title": "Evidence",
+      "tier": "derived",
+      "summary": "Evidence is the deciding factor in science: an idea earns acceptance only if it is actually put to the test, not merely if it could be tested . The strongest support comes from convergence — many different lines of evidence gathered by…"
     },
     {
       "file": "wiki/concepts/experiment.md",
@@ -66,6 +106,30 @@
       "summary": "The sociologist Robert K Merton identified five foundational standards for scientific inquiry known as the Mertonian Norms."
     },
     {
+      "file": "wiki/concepts/natural-world-as-the-domain-of-science.md",
+      "slug": "natural-world-as-the-domain-of-science",
+      "category": "concepts",
+      "title": "Natural world as the domain of science",
+      "tier": "derived",
+      "summary": "Science can only ask questions about the natural world — the physical universe of atoms, plants, ecosystems, people, societies, and galaxies, along with the natural forces that act on them . Even things invisible to the naked eye, like…"
+    },
+    {
+      "file": "wiki/concepts/period-luminosity-relation.md",
+      "slug": "period-luminosity-relation",
+      "category": "concepts",
+      "title": "Period-luminosity relation",
+      "tier": "derived",
+      "summary": "By 1912, astronomers already recognized variable stars as a category — stars whose brightness oscillates over time between brighter and dimmer extremes . That year, Henrietta Leavitt reported an unexpected pattern connecting two…"
+    },
+    {
+      "file": "wiki/concepts/provisional-nature-of-scientific-knowledge.md",
+      "slug": "provisional-nature-of-scientific-knowledge",
+      "category": "concepts",
+      "title": "Provisional nature of scientific knowledge",
+      "tier": "derived",
+      "summary": "Science, as a collective institution, aims to produce increasingly accurate explanations of how the natural world works, what it's made of, and how it came to be as it is now ."
+    },
+    {
       "file": "wiki/concepts/pseudoscience.md",
       "slug": "pseudoscience",
       "category": "concepts",
@@ -74,12 +138,44 @@
       "summary": "Pseudoscience refers to claims that masquerade as scientific but violate the principles and methods of actual science. The term itself comes from the Greek word for false combined with the Latin word for knowledge."
     },
     {
+      "file": "wiki/concepts/science-as-an-ongoing-endeavor.md",
+      "slug": "science-as-an-ongoing-endeavor",
+      "category": "concepts",
+      "title": "Science as an ongoing endeavor",
+      "tier": "derived",
+      "summary": "Science is an ongoing endeavor, not a body of knowledge with a finish line . It doesn't stop at the content of the latest textbook, and it won't stop even once major questions — like how the genome builds a human being, or what dark…"
+    },
+    {
+      "file": "wiki/concepts/science-checklist.md",
+      "slug": "science-checklist",
+      "category": "concepts",
+      "title": "Science checklist",
+      "tier": "derived",
+      "summary": "The science checklist is a response to a hard problem: the term \"science\" applies to a remarkably broad set of human endeavors, from developing lasers to analyzing human decision-making, which makes the word difficult to pin down with a…"
+    },
+    {
+      "file": "wiki/concepts/scientific-community.md",
+      "slug": "scientific-community",
+      "category": "concepts",
+      "title": "Scientific community",
+      "tier": "derived",
+      "summary": "The scientific community is the network of people and institutions — researchers, journals, conferences, funding bodies, and training programs — through which science's progress actually happens . This community supplies the cumulative…"
+    },
+    {
       "file": "wiki/concepts/scientific-data.md",
       "slug": "scientific-data",
       "category": "concepts",
       "title": "Scientific Data",
       "tier": "derived",
       "summary": "Scientific data consists of measurements and observations collected during an experiment, analyzed using statistics to draw conclusions and determine whether results are significant."
+    },
+    {
+      "file": "wiki/concepts/scientific-discovery.md",
+      "slug": "scientific-discovery",
+      "category": "concepts",
+      "title": "Scientific discovery",
+      "tier": "derived",
+      "summary": "Discovery is often described as science's spark — the \"eureka\" or \"aha\" moment — though such moments are rare relative to the steady work surrounding them . For a working scientist, any day might bring a new idea or a first-ever…"
     },
     {
       "file": "wiki/concepts/scientific-method.md",
@@ -98,6 +194,22 @@
       "summary": "Variables are the factors in an experiment that change or are kept constant to determine cause-and-effect relationships."
     },
     {
+      "file": "wiki/concepts/scientist-s-code-of-conduct.md",
+      "slug": "scientist-s-code-of-conduct",
+      "category": "concepts",
+      "title": "Scientist's code of conduct",
+      "tier": "derived",
+      "summary": "Science depends on more than good ideas — it depends on how the people doing it behave. Anyone can participate in science regardless of background, but \"science only works because the people involved with it behave 'scientifically'\" .…"
+    },
+    {
+      "file": "wiki/concepts/testability.md",
+      "slug": "testability",
+      "category": "concepts",
+      "title": "Testability",
+      "tier": "derived",
+      "summary": "Science relies on evidence, but before evidence can be gathered, an idea must first be capable of being tested — this is testability . For an idea to count as testable, it has to logically generate a specific set of expectations:…"
+    },
+    {
       "file": "wiki/entities/alchemy.md",
       "slug": "alchemy",
       "category": "entities",
@@ -106,12 +218,68 @@
       "summary": "Alchemy represents a field that transitioned from pseudoscience to legitimate science, demonstrating that the boundary between the two is not absolute. Chemistry evolved from alchemy, showing that fields initially pursued…"
     },
     {
+      "file": "wiki/entities/charles-darwin.md",
+      "slug": "charles-darwin",
+      "category": "entities",
+      "title": "Charles Darwin",
+      "tier": "derived",
+      "summary": "Charles Darwin is cited as an example of how even solitary-seeming scientists remain part of the scientific community . He worked on his ideas about evolution by natural selection largely alone at his country estate, similar in spirit to…"
+    },
+    {
+      "file": "wiki/entities/coelacanth.md",
+      "slug": "coelacanth",
+      "category": "entities",
+      "title": "Coelacanth",
+      "tier": "derived",
+      "summary": "The coelacanth is an ancient fish that paleontologists long classified as extinct, based on the fact that its fossil record ends abruptly . This absence from more recent fossil layers was taken as solid evidence that the species had died…"
+    },
+    {
+      "file": "wiki/entities/edward-tolman.md",
+      "slug": "edward-tolman",
+      "category": "entities",
+      "title": "Edward Tolman",
+      "tier": "derived",
+      "summary": "Edward Tolman was a psychologist who, in the 1940s, used the methods of science to study how animals navigate space . His work is presented as an example of science reaching beyond physics, chemistry, and biology into Animal Psychology ."
+    },
+    {
+      "file": "wiki/entities/ernest-rutherford.md",
+      "slug": "ernest-rutherford",
+      "category": "entities",
+      "title": "Ernest Rutherford",
+      "tier": "derived",
+      "summary": "Ernest Rutherford was among the scientists who, prior to 1910, believed that an atom's positive charge and mass were evenly distributed throughout the whole atom, with electrons scattered through it — a model that can be pictured as \"a…"
+    },
+    {
+      "file": "wiki/entities/gregor-mendel.md",
+      "slug": "gregor-mendel",
+      "category": "entities",
+      "title": "Gregor Mendel",
+      "tier": "derived",
+      "summary": "Gregor Mendel was a monk who worked out the basic principles of genetic inheritance while living in near-total seclusion, with very little direct scientific interaction . The Scientific Community page notes this as a rare case: most…"
+    },
+    {
+      "file": "wiki/entities/henrietta-leavitt.md",
+      "slug": "henrietta-leavitt",
+      "category": "entities",
+      "title": "Henrietta Leavitt",
+      "tier": "derived",
+      "summary": "Astronomers had already documented the existence of variable stars—stars whose brightness slowly shifts between brilliant and dim—when Henrietta Leavitt announced an unanticipated discovery about them in 1912 ."
+    },
+    {
       "file": "wiki/entities/karl-popper.md",
       "slug": "karl-popper",
       "category": "entities",
       "title": "Karl Popper",
       "tier": "derived",
       "summary": "Karl Popper was a philosopher who formulated the principle of falsifiability as a key criterion for distinguishing science from pseudoscience. Popper emphasized that scientific claims must be capable of being proven false."
+    },
+    {
+      "file": "wiki/entities/niels-bohr.md",
+      "slug": "niels-bohr",
+      "category": "entities",
+      "title": "Niels Bohr",
+      "tier": "derived",
+      "summary": "Niels Bohr was a physicist who scrutinized Ernest Rutherford's nuclear model of the atom after Rutherford released it to the scientific community for evaluation . Bohr identified a critical flaw: nothing in Rutherford's model stopped…"
     },
     {
       "file": "wiki/entities/phrenology.md",
@@ -128,6 +296,14 @@
       "title": "Robert K. Merton",
       "tier": "derived",
       "summary": "Robert K Merton was a sociologist who identified five foundational standards for scientific inquiry, known as the Mertonian Norms. These norms provide a framework for distinguishing scientific method from pseudoscience."
+    },
+    {
+      "file": "wiki/entities/watson-and-crick.md",
+      "slug": "watson-and-crick",
+      "category": "entities",
+      "title": "Watson and Crick",
+      "tier": "derived",
+      "summary": "James Watson and Francis Crick proposed that DNA takes the form of a double helix, a claim that resolved a central open question in biology about the chemical structure of DNA ."
     }
   ],
   "sources": [
@@ -138,6 +314,15 @@
       "authors": "[Julia Simkus, Saul McLeod, Olivia Guy-Evans]",
       "type": "web",
       "url": "https://www.simplypsychology.org/steps-of-the-scientific-method.html",
+      "status": "active"
+    },
+    {
+      "file": "sources/what-is-science.md",
+      "id": "what-is-science",
+      "title": "What is science?",
+      "authors": "[]",
+      "type": "web",
+      "url": "https://undsci.berkeley.edu/lessons/pdfs/what_is_science.pdf",
       "status": "active"
     },
     {

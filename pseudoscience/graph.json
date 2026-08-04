@@ -11,8 +11,33 @@
       "category": "topics"
     },
     {
+      "slug": "tolman-s-rat-maze-experiment",
+      "title": "Tolman's rat maze experiment",
+      "category": "topics"
+    },
+    {
+      "slug": "what-is-science",
+      "title": "What is science?",
+      "category": "topics"
+    },
+    {
+      "slug": "rutherford-s-atom-investigation-as-a-science-prototype",
+      "title": "Rutherford's atom investigation as a science prototype",
+      "category": "synthesis"
+    },
+    {
+      "slug": "bohr-model-of-the-atom",
+      "title": "Bohr model of the atom",
+      "category": "concepts"
+    },
+    {
       "slug": "confirmation-bias",
       "title": "Confirmation Bias",
+      "category": "concepts"
+    },
+    {
+      "slug": "evidence",
+      "title": "Evidence",
       "category": "concepts"
     },
     {
@@ -41,8 +66,33 @@
       "category": "concepts"
     },
     {
+      "slug": "natural-world-as-the-domain-of-science",
+      "title": "Natural world as the domain of science",
+      "category": "concepts"
+    },
+    {
+      "slug": "period-luminosity-relation",
+      "title": "Period-luminosity relation",
+      "category": "concepts"
+    },
+    {
+      "slug": "provisional-nature-of-scientific-knowledge",
+      "title": "Provisional nature of scientific knowledge",
+      "category": "concepts"
+    },
+    {
       "slug": "pseudoscience",
       "title": "Pseudoscience",
+      "category": "concepts"
+    },
+    {
+      "slug": "science-as-an-ongoing-endeavor",
+      "title": "Science as an ongoing endeavor",
+      "category": "concepts"
+    },
+    {
+      "slug": "science-checklist",
+      "title": "Science checklist",
       "category": "concepts"
     },
     {
@@ -61,13 +111,68 @@
       "category": "concepts"
     },
     {
+      "slug": "scientific-community",
+      "title": "Scientific community",
+      "category": "concepts"
+    },
+    {
+      "slug": "scientific-discovery",
+      "title": "Scientific discovery",
+      "category": "concepts"
+    },
+    {
+      "slug": "scientist-s-code-of-conduct",
+      "title": "Scientist's code of conduct",
+      "category": "concepts"
+    },
+    {
+      "slug": "testability",
+      "title": "Testability",
+      "category": "concepts"
+    },
+    {
       "slug": "alchemy",
       "title": "Alchemy",
       "category": "entities"
     },
     {
+      "slug": "charles-darwin",
+      "title": "Charles Darwin",
+      "category": "entities"
+    },
+    {
+      "slug": "coelacanth",
+      "title": "Coelacanth",
+      "category": "entities"
+    },
+    {
+      "slug": "edward-tolman",
+      "title": "Edward Tolman",
+      "category": "entities"
+    },
+    {
+      "slug": "ernest-rutherford",
+      "title": "Ernest Rutherford",
+      "category": "entities"
+    },
+    {
+      "slug": "gregor-mendel",
+      "title": "Gregor Mendel",
+      "category": "entities"
+    },
+    {
+      "slug": "henrietta-leavitt",
+      "title": "Henrietta Leavitt",
+      "category": "entities"
+    },
+    {
       "slug": "karl-popper",
       "title": "Karl Popper",
+      "category": "entities"
+    },
+    {
+      "slug": "niels-bohr",
+      "title": "Niels Bohr",
       "category": "entities"
     },
     {
@@ -78,6 +183,11 @@
     {
       "slug": "robert-k-merton",
       "title": "Robert K. Merton",
+      "category": "entities"
+    },
+    {
+      "slug": "watson-and-crick",
+      "title": "Watson and Crick",
       "category": "entities"
     },
     {
@@ -109,6 +219,22 @@
       "identifying-pseudoscience"
     ],
     [
+      "what-is-science",
+      "tolman-s-rat-maze-experiment"
+    ],
+    [
+      "rutherford-s-atom-investigation-as-a-science-prototype",
+      "what-is-science"
+    ],
+    [
+      "science-checklist",
+      "what-is-science"
+    ],
+    [
+      "what-is-science",
+      "bohr-model-of-the-atom"
+    ],
+    [
       "consequences-of-pseudoscience",
       "confirmation-bias"
     ],
@@ -119,6 +245,18 @@
     [
       "wiki-pseudoscience",
       "confirmation-bias"
+    ],
+    [
+      "ernest-rutherford",
+      "evidence"
+    ],
+    [
+      "testability",
+      "evidence"
+    ],
+    [
+      "what-is-science",
+      "evidence"
     ],
     [
       "hypothesis",
@@ -209,6 +347,18 @@
       "mertonian-norms"
     ],
     [
+      "what-is-science",
+      "natural-world-as-the-domain-of-science"
+    ],
+    [
+      "what-is-science",
+      "period-luminosity-relation"
+    ],
+    [
+      "what-is-science",
+      "provisional-nature-of-scientific-knowledge"
+    ],
+    [
       "alchemy",
       "pseudoscience"
     ],
@@ -235,6 +385,22 @@
     [
       "wiki-pseudoscience",
       "pseudoscience"
+    ],
+    [
+      "what-is-science",
+      "science-as-an-ongoing-endeavor"
+    ],
+    [
+      "edward-tolman",
+      "science-checklist"
+    ],
+    [
+      "scientific-discovery",
+      "science-checklist"
+    ],
+    [
+      "scientist-s-code-of-conduct",
+      "science-checklist"
     ],
     [
       "scientific-variables",
@@ -281,12 +447,80 @@
       "scientific-variables"
     ],
     [
+      "evidence",
+      "scientific-community"
+    ],
+    [
+      "gregor-mendel",
+      "scientific-community"
+    ],
+    [
+      "what-is-science",
+      "scientific-community"
+    ],
+    [
+      "period-luminosity-relation",
+      "scientific-discovery"
+    ],
+    [
+      "what-is-science",
+      "scientific-discovery"
+    ],
+    [
+      "what-is-science",
+      "scientist-s-code-of-conduct"
+    ],
+    [
+      "ernest-rutherford",
+      "testability"
+    ],
+    [
+      "what-is-science",
+      "testability"
+    ],
+    [
       "identifying-pseudoscience",
       "alchemy"
     ],
     [
       "wiki-pseudoscience",
       "alchemy"
+    ],
+    [
+      "gregor-mendel",
+      "charles-darwin"
+    ],
+    [
+      "what-is-science",
+      "charles-darwin"
+    ],
+    [
+      "what-is-science",
+      "coelacanth"
+    ],
+    [
+      "what-is-science",
+      "edward-tolman"
+    ],
+    [
+      "edward-tolman",
+      "ernest-rutherford"
+    ],
+    [
+      "niels-bohr",
+      "ernest-rutherford"
+    ],
+    [
+      "what-is-science",
+      "ernest-rutherford"
+    ],
+    [
+      "what-is-science",
+      "gregor-mendel"
+    ],
+    [
+      "what-is-science",
+      "henrietta-leavitt"
     ],
     [
       "hypothesis",
@@ -305,6 +539,10 @@
       "karl-popper"
     ],
     [
+      "what-is-science",
+      "niels-bohr"
+    ],
+    [
       "identifying-pseudoscience",
       "phrenology"
     ],
@@ -319,11 +557,18 @@
     [
       "wiki-pseudoscience",
       "robert-k-merton"
+    ],
+    [
+      "what-is-science",
+      "watson-and-crick"
     ]
   ],
   "backlinks": {
     "alchemy": [
       "identifying-pseudoscience"
+    ],
+    "charles-darwin": [
+      "gregor-mendel"
     ],
     "confirmation-bias": [
       "consequences-of-pseudoscience",
@@ -331,6 +576,14 @@
     ],
     "consequences-of-pseudoscience": [
       "pseudoscience"
+    ],
+    "ernest-rutherford": [
+      "edward-tolman",
+      "niels-bohr"
+    ],
+    "evidence": [
+      "ernest-rutherford",
+      "testability"
     ],
     "experiment": [
       "hypothesis",
@@ -388,9 +641,22 @@
       "identifying-pseudoscience",
       "mertonian-norms"
     ],
+    "science-checklist": [
+      "edward-tolman",
+      "scientific-discovery",
+      "scientist-s-code-of-conduct",
+      "what-is-science"
+    ],
+    "scientific-community": [
+      "evidence",
+      "gregor-mendel"
+    ],
     "scientific-data": [
       "experiment",
       "scientific-variables"
+    ],
+    "scientific-discovery": [
+      "period-luminosity-relation"
     ],
     "scientific-method": [
       "alchemy",
@@ -408,6 +674,14 @@
     "scientific-variables": [
       "experiment",
       "scientific-data"
+    ],
+    "testability": [
+      "ernest-rutherford",
+      "evidence"
+    ],
+    "what-is-science": [
+      "rutherford-s-atom-investigation-as-a-science-prototype",
+      "science-checklist"
     ]
   },
   "disputes": {}

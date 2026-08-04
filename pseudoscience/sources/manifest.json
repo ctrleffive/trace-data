@@ -23,6 +23,14 @@
     "sha256": "79d1c2aac7d443c109ca1bb404a1151b7037f24e8ba20b98f00e7e3546a29258",
     "source_url": "https://www.simplypsychology.org/steps-of-the-scientific-method.html"
   },
+  "what-is-science": {
+    "captured_on": "2026-08-05",
+    "extracted_sha256": "9002e70367ddf099d05073c2a416528552c79f4346d10dbe967e895bad630905",
+    "fetched_on": "2026-08-05",
+    "raw_path": "raw/web/what-is-science.pdf",
+    "sha256": "912c460fd320ee52458ae94492035224a4fbe9df9fa0d236df0b3b4e12de7c74",
+    "source_url": "https://undsci.berkeley.edu/lessons/pdfs/what_is_science.pdf"
+  },
   "wiki-pseudoscience": {
     "captured_on": "2026-06-01",
     "extracted_sha256": "b373090faa08ca7e294abc1652ac200e94192bd1bcf8ee73463ae6426a7022b0",
