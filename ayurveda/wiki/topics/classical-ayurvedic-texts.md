@@ -6,8 +6,8 @@ derived_from: [ayurveda]
 last_verified: 2026-08-05
 ---
 
-The principal classical ayurvedic texts reached their current form during the early centuries of the Common Era. [@ayurveda p.816] Like many texts from classical antiquity, these texts begin with accounts of the transmission of medical knowledge from the gods to sages and then to human physicians. [@ayurveda p.816]
+The principal classical ayurvedic texts reached their current form during the early centuries of the Common Era. [@ayurveda p.816] As with other works from that era, these texts open by tracing how medical knowledge passed from the gods to sages and then to human physicians. [@ayurveda p.816]
 
-A key example is the Sushruta Samhita (Sushruta's Compendium). Printed editions frame the work as the teachings of Dhanvantari, the Hindu deity of ayurveda, incarnated as King Divodāsa of Varanasi, to a group of physicians, including Sushruta. [@ayurveda p.816] However, the oldest manuscripts of the work omit this divine transmission frame, ascribing the work directly to King Divodāsa. [@ayurveda p.816]
+A key example is the Sushruta Samhita (Sushruta's Compendium). Printed editions present the work as knowledge handed down by Dhanvantari — the Hindu god associated with ayurveda — while he was embodied as King Divodāsa of Varanasi, who in turn taught it to Sushruta and other physicians. [@ayurveda p.816] However, the oldest manuscripts of the work omit this divine transmission frame, ascribing the work directly to King Divodāsa. [@ayurveda p.816]
 
-The earliest classical Sanskrit works on ayurveda describe medicine as being divided into eight components. [@ayurveda p.820] These foundational texts articulate the systematic organization of medical knowledge that would define classical ayurvedic practice.
+Ayurveda's oldest Sanskrit sources organize the practice of medicine into eight distinct branches. [@ayurveda p.820] These foundational texts articulate the systematic organization of medical knowledge that would define classical ayurvedic practice.

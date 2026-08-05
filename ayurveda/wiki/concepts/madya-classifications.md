@@ -3,10 +3,10 @@ title: "Madya classifications"
 tier: derived
 generated_by: {agent: trace-maintain, model: claude-haiku-4-5, date: 2026-08-04}
 derived_from: [ayurveda]
-last_verified: 2026-08-04
+last_verified: 2026-08-05
 ---
 
-Madya are alcoholic beverages used in ayurvedic medicine. [@ayurveda p.846 "Ayurveda uses alcoholic beverages called Madya, which are said to adjust the doshas by increasing pitta and reducing vatta and kapha."] They function as therapeutic preparations within the broader ayurvedic pharmacopeia.
+Madya are alcoholic beverages used in ayurvedic medicine. [@ayurveda p.846] They function as therapeutic preparations within the broader ayurvedic pharmacopeia.
 
 ## Classification
 

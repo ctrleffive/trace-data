@@ -18,7 +18,7 @@ The three postulated elemental bodily humours are the doshas or tridosha: vata (
 
 Ayurvedic practitioners regard "physical existence, mental existence, and personality as three separate elements of a whole person with each element being able to influence the others" [@ayurveda ¶838]. Ayurveda has eight diagnostic methods: nadi (pulse), mootra (urine), mala (stool), jihva (tongue), shabda (speech), sparsha (touch), druk (vision), and aakruti (appearance) [@ayurveda ¶840].
 
-Treatment emphasizes maintaining health through natural cycles and hygiene practices. Ayurveda follows the concept of dinacharya, which holds that "natural cycles (waking, sleeping, working, meditation etc.) are important for health" [@ayurveda ¶843]. Hygiene practices include regular bathing, cleaning of teeth, oil pulling, tongue scraping, skin care, and eye washing [@ayurveda ¶843].
+Treatment emphasizes maintaining health through natural cycles and hygiene practices. Ayurveda follows the concept of dinacharya, which holds that "natural cycles (waking, sleeping, working, meditation etc.) are important for health" [@ayurveda ¶843]. The daily regimen also covers routine bodily upkeep — washing, caring for the teeth, oil pulling, scraping the tongue, tending to the skin, and rinsing the eyes [@ayurveda ¶843].
 
 The vast majority (90%) of ayurvedic remedies are plant based [@ayurveda ¶845]. Common substances include Triphala, an herbal formulation of three fruits, and herbs such as Withania somnifera (Ashwagandha) and Ocimum tenuiflorum (Tulsi) [@ayurveda ¶845]. Mineral additions to herbal medicine is called rasashastra [@ayurveda ¶845].
 

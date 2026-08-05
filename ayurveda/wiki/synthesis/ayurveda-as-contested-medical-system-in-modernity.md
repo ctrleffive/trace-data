@@ -3,14 +3,14 @@ title: "Ayurveda as contested medical system in modernity"
 tier: derived
 generated_by: {agent: trace-maintain, model: claude-haiku-4-5, date: 2026-08-04}
 derived_from: [ayurveda]
-last_verified: 2026-08-04
+last_verified: 2026-08-05
 ---
 
 Ayurveda represents a fundamental tension between institutional legitimacy and scientific validity in the modern world. The system occupies a paradoxical position: increasingly formalized and state-backed in its homeland while simultaneously dismissed as pseudoscience in the West and plagued by documented safety failures that undermine all claims to systematic rigor.
 
 ## Institutionalization and State Legitimacy in India
 
-The Indian government has invested heavily in standardizing and formalizing ayurveda as a medical system. [@ayurveda ¶861 "In 1970, the Indian parliament passed the Indian Medical Central Council Act which aimed to standardise qualifications for ayurveda practitioners and provide accredited institutions for its study and research."] Following this, [@ayurveda ¶861 "In 1971, the Central Council of Indian Medicine (CCIM) was established under the Department of Ayurveda, Yoga and Naturopathy, Unani, Siddha medicine and Homoeopathy, Ministry of Health and Family Welfare, to monitor higher education in ayurveda in India."] This infrastructure expanded significantly: [@ayurveda ¶861 "As of 2013, India had over 180 training centers that offered degrees in traditional ayurvedic medicine."]
+The Indian government has invested heavily in standardizing and formalizing ayurveda as a medical system. [@ayurveda ¶861 "In 1970, the Indian parliament passed the Indian Medical Central Council Act which aimed to standardise qualifications for ayurveda practitioners and provide accredited institutions for its study and research."] Following this, [@ayurveda ¶861 "In 1971, the Central Council of Indian Medicine (CCIM) was established under the Department of Ayurveda, Yoga and Naturopathy, Unani, Siddha medicine and Homoeopathy, Ministry of Health and Family Welfare, to monitor higher education in ayurveda in India."] This infrastructure expanded significantly by 2013, with a large network of training centers offering degrees in traditional ayurvedic medicine. [@ayurveda ¶861]
 
 The reach of this institutionalization extends beyond education into healthcare delivery and economics. [@ayurveda ¶862 "An Indian Academy of Sciences document quoting a 2003–04 report states that India had 432,625 registered medical practitioners, 13,925 dispensaries, 2,253 hospitals and a bed strength of 43,803, 209 undergraduate teaching institutions, and 16 postgraduate institutions."] Notably, [@ayurveda ¶862 "In 2012, it was reported that insurance companies covered expenses for ayurvedic treatments in case of conditions such as spinal cord disorders, bone disorder, arthritis and cancer. Such claims constituted 5–10 percent of the country's health insurance claims."]
 

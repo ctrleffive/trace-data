@@ -8,7 +8,7 @@ last_verified: 2026-08-05
 
 ## Colonial Displacement and Institutional Erasure
 
-The arrival of colonial medicine fundamentally disrupted indigenous medical systems in South Asia. [@ayurveda ¶1012 "Traditional practitioners of medicine were at the mercy of the 'newly' imposed system of modern medicine that arrived with colonialism"]. While early colonial engagement included some efforts at mutual understanding, these gave way to dismissal. [@ayurveda ¶1012 "Despite some early efforts to understand the value of traditional medicine and some efforts at exchange between the systems, British criticisms of indigenous medicine became increasingly strident and intolerant"]. This institutional displacement lasted well into the postcolonial period, leaving traditional practitioners without formal recognition or regulatory standing.
+The arrival of colonial medicine fundamentally disrupted indigenous medical systems in South Asia. [@ayurveda ¶1012 "Traditional practitioners of medicine were at the mercy of the 'newly' imposed system of modern medicine that arrived with colonialism"]. While early colonial engagement included some efforts at mutual understanding, these gave way to dismissal [@ayurveda ¶1012]. This institutional displacement lasted well into the postcolonial period, leaving traditional practitioners without formal recognition or regulatory standing.
 
 ## Post-Independence Rehabilitation and State Institutionalization
 

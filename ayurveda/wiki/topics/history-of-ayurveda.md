@@ -3,16 +3,16 @@ title: "History of Ayurveda"
 tier: derived
 generated_by: {agent: trace-maintain, model: claude-haiku-4-5, date: 2026-08-04}
 derived_from: [ayurveda]
-last_verified: 2026-08-04
+last_verified: 2026-08-05
 ---
 
 Ayurveda is a medical system with historical roots in the Indian subcontinent, documented across more than two millennia. [@ayurveda ¶816 "Historical evidence for ayurvedic terminology and concepts appear in the Buddhist Canon from the middle of the first millennium BCE onwards."] The classical texts that define the tradition are [@ayurveda ¶816 "datable in their present form to the first centuries CE."]
 
 ## Evolution of Therapies and Knowledge
 
-The scope of ayurvedic practice has expanded considerably over time. [@ayurveda ¶815 "Ayurveda therapies have varied and evolved over more than two millennia."] Early preparations were [@ayurveda ¶815 "almost entirely based on complex herbal compounds based on the materia medica of South Asia,"] but this foundation broadened after the eleventh century: [@ayurveda ¶815 "Minerals and other metal substances began to enter the traditional pharmacopoeia more pervasively after the eleventh century, under the influence of early Indian alchemy or rasashastra."]
+The scope of ayurvedic practice has expanded considerably over time. [@ayurveda ¶815 "Ayurveda therapies have varied and evolved over more than two millennia."] Early preparations were based almost entirely on herbal compounds drawn from the materia medica of South Asia [@ayurveda ¶815], but this foundation broadened after the eleventh century: [@ayurveda ¶815 "Minerals and other metal substances began to enter the traditional pharmacopoeia more pervasively after the eleventh century, under the influence of early Indian alchemy or rasashastra."]
 
-The therapeutic arsenal historically encompassed diverse modalities. [@ayurveda ¶815 "Therapies include herbal medicines, special diets, meditation, yoga, massage, laxatives, enemas, and medical oils."] Surgical knowledge was integrated into the earliest documented ayurvedic tradition: [@ayurveda ¶815 "Ancient ayurveda texts also taught surgical techniques, including rhinoplasty, lithotomy, sutures, cataract surgery, and the extraction of foreign objects."]
+The therapeutic arsenal historically encompassed diverse modalities. [@ayurveda ¶815 "Therapies include herbal medicines, special diets, meditation, yoga, massage, laxatives, enemas, and medical oils."] Surgical knowledge was also part of the earliest documented ayurvedic tradition, encompassing techniques such as rhinoplasty, lithotomy, sutures, cataract surgery, and the extraction of foreign objects [@ayurveda ¶815].
 
 ## Classical Texts and Transmission
 

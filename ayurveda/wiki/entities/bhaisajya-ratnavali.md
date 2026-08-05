@@ -10,7 +10,7 @@ The Bhaisajya Ratnavali is an ayurvedic pharmaceutical text referenced for its t
 
 ## Treatments for gastroenteritis
 
-In the Bhaisajya Ratnavali, opium and camphor are used together to treat acute gastroenteritis [@ayurveda]. This combination exploits opposing pharmacological properties: the respiratory depressant action of opium is counteracted by the respiratory stimulant property of camphor [@ayurveda].
+In the Bhaisajya Ratnavali, opium and camphor are used together to treat acute gastroenteritis [@ayurveda]. This combination exploits opposing pharmacological properties: opium slows breathing, while camphor has the opposite effect of stimulating it, so the two counterbalance each other [@ayurveda].
 
 ## Cannabis as aphrodisiac ingredient
 

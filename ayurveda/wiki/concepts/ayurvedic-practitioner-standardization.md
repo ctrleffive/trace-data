@@ -6,7 +6,7 @@ derived_from: [ayurveda]
 last_verified: 2026-08-05
 ---
 
-In 1970, the Indian Parliament passed the Indian Medical Central Council Act to standardize qualifications for ayurveda practitioners and provide accredited institutions for education and research. [@ayurveda ¶861] The following year, the Central Council of Indian Medicine (CCIM) was established under the Department of Ayurveda, Yoga and Naturopathy, Unani, Siddha medicine and Homoeopathy, to monitor higher education in ayurveda in India. [@ayurveda ¶861]
+In 1970, the Indian Parliament passed the Indian Medical Central Council Act to standardize qualifications for ayurveda practitioners and provide accredited institutions for education and research. [@ayurveda ¶861] The following year, the Central Council of Indian Medicine (CCIM) came into being as part of the government department overseeing ayurveda, yoga and naturopathy, unani, siddha medicine, and homoeopathy, with responsibility for monitoring higher education in ayurveda in India. [@ayurveda ¶861]
 
 [@ayurveda ¶861 "The Indian government supports research and teaching in ayurveda through many channels at both the national and state levels, and helps institutionalise traditional medicine so that it can be studied in major towns and cities."] The state-sponsored Central Council for Research in Ayurvedic Sciences (CCRAS) was established to advance research. [@ayurveda ¶861] These institutional structures enabled the professionalization of practice, with clinics in urban and rural areas staffed by institute-trained professionals. [@ayurveda ¶861]
 

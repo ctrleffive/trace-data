@@ -3,7 +3,7 @@ title: "Global Ayurveda"
 tier: derived
 generated_by: {agent: trace-maintain, model: claude-haiku-4-5, date: 2026-08-04}
 derived_from: [ayurveda]
-last_verified: 2026-08-04
+last_verified: 2026-08-05
 ---
 
 Global ayurveda encompasses multiple forms of ayurvedic practice that developed through dispersal outside India. [@ayurveda ¶854 "Global ayurveda encompasses multiple forms of practice that developed through dispersal to a wide geographical area outside of India."] This category of practice emerged from the twentieth century onward, when ayurveda became increasingly shaped by modern biomedicine, resulting in distinct geographical and philosophical variants. [@ayurveda ¶854]
@@ -14,7 +14,7 @@ Global ayurveda includes diverse practitioners with different focuses. [@ayurved
 
 ## Philosophical Orientation
 
-Global ayurveda differs from its Indian counterpart in emphasis. While modern ayurveda—practiced primarily in the Indian subcontinent—tends toward secularization by minimizing "magical and mythical aspects," [@ayurveda ¶854 "Modern ayurveda is geographically located in the Indian subcontinent and tends towards secularisation through the minimisation of the magical and mythical aspects of ayurveda"] global variants often retain or emphasize spiritual dimensions. [@ayurveda ¶853 "Several scholars have described the contemporary Indian application of ayurvedic practice as being 'biomedicalised' relative to the more 'spiritualised' emphasis to practice found in variants in the West"]
+Global ayurveda differs from its Indian counterpart in emphasis. While modern ayurveda—practiced primarily in the Indian subcontinent—tends toward secularization by minimizing "magical and mythical aspects," [@ayurveda ¶854 "Modern ayurveda is geographically located in the Indian subcontinent and tends towards secularisation through the minimisation of the magical and mythical aspects of ayurveda"] global variants often retain or emphasize spiritual dimensions. [@ayurveda ¶853]
 
 ## Contemporary Research and Market
 

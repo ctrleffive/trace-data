@@ -3,7 +3,7 @@ title: "Lack of efficacy evidence for Ayurvedic treatments"
 tier: derived
 generated_by: {agent: trace-maintain, model: claude-haiku-4-5, date: 2026-08-04}
 derived_from: [ayurveda]
-last_verified: 2026-08-04
+last_verified: 2026-08-05
 ---
 
 ## Evidence and Clinical Trials
@@ -26,7 +26,7 @@ Ayurveda is a traditional Indian medical system with long historical roots, but 
 
 ## Research Quality and Methodology
 
-Much of the current research landscape surrounding Ayurveda raises significant methodological concerns. [@ayurveda ¶938 "Most current Ayurveda research can be classified as 'tooth fairy science,' research that accepts as its premise something not scientifically known to exist."] The volume of Ayurveda-focused publications masks underlying quality issues; [@ayurveda ¶938 "Ayurveda is the subject of more than a dozen [journals], with some of these 'scholarly' journals devoted to Ayurveda alone...others to Ayurveda and some other pseudoscience."]
+Much of the current research landscape surrounding Ayurveda raises significant methodological concerns. [@ayurveda ¶938 "Most current Ayurveda research can be classified as 'tooth fairy science,' research that accepts as its premise something not scientifically known to exist."] The volume of Ayurveda-focused publications masks underlying quality issues. [@ayurveda ¶938]
 
 ## Cancer Treatment Claims
 

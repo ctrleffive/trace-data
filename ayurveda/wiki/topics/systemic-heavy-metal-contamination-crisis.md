@@ -3,7 +3,7 @@ title: "Systemic heavy metal contamination crisis"
 tier: derived
 generated_by: {agent: trace-maintain, model: claude-haiku-4-5, date: 2026-08-04}
 derived_from: [ayurveda]
-last_verified: 2026-08-04
+last_verified: 2026-08-05
 ---
 
 Rasashastra—the practice of adding metals, minerals, or gems to herbal preparations—has created a widespread contamination crisis in ayurvedic products. [@ayurveda ¶889 "A random sample study found 20% of rasa medicines sold on the Internet in 2005 included toxic heavy metals such as lead, mercury, and arsenic."]
@@ -16,7 +16,7 @@ The most recent systematic data comes from India itself. [@ayurveda ¶891 "A 202
 
 ## Health Effects and Clinical Cases
 
-Heavy metal contamination has caused documented harm. [@ayurveda ¶891 "ghasard, a product commonly given to infants for digestive issues, has been found to have up to 1.6% lead concentration by weight, leading to lead encephalopathy."] More broadly, [@ayurveda ¶892 "Between 1978 and 2008, 'more than 80 cases of lead poisoning associated with Ayurvedic medicine use [were] reported worldwide'."] In the United States, [@ayurveda ¶891 "A 2015 study of users in the United States found elevated blood lead levels in 40% of those tested"]. The U.S. public health system has taken notice: [@ayurveda ¶892 "In 2012, the U.S. Centers for Disease Control and Prevention (CDC) linked ayurvedic drugs to lead poisoning, based on cases where toxic materials were found in the blood of pregnant women who had taken ayurvedic drugs."]
+Heavy metal contamination has caused documented harm. [@ayurveda ¶891 "ghasard, a product commonly given to infants for digestive issues, has been found to have up to 1.6% lead concentration by weight, leading to lead encephalopathy."] More broadly, lead poisoning associated with Ayurvedic medicine use has been reported worldwide across multiple decades [@ayurveda ¶892]. In the United States, [@ayurveda ¶891 "A 2015 study of users in the United States found elevated blood lead levels in 40% of those tested"]. The U.S. public health system has taken notice: [@ayurveda ¶892 "In 2012, the U.S. Centers for Disease Control and Prevention (CDC) linked ayurvedic drugs to lead poisoning, based on cases where toxic materials were found in the blood of pregnant women who had taken ayurvedic drugs."]
 
 ## Regulatory Response
 

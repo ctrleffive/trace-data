@@ -10,7 +10,7 @@ Ayurveda entered the Western market beginning in the 1960s, marketed as alternat
 
 ## Western Adaptation and Early Proponents
 
-The reshaping of Ayurveda for Western audiences was undertaken by specific teachers and organizations. [@ayurveda p.1 "Ayurveda was adapted for Western consumption, particularly by Baba Hari Dass in the 1970s and by Maharishi Ayurveda in the 1980s"]. Baba Hari Dass, who brought Ayurveda to the United States in the early 1970s, [@ayurveda p.2 "led to the establishment of the Mount Madonna Institute"] and [@ayurveda p.2 "invited several notable ayurvedic teachers, including Vasant Lad, Sarita Shrestha, and Ram Harsh Singh"]. In Europe, Maharishi Mahesh Yogi opened [@ayurveda p.1 "the first ayurvedic clinic in Switzerland in 1987"].
+The reshaping of Ayurveda for Western audiences was undertaken by specific teachers and organizations. [@ayurveda p.1 "Ayurveda was adapted for Western consumption, particularly by Baba Hari Dass in the 1970s and by Maharishi Ayurveda in the 1980s"]. Baba Hari Dass, who brought Ayurveda to the United States in the early 1970s, [@ayurveda p.2 "led to the establishment of the Mount Madonna Institute"] and [@ayurveda p.2 "invited several notable ayurvedic teachers, including Vasant Lad, Sarita Shrestha, and Ram Harsh Singh"]. In Europe, Maharishi Mahesh Yogi opened an ayurvedic clinic in Switzerland [@ayurveda].
 
 ## Ethical Concerns in Western Promotion
 

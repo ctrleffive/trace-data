@@ -18,7 +18,7 @@ According to ayurvedic tradition, each person possesses a unique combination of 
 
 Practitioners of ayurveda must determine an individual's bodily and mental dosha makeup, since certain prakriti are said to predispose one to particular diseases [@ayurveda ¶834 "Practitioners of ayurveda must determine an individual's bodily and mental dosha makeup, as certain prakriti are said to predispose one to particular diseases"]. Imbalance among the bodily and mental doshas is held to be a major etiologic component of disease [@ayurveda ¶834 "Ayurvedic tradition holds that imbalance among the bodily and mental doshas is a major etiologic component of disease"].
 
-Mental states and personality traits correlate with disease susceptibility. A person who is thin, shy, excitable, with a pronounced Adam's apple, and who enjoys esoteric knowledge is likely vata prakriti and therefore more susceptible to conditions such as flatulence, stuttering, and rheumatism [@ayurveda ¶834]. Deranged vata is associated with certain mental disorders due to excited or excess vayu (gas) [@ayurveda ¶834 "Deranged vata is also associated with certain mental disorders due to excited or excess vayu (gas)"].
+Mental states and personality traits correlate with disease susceptibility. Someone thin, shy, easily excitable, with a prominent Adam's apple and a fondness for esoteric knowledge tends to be classified as vata prakriti, making them more prone to ailments such as flatulence, stuttering, and rheumatism [@ayurveda ¶834]. Deranged vata is associated with certain mental disorders due to excited or excess vayu (gas) [@ayurveda ¶834 "Deranged vata is also associated with certain mental disorders due to excited or excess vayu (gas)"].
 
 ## Treatment Through Holistic Balance
 
