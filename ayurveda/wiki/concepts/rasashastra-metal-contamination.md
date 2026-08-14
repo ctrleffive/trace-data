@@ -28,4 +28,4 @@ The public health impact is documented through multiple poisoning cases and adve
 
 Specific products carry notable risks; one such product, ghasard—an ayurvedic remedy commonly administered to infants for digestive complaints—has been measured at lead concentrations as high as 1.6% by weight, a level sufficient to cause lead encephalopathy.[@ayurveda ¶891]
 
-[[Ayurveda regulation and governance]] | [[Heavy metal toxicity in traditional medicine]]
+Ayurveda regulation and governance | Heavy metal toxicity in traditional medicine

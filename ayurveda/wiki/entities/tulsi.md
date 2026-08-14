@@ -13,7 +13,7 @@ As a plant-based treatment, Tulsi fits within the broader framework of Ayurvedic
 ## Related concepts
 
 - [[Ashwagandha]] — another commonly used Ayurvedic herb mentioned alongside Tulsi
-- [[Ayurvedic remedies]] — the broader category of plant-based and other substances used in Ayurvedic treatment
+- Ayurvedic remedies — the broader category of plant-based and other substances used in Ayurvedic treatment
 - [[Doshas]] — the theoretical humours whose balance Ayurvedic treatments aim to maintain
 
 ![250px Tulsi flower](extracted/ayurveda/images/250px-Tulsi-flower.JPG)

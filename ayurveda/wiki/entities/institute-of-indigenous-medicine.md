@@ -26,4 +26,4 @@ As of 2010, Sri Lanka's public ayurvedic healthcare system included 62 hospitals
 
 ## See also
 
-[[Ayurveda in Sri Lanka]], [[Unani Medicine]], [[Ministry of Indigenous Medicine]]
+[[Ayurveda in Sri Lanka]], Unani Medicine, Ministry of Indigenous Medicine

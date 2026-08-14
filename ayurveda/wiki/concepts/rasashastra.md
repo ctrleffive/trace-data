@@ -18,7 +18,7 @@ Rasashastra is the practice of incorporating minerals into herbal medicine prepa
 
 ## Minerals Used
 
-Ayurvedic practitioners prescribe consumption of various minerals as part of treatment. [@ayurveda ¶845 "Consumption of minerals, including sulfur, arsenic, lead, copper sulfate and gold, are also prescribed."] These mineral-based remedies sit alongside the plant-based treatments that form the majority of [[Ayurvedic preparations]]—[@ayurveda ¶845 "The vast majority (90%) of ayurvedic remedies are plant based."]
+Ayurvedic practitioners prescribe consumption of various minerals as part of treatment. [@ayurveda ¶845 "Consumption of minerals, including sulfur, arsenic, lead, copper sulfate and gold, are also prescribed."] These mineral-based remedies sit alongside the plant-based treatments that form the majority of Ayurvedic preparations—[@ayurveda ¶845 "The vast majority (90%) of ayurvedic remedies are plant based."]
 
 ## Practice in Herbal-Mineral Compositions
 
@@ -26,4 +26,4 @@ Rasashastra preparations combine minerals with herbal constituents. The *Yoga Ra
 
 ## Context
 
-Rasashastra represents one dimension of Ayurveda's broader [[Substances used in Ayurveda]], which encompass plant-based treatments, animal products, minerals, and other substances. The practice reflects Ayurvedic theory about how different material substances influence the body's [[doshas]] and overall balance.
+Rasashastra represents one dimension of Ayurveda's broader Substances used in Ayurveda, which encompass plant-based treatments, animal products, minerals, and other substances. The practice reflects Ayurvedic theory about how different material substances influence the body's [[doshas]] and overall balance.

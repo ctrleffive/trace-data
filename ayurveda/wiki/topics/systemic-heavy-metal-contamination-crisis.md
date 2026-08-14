@@ -26,4 +26,4 @@ Several countries have issued health warnings. [@ayurveda ¶891 "In 2023, the Vi
 
 Practitioners argue the issue stems from manufacturing defects rather than the practice itself. [@ayurveda ¶893 "Ayurvedic practitioners argue that the toxicity of bhasmas (ash products) comes from improper manufacturing processes, contaminants, improper use of ayurvedic medicine, quality of raw materials"]. Historically, traditional texts describe purification methods: [@ayurveda ¶892 "According to ancient ayurvedic texts, certain physico-chemical purification processes such as samskaras or shodhanas (for metals) 'detoxify' the heavy metals in it."] However, [@ayurveda ¶892 "these products have nonetheless caused severe lead poisoning and other toxic effects."]
 
-See also: [[Quality and Safety Concerns]]
+See also: Quality and Safety Concerns

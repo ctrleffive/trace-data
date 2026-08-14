@@ -10,7 +10,7 @@ The Bower Manuscript is a 6th century Buddhist manuscript from Central Asia disc
 
 ## Contents
 
-The manuscript includes excerpts from the [[Bheda Samhita]], one of the principal early texts on ayurveda. [@ayurveda ¶904 "includes of excerpts from the Bheda Samhita"] Beyond its medical material, the manuscript also documents "description of concepts in Central Asian Buddhism." [@ayurveda ¶904]
+The manuscript includes excerpts from the Bheda Samhita, one of the principal early texts on ayurveda. [@ayurveda ¶904 "includes of excerpts from the Bheda Samhita"] Beyond its medical material, the manuscript also documents "description of concepts in Central Asian Buddhism." [@ayurveda ¶904]
 
 ## Origin and Scribe
 

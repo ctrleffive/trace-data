@@ -10,4 +10,4 @@ Cinnamon is a plant-based substance used in Ayurvedic medicine. [@ayurveda ¶845
 
 Cinnamon appears in historical documentation of Ayurvedic medicines. In the 19th century, William Dymock and collaborators documented hundreds of plant-derived medicines used in British India, recording their uses, chemical composition, and other characteristics. [@ayurveda ¶845] This historical cataloging reflects the established role of plant-based substances like cinnamon in Ayurvedic practice.
 
-See also: [[Herbal formulations in Ayurveda]], [[Plant-based remedies]]
+See also: Herbal formulations in Ayurveda, Plant-based remedies

@@ -14,4 +14,4 @@ Prakriti creates constitutional predispositions to disease. [@ayurveda ¶834 "ce
 
 Determining an individual's prakriti is considered essential to ayurvedic practice. [@ayurveda ¶834 "Practitioners of ayurveda must determine an individual's bodily and mental dosha makeup"]]
 
-See also: [[Dosha]], [[Vata]], [[Disease Etiology]]
+See also: Dosha, Vata, Disease Etiology

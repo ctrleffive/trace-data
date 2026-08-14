@@ -32,4 +32,4 @@ All matter in Ayurvedic understanding, including the dhatus, is characterized by
 
 ## Related Concepts
 
-The dhatus exist alongside two other fundamental components of the body: [[Doshas]] (the three humoral fluids) and [[Malas]] (waste products).
+The dhatus exist alongside two other fundamental components of the body: [[Doshas]] (the three humoral fluids) and Malas (waste products).

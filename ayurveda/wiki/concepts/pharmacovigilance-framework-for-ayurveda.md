@@ -14,4 +14,4 @@ Multiple independent studies have documented heavy metal accumulation in Ayurved
 
 Regulatory frameworks exist to address these gaps. [@ayurveda ¶1068] CCRAS has published guidelines for toxicity and safety profile evaluation of Ayurveda plant drugs, providing standardized approaches to pre- and post-market assessment. [@ayurveda ¶1069] Safety aspects of Ayurveda have been formally addressed in pharmaceutical research literature.
 
-[[[[Wiki Title]]]] connects this surveillance work to broader efforts in safety monitoring across traditional medicine systems.
+[[Wiki Title]] connects this surveillance work to broader efforts in safety monitoring across traditional medicine systems.

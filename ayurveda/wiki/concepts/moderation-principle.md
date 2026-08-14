@@ -12,6 +12,6 @@ Moderation is a central principle in ayurvedic theory and practice. [@ayurveda �
 
 This teaching applies across three domains. [@ayurveda ¶833] The principle is not ascetic denial but calibrated balance—enough to honor the body's needs without excess that tips into disorder.
 
-The consequences of violating moderation are understood to be pathological. [@ayurveda ¶833 "For example, to suppress sneezing is said to potentially give rise to shoulder pain."] Even small suppressions of natural urges can trigger downstream illness. This reflects ayurveda's broader commitment to [[dosha]] equilibrium: health arises not from rigid control but from the dynamic balance of opposing forces.
+The consequences of violating moderation are understood to be pathological. [@ayurveda ¶833 "For example, to suppress sneezing is said to potentially give rise to shoulder pain."] Even small suppressions of natural urges can trigger downstream illness. This reflects ayurveda's broader commitment to dosha equilibrium: health arises not from rigid control but from the dynamic balance of opposing forces.
 
 The moderation principle thus sits at the intersection of two truths in ayurvedic thought: the body has legitimate urges that demand respect, and those urges must be exercised with discernment. Neither total indulgence nor total denial produces health. [@ayurveda ¶817 "balance (Skt.sāmyatva) of the doshas results in health, while imbalance (viṣamatva) results in disease."]

@@ -14,4 +14,4 @@ Government institutionalization in Sri Lanka began in 1980, when [@ayurveda ¶87
 
 Sri Lanka claims the world's oldest hospital. According to the Mahavamsa, a sixth-century chronicle, [@ayurveda ¶871 "King Pandukabhaya (reigned 437 BCE to 367 BCE) had lying-in-homes and ayurvedic hospitals (Sivikasotthi-Sala) built in various parts of the country."] This represents [@ayurveda ¶871 "the earliest documented evidence available of institutions dedicated specifically to the care of the sick anywhere in the world."] The hospital at Mihintale holds the distinction of being [@ayurveda ¶871 "the oldest in the world."]
 
-These regional variations reflect how ayurvedic knowledge adapted to local ecologies and institutional contexts while maintaining core textual continuities with [[Indian ayurveda]] traditions.
+These regional variations reflect how ayurvedic knowledge adapted to local ecologies and institutional contexts while maintaining core textual continuities with Indian ayurveda traditions.

@@ -14,4 +14,4 @@ By the late 18th century, British physicians in India were directly observing th
 
 The impact of his work extended well beyond his lifetime: [@ayurveda ¶910 "In 1840 Brett published an article about this technique."]
 
-See also: [[Sushruta Samhita]], [[History of Plastic Surgery]], [[Indian Medicine in Europe]]
+See also: [[Sushruta Samhita]], History of Plastic Surgery, Indian Medicine in Europe

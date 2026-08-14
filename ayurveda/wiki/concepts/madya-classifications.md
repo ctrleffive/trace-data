@@ -20,4 +20,4 @@ The intended outcomes of Madya administration vary depending on the formulation.
 
 Ayurvedic texts characterize Madya as having distinctive properties in the body. [@ayurveda p.846 "Ayurvedic texts describe Madya as non-viscid and fast-acting, and say that it enters and cleans minute pores in the body."]
 
-Madya represent one category within the broader range of [[Ayurvedic preparations]] and plant and mineral-based remedies used in classical ayurvedic practice.
+Madya represent one category within the broader range of Ayurvedic preparations and plant and mineral-based remedies used in classical ayurvedic practice.

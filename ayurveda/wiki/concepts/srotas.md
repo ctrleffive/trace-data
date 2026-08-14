@@ -20,4 +20,4 @@ Massage with oil is a commonly prescribed treatment in ayurveda. [@ayurveda p.84
 
 ## Related concepts
 
-The concept of srotas relates to the broader ayurvedic model of the body, which comprises tissues ([[Dhatus]]), waste products, and humoral fluids ([[Doshas]]). The maintenance of healthy srotas is understood as fundamental to preventing disease and maintaining [[Health and Balance in Ayurveda]].
+The concept of srotas relates to the broader ayurvedic model of the body, which comprises tissues ([[Dhatus]]), waste products, and humoral fluids ([[Doshas]]). The maintenance of healthy srotas is understood as fundamental to preventing disease and maintaining Health and Balance in Ayurveda.

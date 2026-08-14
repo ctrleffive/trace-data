@@ -10,4 +10,4 @@ Muhammad ibn Zakariya al-Razi was a 9th-century Persian physician who was famili
 
 Al-Razi's engagement with Ayurvedic medicine occurred as part of a broader transmission of Indian medical knowledge to the Islamic world. The Arabic works derived from Ayurvedic texts subsequently reached Europe by the 12th century, [@ayurveda p.909 "The Arabic works derived from the ayurvedic texts eventually also reached Europe by the 12th century."] demonstrating how Ayurvedic knowledge traveled through Persian and Arabic intermediaries to influence European medicine.
 
-See also: [[Ayurveda]], [[History of Islamic Medicine]], [[Medical Translation in the Medieval Islamic World]]
+See also: [[Ayurveda]], History of Islamic Medicine, Medical Translation in the Medieval Islamic World

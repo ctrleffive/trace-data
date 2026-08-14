@@ -14,4 +14,4 @@ Evidence for efficacy remains lacking. While [@ayurveda ¶881 "laboratory experi
 
 Western marketing has involved fraudulent misrepresentation. [@ayurveda ¶873 "In some cases, this involved active fraud on the part of proponents of ayurveda in an attempt to falsely represent the system as equal to the standards of modern medical research."]
 
-See also: [[Heavy metal contamination in ayurvedic medicines]], [[Ayurveda in India]], [[Ayurveda in Western medicine]]
+See also: [[Heavy metal contamination in ayurvedic medicines]], [[Ayurveda in India]], Ayurveda in Western medicine

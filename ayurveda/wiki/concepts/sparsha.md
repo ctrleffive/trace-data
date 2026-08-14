@@ -10,4 +10,4 @@ Sparsha is one of eight diagnostic methods in Ayurveda, referring to touch exami
 
 Sparsha operates within the broader holistic diagnostic approach characteristic of Ayurveda, which views physical existence, mental existence, and personality as interconnected elements. [@ayurveda ¶838 "This holistic approach used during diagnosis and healing is a fundamental aspect of ayurveda"] Touch examination thus complements visual, auditory, and other sensory observations to form a complete diagnostic picture.
 
-See also: [[Nadi]], [[Jihva]], [[Ayurvedic Diagnosis]]
+See also: [[Nadi]], [[Jihva]], Ayurvedic Diagnosis

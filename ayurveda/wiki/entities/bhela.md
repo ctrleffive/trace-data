@@ -14,4 +14,4 @@ Non-specialist scholars have dated the Bhela Samhita to the 6th century BCE, but
 
 The Bower Manuscript, dated to the early 6th century CE, includes excerpts from the Bhela Samhita, demonstrating its circulation in Central Asia [@ayurveda ¶904].
 
-Related: [[Charaka Samhita]], [[Sushruta Samhita]], [[Atreya Punarvasu]]
+Related: [[Charaka Samhita]], [[Sushruta Samhita]], Atreya Punarvasu

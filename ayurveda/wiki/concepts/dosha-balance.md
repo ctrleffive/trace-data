@@ -16,4 +16,4 @@ Ayurvedic theory identifies three primary doshas—vāta, pitta, and kapha—who
 
 The philosophy of dosha balance rests on principles of moderation and respect for natural bodily processes. [@ayurveda ¶832 "Moderation is emphasized, and suppressing natural urges is considered unhealthy and claimed to lead to illness."] Ayurvedic texts caution, however, that this emphasis on following natural urges must remain within reasonable limits rather than become excessive. [@ayurveda ¶832 "However, people are also cautioned to stay within the limits of reasonable balance and measure when following nature's urges."] Particular emphasis is placed on moderation in food intake, sleep, and sexual intercourse as means of preserving dosha equilibrium. [@ayurveda ¶832]
 
-See also: [[Ayurveda]], [[Vata]], [[Pitta]], [[Kapha]]
+See also: [[Ayurveda]], Vata, [[Pitta]], Kapha

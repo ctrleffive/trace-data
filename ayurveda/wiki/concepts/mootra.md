@@ -14,4 +14,4 @@ Mootra fits within the broader Ayurvedic diagnostic philosophy, which treats the
 
 The systematic use of these eight diagnostic methods—including mootra alongside examination of pulse, stool, tongue, speech, touch, vision, and appearance—reflects Ayurveda's emphasis on multifaceted clinical assessment rather than reliance on a single diagnostic indicator. [@ayurveda ¶840]
 
-See also: [[Eight Diagnostic Methods]], [[Nadi]], [[Ayurvedic Diagnosis]]
+See also: Eight Diagnostic Methods, [[Nadi]], Ayurvedic Diagnosis

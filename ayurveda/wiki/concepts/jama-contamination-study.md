@@ -16,4 +16,4 @@ The contamination documented in the Saper study contributed to a growing body of
 
 The practical health consequences of these contaminated products became evident in subsequent years, with documented cases of lead poisoning among consumers. [@ayurveda ¶1061, ¶1066] Following the publication of this research, regulatory bodies including the US FDA issued warnings about Ayurvedic products. [@ayurveda ¶1073]
 
-The 2008 study remains a significant reference point in discussions of [[Heavy metals and Ayurvedic medicine]] and has influenced ongoing conversations about [[Ayurvedic supplement safety]] and quality control standards.
+The 2008 study remains a significant reference point in discussions of Heavy metals and Ayurvedic medicine and has influenced ongoing conversations about Ayurvedic supplement safety and quality control standards.

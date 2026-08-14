@@ -11,11 +11,6 @@
       "category": "topics"
     },
     {
-      "slug": "ayurveda-among-traditional-medicine-systems",
-      "title": "Ayurveda among traditional medicine systems",
-      "category": "topics"
-    },
-    {
       "slug": "ayurveda-in-india",
       "title": "Ayurveda in India",
       "category": "topics"
@@ -31,23 +26,8 @@
       "category": "topics"
     },
     {
-      "slug": "ayurvedic-diagnostic-techniques",
-      "title": "Ayurvedic Diagnostic Techniques",
-      "category": "topics"
-    },
-    {
       "slug": "ayurvedic-professional-pathways-and-roles",
       "title": "Ayurvedic Professional Pathways and Roles",
-      "category": "topics"
-    },
-    {
-      "slug": "ayurvedic-purification-and-cleansing-therapies",
-      "title": "Ayurvedic Purification and Cleansing Therapies",
-      "category": "topics"
-    },
-    {
-      "slug": "ayurvedic-substances-and-preparation-methods",
-      "title": "Ayurvedic Substances and Preparation Methods",
       "category": "topics"
     },
     {
@@ -106,11 +86,6 @@
       "category": "topics"
     },
     {
-      "slug": "institutional-development-of-ayurveda-in-india",
-      "title": "Institutional development of Ayurveda in India",
-      "category": "topics"
-    },
-    {
       "slug": "international-yoga-and-ayurveda-organizations",
       "title": "International Yoga and Ayurveda Organizations",
       "category": "topics"
@@ -118,11 +93,6 @@
     {
       "slug": "international-transmission-of-ayurvedic-medical-knowledge",
       "title": "International transmission of Ayurvedic medical knowledge",
-      "category": "topics"
-    },
-    {
-      "slug": "major-ayurvedic-educational-institutions-in-india",
-      "title": "Major Ayurvedic Educational Institutions in India",
       "category": "topics"
     },
     {
@@ -158,11 +128,6 @@
     {
       "slug": "research-infrastructure-in-modern-ayurveda",
       "title": "Research infrastructure in modern Ayurveda",
-      "category": "topics"
-    },
-    {
-      "slug": "safety-and-quality-crises-in-global-ayurveda",
-      "title": "Safety and quality crises in global Ayurveda",
       "category": "topics"
     },
     {
@@ -211,11 +176,6 @@
       "category": "synthesis"
     },
     {
-      "slug": "ayurveda-and-hindu-philosophy",
-      "title": "Ayurveda and Hindu philosophy",
-      "category": "synthesis"
-    },
-    {
       "slug": "ayurveda-and-philosophical-traditions",
       "title": "Ayurveda and philosophical traditions",
       "category": "synthesis"
@@ -236,16 +196,6 @@
       "category": "synthesis"
     },
     {
-      "slug": "ayurveda-s-cross-cultural-medical-influence",
-      "title": "Ayurveda's Cross-Cultural Medical Influence",
-      "category": "synthesis"
-    },
-    {
-      "slug": "ayurveda-s-dual-categorization-problem",
-      "title": "Ayurveda's dual categorization problem",
-      "category": "synthesis"
-    },
-    {
       "slug": "ayurvedic-constitutional-theory",
       "title": "Ayurvedic constitutional theory",
       "category": "synthesis"
@@ -261,11 +211,6 @@
       "category": "synthesis"
     },
     {
-      "slug": "classical-ayurvedic-literature-and-textual-evolution",
-      "title": "Classical Ayurvedic Literature and Textual Evolution",
-      "category": "synthesis"
-    },
-    {
       "slug": "contested-status-of-ayurveda-in-modern-science",
       "title": "Contested status of Ayurveda in modern science",
       "category": "synthesis"
@@ -276,18 +221,8 @@
       "category": "synthesis"
     },
     {
-      "slug": "global-spread-of-yoga-and-ayurveda-since-1970s",
-      "title": "Global Spread of Yoga and Ayurveda Since 1970s",
-      "category": "synthesis"
-    },
-    {
       "slug": "historical-adaptation-of-ayurveda",
       "title": "Historical adaptation of Ayurveda",
-      "category": "synthesis"
-    },
-    {
-      "slug": "institutional-vs-scientific-assessment-of-ayurveda",
-      "title": "Institutional vs. scientific assessment of Ayurveda",
       "category": "synthesis"
     },
     {
@@ -326,33 +261,13 @@
       "category": "concepts"
     },
     {
-      "slug": "adverse-drug-reactions-in-ayurveda",
-      "title": "Adverse drug reactions in Ayurveda",
-      "category": "concepts"
-    },
-    {
       "slug": "agadatantra",
       "title": "Agadatantra",
       "category": "concepts"
     },
     {
-      "slug": "agni",
-      "title": "Agni",
-      "category": "concepts"
-    },
-    {
       "slug": "ama",
       "title": "Ama",
-      "category": "concepts"
-    },
-    {
-      "slug": "ama-in-ayurvedic-pathology",
-      "title": "Ama in Ayurvedic pathology",
-      "category": "concepts"
-    },
-    {
-      "slug": "ashtavaidya",
-      "title": "Ashtavaidya",
       "category": "concepts"
     },
     {
@@ -421,11 +336,6 @@
       "category": "concepts"
     },
     {
-      "slug": "basti",
-      "title": "Basti",
-      "category": "concepts"
-    },
-    {
       "slug": "bhasmas-and-purification-failure",
       "title": "Bhasmas and purification failure",
       "category": "concepts"
@@ -446,28 +356,8 @@
       "category": "concepts"
     },
     {
-      "slug": "cardiovascular-disease-applications-in-ayurveda",
-      "title": "Cardiovascular disease applications in Ayurveda",
-      "category": "concepts"
-    },
-    {
-      "slug": "churna",
-      "title": "Churna",
-      "category": "concepts"
-    },
-    {
-      "slug": "colonial-impact-on-indian-medicine",
-      "title": "Colonial impact on Indian medicine",
-      "category": "concepts"
-    },
-    {
       "slug": "commercialization-and-ethical-issues-in-global-ayurveda",
       "title": "Commercialization and ethical issues in global Ayurveda",
-      "category": "concepts"
-    },
-    {
-      "slug": "contested-medical-status-of-ayurveda",
-      "title": "Contested medical status of Ayurveda",
       "category": "concepts"
     },
     {
@@ -483,11 +373,6 @@
     {
       "slug": "dinacharya",
       "title": "Dinacharya",
-      "category": "concepts"
-    },
-    {
-      "slug": "dosha",
-      "title": "Dosha",
       "category": "concepts"
     },
     {
@@ -521,11 +406,6 @@
       "category": "concepts"
     },
     {
-      "slug": "fda-import-alert-program",
-      "title": "FDA import alert program",
-      "category": "concepts"
-    },
-    {
       "slug": "fda-import-alerts-on-ayurvedic-products",
       "title": "FDA import alerts on Ayurvedic products",
       "category": "concepts"
@@ -543,11 +423,6 @@
     {
       "slug": "gunas",
       "title": "Gunas",
-      "category": "concepts"
-    },
-    {
-      "slug": "guru-shishya-tradition",
-      "title": "Guru–shishya tradition",
       "category": "concepts"
     },
     {
@@ -606,11 +481,6 @@
       "category": "concepts"
     },
     {
-      "slug": "jamu",
-      "title": "Jamu",
-      "category": "concepts"
-    },
-    {
       "slug": "jihva",
       "title": "Jihva",
       "category": "concepts"
@@ -621,18 +491,8 @@
       "category": "concepts"
     },
     {
-      "slug": "kapha",
-      "title": "Kapha",
-      "category": "concepts"
-    },
-    {
       "slug": "kaum-ra-bh-tya",
       "title": "Kaumāra bhṛtya",
-      "category": "concepts"
-    },
-    {
-      "slug": "ka-ya",
-      "title": "Kaṣāyaṁ",
       "category": "concepts"
     },
     {
@@ -646,23 +506,8 @@
       "category": "concepts"
     },
     {
-      "slug": "lead-poisoning-cluster-cases",
-      "title": "Lead poisoning cluster cases",
-      "category": "concepts"
-    },
-    {
       "slug": "lead-poisoning-from-ayurvedic-medicines",
       "title": "Lead poisoning from Ayurvedic medicines",
-      "category": "concepts"
-    },
-    {
-      "slug": "md-ayurveda",
-      "title": "MD (Ayurveda)",
-      "category": "concepts"
-    },
-    {
-      "slug": "mvah",
-      "title": "MVAH",
       "category": "concepts"
     },
     {
@@ -701,11 +546,6 @@
       "category": "concepts"
     },
     {
-      "slug": "mental-disorders-in-ayurvedic-medicine",
-      "title": "Mental disorders in Ayurvedic medicine",
-      "category": "concepts"
-    },
-    {
       "slug": "moderation-principle",
       "title": "Moderation principle",
       "category": "concepts"
@@ -726,18 +566,8 @@
       "category": "concepts"
     },
     {
-      "slug": "neti",
-      "title": "Neti",
-      "category": "concepts"
-    },
-    {
       "slug": "oil-pulling",
       "title": "Oil pulling",
-      "category": "concepts"
-    },
-    {
-      "slug": "oral-health-in-ayurveda",
-      "title": "Oral health in Ayurveda",
       "category": "concepts"
     },
     {
@@ -781,11 +611,6 @@
       "category": "concepts"
     },
     {
-      "slug": "pulse-diagnosis",
-      "title": "Pulse diagnosis",
-      "category": "concepts"
-    },
-    {
       "slug": "quality-control-of-ayurvedic-medicines",
       "title": "Quality control of Ayurvedic medicines",
       "category": "concepts"
@@ -816,11 +641,6 @@
       "category": "concepts"
     },
     {
-      "slug": "samskara",
-      "title": "Samskara",
-      "category": "concepts"
-    },
-    {
       "slug": "sattvic-diet",
       "title": "Sattvic diet",
       "category": "concepts"
@@ -833,11 +653,6 @@
     {
       "slug": "shirodhara",
       "title": "Shirodhara",
-      "category": "concepts"
-    },
-    {
-      "slug": "shodhana",
-      "title": "Shodhana",
       "category": "concepts"
     },
     {
@@ -858,11 +673,6 @@
     {
       "slug": "srotas",
       "title": "Srotas",
-      "category": "concepts"
-    },
-    {
-      "slug": "sura",
-      "title": "Sura",
       "category": "concepts"
     },
     {
@@ -901,11 +711,6 @@
       "category": "concepts"
     },
     {
-      "slug": "urine-therapy",
-      "title": "Urine therapy",
-      "category": "concepts"
-    },
-    {
       "slug": "vedic-foundations-of-ayurveda",
       "title": "Vedic foundations of Ayurveda",
       "category": "concepts"
@@ -926,16 +731,6 @@
       "category": "concepts"
     },
     {
-      "slug": "who-regulation-of-traditional-medicine",
-      "title": "WHO regulation of traditional medicine",
-      "category": "concepts"
-    },
-    {
-      "slug": "yogachara",
-      "title": "Yogachara",
-      "category": "concepts"
-    },
-    {
       "slug": "alyatantra",
       "title": "Śalyatantra",
       "category": "concepts"
@@ -951,33 +746,8 @@
       "category": "entities"
     },
     {
-      "slug": "ayush-ministry",
-      "title": "AYUSH Ministry",
-      "category": "entities"
-    },
-    {
-      "slug": "agnivesha",
-      "title": "Agnivesha",
-      "category": "entities"
-    },
-    {
-      "slug": "all-india-institute-of-ayurveda",
-      "title": "All India Institute of Ayurveda",
-      "category": "entities"
-    },
-    {
       "slug": "amalaki",
       "title": "Amalaki",
-      "category": "entities"
-    },
-    {
-      "slug": "asht-nga-hridayam",
-      "title": "Ashtānga Hridayam",
-      "category": "entities"
-    },
-    {
-      "slug": "ashvins",
-      "title": "Ashvins",
       "category": "entities"
     },
     {
@@ -1031,11 +801,6 @@
       "category": "entities"
     },
     {
-      "slug": "british-wheel-of-yoga",
-      "title": "British Wheel of Yoga",
-      "category": "entities"
-    },
-    {
       "slug": "calcutta-medical-college",
       "title": "Calcutta Medical College",
       "category": "entities"
@@ -1048,16 +813,6 @@
     {
       "slug": "cannabis-indica-in-ayurveda",
       "title": "Cannabis indica in Ayurveda",
-      "category": "entities"
-    },
-    {
-      "slug": "cardamom",
-      "title": "Cardamom",
-      "category": "entities"
-    },
-    {
-      "slug": "central-council-for-research-in-ayurveda-and-siddha",
-      "title": "Central Council for Research in Ayurveda and Siddha",
       "category": "entities"
     },
     {
@@ -1078,11 +833,6 @@
     {
       "slug": "charles-leslie",
       "title": "Charles Leslie",
-      "category": "entities"
-    },
-    {
-      "slug": "chyavana",
-      "title": "Chyavana",
       "category": "entities"
     },
     {
@@ -1111,11 +861,6 @@
       "category": "entities"
     },
     {
-      "slug": "dominik-wujastyk",
-      "title": "Dominik Wujastyk",
-      "category": "entities"
-    },
-    {
       "slug": "dridhabala",
       "title": "Dridhabala",
       "category": "entities"
@@ -1141,11 +886,6 @@
       "category": "entities"
     },
     {
-      "slug": "gujarat-ayurved-university",
-      "title": "Gujarat Ayurved University",
-      "category": "entities"
-    },
-    {
       "slug": "harita-samhita",
       "title": "Harita Samhita",
       "category": "entities"
@@ -1166,21 +906,6 @@
       "category": "entities"
     },
     {
-      "slug": "institute-of-indigenous-medicine-sri-lanka",
-      "title": "Institute of Indigenous Medicine Sri Lanka",
-      "category": "entities"
-    },
-    {
-      "slug": "isha-foundation",
-      "title": "Isha Foundation",
-      "category": "entities"
-    },
-    {
-      "slug": "jeronis-de-soysa",
-      "title": "Jeronis de Soysa",
-      "category": "entities"
-    },
-    {
       "slug": "johannes-quack",
       "title": "Johannes Quack",
       "category": "entities"
@@ -1193,11 +918,6 @@
     {
       "slug": "karta-purkh-singh-khalsa",
       "title": "Karta Purkh Singh Khalsa",
-      "category": "entities"
-    },
-    {
-      "slug": "kashyapa-samhita",
-      "title": "Kashyapa Samhita",
       "category": "entities"
     },
     {
@@ -1238,11 +958,6 @@
     {
       "slug": "majja-marrow",
       "title": "Majja (Marrow)",
-      "category": "entities"
-    },
-    {
-      "slug": "maya-tiwari",
-      "title": "Maya Tiwari",
       "category": "entities"
     },
     {
@@ -1301,38 +1016,13 @@
       "category": "entities"
     },
     {
-      "slug": "national-institute-of-ayurveda-at-punchkula",
-      "title": "National Institute of Ayurveda at Punchkula",
-      "category": "entities"
-    },
-    {
-      "slug": "national-institute-of-siddha",
-      "title": "National Institute of Siddha",
-      "category": "entities"
-    },
-    {
       "slug": "native-medical-institution",
       "title": "Native Medical Institution",
       "category": "entities"
     },
     {
-      "slug": "nibandha-samgraha",
-      "title": "Nibandha Samgraha",
-      "category": "entities"
-    },
-    {
-      "slug": "north-eastern-institute-of-ayurveda-and-homeopathy",
-      "title": "North Eastern Institute of Ayurveda and Homeopathy",
-      "category": "entities"
-    },
-    {
       "slug": "opium-in-ayurveda",
       "title": "Opium in Ayurveda",
-      "category": "entities"
-    },
-    {
-      "slug": "patanjali",
-      "title": "Patanjali",
       "category": "entities"
     },
     {
@@ -1371,16 +1061,6 @@
       "category": "entities"
     },
     {
-      "slug": "r-jam-g-ka",
-      "title": "Rājamṛgāṅka",
-      "category": "entities"
-    },
-    {
-      "slug": "sadhana-aushadhalaya",
-      "title": "Sadhana Aushadhalaya",
-      "category": "entities"
-    },
-    {
       "slug": "sarngadhara-samhita",
       "title": "Sarngadhara Samhita",
       "category": "entities"
@@ -1393,11 +1073,6 @@
     {
       "slug": "sushruta",
       "title": "Sushruta",
-      "category": "entities"
-    },
-    {
-      "slug": "the-yoga-institute",
-      "title": "The Yoga Institute",
       "category": "entities"
     },
     {
@@ -1433,11 +1108,6 @@
     {
       "slug": "wolters-kluwer",
       "title": "Wolters Kluwer",
-      "category": "entities"
-    },
-    {
-      "slug": "yoga-alliance",
-      "title": "Yoga Alliance",
       "category": "entities"
     },
     {
@@ -1912,10 +1582,6 @@
       "cancer-treatment-applications"
     ],
     [
-      "gomutra",
-      "churna"
-    ],
-    [
       "ayurveda",
       "commercialization-and-ethical-issues-in-global-ayurveda"
     ],
@@ -1946,26 +1612,6 @@
     [
       "ayurveda",
       "dinacharya"
-    ],
-    [
-      "moderation-principle",
-      "dosha"
-    ],
-    [
-      "prakriti",
-      "dosha"
-    ],
-    [
-      "ras-yantantra",
-      "dosha"
-    ],
-    [
-      "v-ta",
-      "dosha"
-    ],
-    [
-      "ayurveda",
-      "dosha"
     ],
     [
       "ayurveda",
@@ -2154,22 +1800,6 @@
     [
       "ayurveda",
       "journal-publication-ethics-in-ayurveda"
-    ],
-    [
-      "dosha-balance",
-      "kapha"
-    ],
-    [
-      "madya",
-      "kapha"
-    ],
-    [
-      "opium-in-ayurveda",
-      "kapha"
-    ],
-    [
-      "v-ta",
-      "kapha"
     ],
     [
       "alyatantra",
@@ -2482,10 +2112,6 @@
     [
       "ayurveda",
       "upaveda-status"
-    ],
-    [
-      "gomutra",
-      "urine-therapy"
     ],
     [
       "ayurveda",
@@ -2979,9 +2605,6 @@
       "sushruta-samhita",
       "textual-layering-in-classical-ayurvedic-manuscripts"
     ],
-    "churna": [
-      "gomutra"
-    ],
     "dalhana": [
       "bhavamisra"
     ],
@@ -2996,12 +2619,6 @@
     ],
     "dinacharya": [
       "oil-pulling"
-    ],
-    "dosha": [
-      "moderation-principle",
-      "prakriti",
-      "ras-yantantra",
-      "v-ta"
     ],
     "doshas": [
       "ama",
@@ -3059,12 +2676,6 @@
       "dosha-imbalance",
       "h-l-kyatantra",
       "v-j-kara-atantra"
-    ],
-    "kapha": [
-      "dosha-balance",
-      "madya",
-      "opium-in-ayurveda",
-      "v-ta"
     ],
     "kaum-ra-bh-tya": [
       "alyatantra",
@@ -3179,9 +2790,6 @@
       "amalaki",
       "bibhitaki",
       "haritaki"
-    ],
-    "urine-therapy": [
-      "gomutra"
     ],
     "v-j-kara-atantra": [
       "h-l-kyatantra",

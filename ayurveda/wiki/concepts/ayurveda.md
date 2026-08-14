@@ -10,4 +10,4 @@ Ayurveda is ["pseudoscientific alternative medicine originating from India"]([@a
 
 Within Hindu tradition, ["Dhanvantari, an avatar of Vishnu, is the Hindu god associated with ayurveda."]([@ayurveda p.102])
 
-Ayurveda is classified as an [[Alternative medical system]] and [[Traditional medicine]]. Related traditional medicine systems include [[Chinese medicine]], [[Siddha]], [[Sowa Rigpa]], and [[Unani]], among others categorized as alternative medical approaches originating from various cultures.
+Ayurveda is classified as an Alternative medical system and Traditional medicine. Related traditional medicine systems include Chinese medicine, Siddha, Sowa Rigpa, and Unani, among others categorized as alternative medical approaches originating from various cultures.

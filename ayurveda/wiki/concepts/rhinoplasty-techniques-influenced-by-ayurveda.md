@@ -14,4 +14,4 @@ However, the most direct transmission of these techniques to Western medicine oc
 
 This documentation catalyzed Western adoption of the Indian technique. [@ayurveda ¶910] The procedure gained further recognition through scholarly publication. [@ayurveda ¶910 "In 1840 Brett published an article about this technique."]
 
-The transmission of Ayurvedic rhinoplasty techniques to Western [[plastic surgery]] demonstrates how classical Indian medical knowledge, preserved in texts and continuously practiced, became incorporated into Western medical practice through direct observation and documented transfer. [[Medical knowledge transfer across cultures]]
+The transmission of Ayurvedic rhinoplasty techniques to Western plastic surgery demonstrates how classical Indian medical knowledge, preserved in texts and continuously practiced, became incorporated into Western medical practice through direct observation and documented transfer. Medical knowledge transfer across cultures

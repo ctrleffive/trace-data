@@ -14,4 +14,4 @@ Swedana is part of the broader ayurvedic therapeutic approach that views the bod
 
 The technique reflects ayurvedic understanding that maintaining open channels is essential to health, and that blockages in these pathways are central to disease development.
 
-**Related concepts:** [[Srotas]], [[Massage and oils]], [[Doshas]], [[Ayurvedic treatment]]
+**Related concepts:** [[Srotas]], Massage and oils, [[Doshas]], Ayurvedic treatment

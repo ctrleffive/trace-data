@@ -10,7 +10,7 @@ Madya refers to alcoholic beverages used in Ayurvedic medicine. [@ayurveda p.846
 
 ## Dosha Effects
 
-Madya are believed to modulate the three bodily [[Doshas]] in specific ways. They increase [[Pitta]] (associated with fire and bile) while simultaneously reducing both [[Vata]] (associated with air) and [[Kapha]] (associated with earth and water). [@ayurveda p.846]
+Madya are believed to modulate the three bodily [[Doshas]] in specific ways. They increase [[Pitta]] (associated with fire and bile) while simultaneously reducing both Vata (associated with air) and Kapha (associated with earth and water). [@ayurveda p.846]
 
 ## Classification
 

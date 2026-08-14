@@ -10,4 +10,4 @@ Amalaki is a fruit used as a key ingredient in Triphala, an herbal formulation c
 
 As a plant-based remedy, Amalaki aligns with the broader ayurvedic pharmacopeia, where the vast majority of remedies—approximately 90%—derive from plants [@ayurveda p.845]. Within this tradition, plant-based treatments may be derived from roots, leaves, fruits, bark, or seeds [@ayurveda p.845], and Amalaki represents the fruit category of these preparations.
 
-See also: [[Triphala]], [[Plant-based remedies in Ayurveda]], [[Ayurvedic substances and treatments]]
+See also: [[Triphala]], Plant-based remedies in Ayurveda, Ayurvedic substances and treatments

@@ -18,4 +18,4 @@ The term derives from rasā (essence or fluid) and tantra (system or technique),
 
 ## Philosophical context
 
-Rasāyantantra operates within ayurvedic principles that emphasize [[dosha]] balance and the importance of natural function. [@ayurveda ¶817] The system teaches that balance of the three doshas—vāta, pitta, and kapha—results in health, while imbalance leads to disease. [@ayurveda ¶817] Rejuvenation practices align with this philosophy by supporting the body's natural capacity for maintenance and enhancement.
+Rasāyantantra operates within ayurvedic principles that emphasize dosha balance and the importance of natural function. [@ayurveda ¶817] The system teaches that balance of the three doshas—vāta, pitta, and kapha—results in health, while imbalance leads to disease. [@ayurveda ¶817] Rejuvenation practices align with this philosophy by supporting the body's natural capacity for maintenance and enhancement.

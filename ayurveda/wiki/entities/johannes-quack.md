@@ -14,7 +14,7 @@ Quack's work illuminates how belief systems operate within organized movements, 
 
 ---
 
-**Related:** [[Ayurveda]], [[Maharashtra Andhashraddha Nirmoolan Samiti]], [[Pseudoscience and Medicine]]
+**Related:** [[Ayurveda]], Maharashtra Andhashraddha Nirmoolan Samiti, Pseudoscience and Medicine
 
 Johannes Quack is a scholar who documented organized rationalism in India and the complex relationship between rationalist movements and their members' attitudes toward practices like Ayurveda. [@ayurveda p.213] Quack conducted field research on the All India Atheists and Rationalists Movement (ANiS), interviewing members and observing their positions on pseudosciences. [@ayurveda p.213]
 

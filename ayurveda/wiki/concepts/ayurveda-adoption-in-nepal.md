@@ -10,4 +10,4 @@ About 75% to 80% of Nepal's population uses ayurveda [@ayurveda ¶867 "About 75%
 
 The Nepali government supports the practice through the National Ayurvedic Training and Research Centre (NATRC), which promotes medicinal herbs throughout the country [@ayurveda ¶886].
 
-See also: [[Ayurveda]], [[Ayurveda adoption in India]], [[Ayurveda adoption in Sri Lanka]]
+See also: [[Ayurveda]], Ayurveda adoption in India, Ayurveda adoption in Sri Lanka

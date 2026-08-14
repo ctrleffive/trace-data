@@ -12,4 +12,4 @@ This assessment reflects a broader pattern of scientific skepticism toward Ayurv
 
 **Related:**
 - [[Ayurveda]] 
-- [[Scientific evidence and traditional medicine]]
+- Scientific evidence and traditional medicine

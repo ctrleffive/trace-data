@@ -14,4 +14,4 @@ Agadatantra also encompasses the study of epidemics within its framework of toxi
 
 The eight-component classification in which Agadatantra holds the sixth position represents an ancient systematization of medical knowledge. [@ayurveda ¶821 "The earliest classical Sanskrit works on ayurveda describe medicine as being divided into eight components (Skt. aṅga)."] The characterization appears in classical literature: [@ayurveda ¶821 "This characterization of the physician's art, 'the medicine that has eight components' (Sanskrit: चिकित्सायामष्टाङ्गायाम्, romanized: cikitsāyām aṣṭāṅgāyāṃ), is first found in the Sanskrit epic the Mahābhārata, c. 4th century BCE."]
 
-See also: [[Ayurveda]], [[Ayurvedic eight components]]
+See also: [[Ayurveda]], Ayurvedic eight components

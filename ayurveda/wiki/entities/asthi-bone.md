@@ -12,4 +12,4 @@ Like all bodily substances in ayurveda, bone tissue is understood through the fr
 
 Within the ayurvedic body, bone tissue is regulated by the three doshas—vata (air), pitta (fire), and kapha (earth and water)—the postulated elemental bodily humours that affect both physical health and mental states. [@ayurveda ¶834] The transportation of these doshas through the body's channels (srotas) is essential to maintaining bone health; blocked or unhealthy channels are believed to cause disease, while open channels maintained through practices such as massage with oils and fomentation (Swedana) support tissue integrity. [@ayurveda ¶838 "there are channels (srotas) which transport fluids, and that the channels can be opened up by massage treatment using oils and Swedana (fomentation). Unhealthy, or blocked, channels are thought to cause disease."]
 
-**See also:** [[Rakta (Blood)]], [[Mamsa (Muscle)]], [[Majja (Marrow)]], [[Doshas]], [[Dhatus]]
+**See also:** [[Rakta (Blood)]], Mamsa (Muscle), [[Majja (Marrow)]], [[Doshas]], [[Dhatus]]

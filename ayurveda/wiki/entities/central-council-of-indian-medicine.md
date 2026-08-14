@@ -12,4 +12,4 @@ The institutional framework CCIM oversees is part of the broader Indian governme
 
 Graduates of these CCIM-recognized institutes go on to staff ayurvedic clinics across both cities and the countryside, extending the reach of formally trained practitioners into everyday healthcare. [@ayurveda ¶861] By the early 2010s, this system had produced significant institutional capacity—one Indian Academy of Sciences document citing 2003–04 data reported 432,625 registered medical practitioners working under ayurveda systems, supported by 13,925 dispensaries and 2,253 hospitals. [@ayurveda ¶862]
 
-CCIM's work in institutionalizing ayurveda education coincided with broader efforts to regulate the field; in 2014, India reorganized oversight by forming the Ministry of [[AYUSH]], which subsumed the earlier departmental structure under which CCIM operates. [@ayurveda ¶864]
+CCIM's work in institutionalizing ayurveda education coincided with broader efforts to regulate the field; in 2014, India reorganized oversight by forming the Ministry of AYUSH, which subsumed the earlier departmental structure under which CCIM operates. [@ayurveda ¶864]

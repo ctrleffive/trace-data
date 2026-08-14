@@ -18,4 +18,4 @@ Since the 1980s, ayurveda has become an area of interdisciplinary ethnomedicine 
 
 **Related topics**
 
-[[Ayurveda]] | [[Modern medicine in India]]
+[[Ayurveda]] | Modern medicine in India

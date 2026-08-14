@@ -10,4 +10,4 @@ Shabda (speech) is one of eight diagnostic methods employed by Ayurvedic practit
 
 As part of the holistic diagnostic approach, Ayurvedic practitioners use the five senses during examination. [@ayurveda ¶839 "Hearing is used to observe the condition of breathing and speech."] Shabda thus represents the aural component of diagnostic assessment—what can be learned by listening to a patient's speech patterns and respiratory sounds.
 
-This diagnostic method reflects the broader Ayurvedic principle that [[diagnosis]] engages multiple sensory modalities to understand the complete picture of a patient's condition, contributing to the integration of physical, mental, and personality elements into a unified assessment. [@ayurveda ¶838]
+This diagnostic method reflects the broader Ayurvedic principle that diagnosis engages multiple sensory modalities to understand the complete picture of a patient's condition, contributing to the integration of physical, mental, and personality elements into a unified assessment. [@ayurveda ¶838]
